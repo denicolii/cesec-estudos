@@ -1,0 +1,33 @@
+{% extends "base_auth.html" %}
+{% block title %}Entrar · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="auth-box">
+  <span class="eyebrow">Bem-vinda de volta</span>
+  <h2>Entrar na sua conta</h2>
+  <p class="muted">Continue de onde parou e mantenha sua sequência de estudos.</p>
+
+  {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+
+  <form action="/login" method="post" class="stack-form">
+    <input type="hidden" name="next" value="{{ next }}">
+    <label>
+      E-mail
+      <input type="email" name="email" autocomplete="email" required placeholder="seu@email.com">
+    </label>
+    <label>
+      Senha
+      <input type="password" name="password" autocomplete="current-password" required placeholder="Sua senha">
+    </label>
+    <button class="btn btn-primary btn-lg btn-block" type="submit">Entrar e estudar</button>
+  </form>
+
+  <div class="auth-divider"><span>ou</span></div>
+  <div class="demo-box">
+    <strong>Acesso de teste já criado</strong>
+    <p>E-mail: <code>{{ demo_email }}</code><br>Senha: <code>{{ demo_password }}</code></p>
+    <button class="btn btn-soft btn-sm" type="button" data-fill-demo data-email="{{ demo_email }}" data-password="{{ demo_password }}">Preencher automaticamente</button>
+  </div>
+
+  <p class="auth-switch">Ainda não tem conta? <a href="/registrar">Criar conta grátis</a></p>
+</div>
+{% endblock %}

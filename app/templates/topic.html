@@ -1,0 +1,218 @@
+{% extends "base.html" %}
+{% block title %}{{ topic.name }} · {{ app_name }}{% endblock %}
+{% block content %}
+
+<nav class="breadcrumb" aria-label="Você está em">
+  <a href="/dashboard?track={{ track_slug }}">Estudar</a>
+  <span>/</span>
+  <a href="/materia/{{ subject.slug }}">{{ subject.name }}</a>
+  <span>/</span>
+  <span>Tópico {{ topic.index }}</span>
+</nav>
+
+<section class="topic-head">
+  <div class="topic-head-main">
+    <div class="topic-badges">
+      <span class="mini-badge" style="--subject: {{ subject.color }}">{{ subject.icon }} {{ subject.name }}</span>
+      <span class="mini-badge ghost">{{ topic.area_name }}</span>
+      <span class="status-pill status-{{ status }}" data-topic-status>
+        {{ {'pendente':'Pendente','andamento':'Em andamento','concluido':'Concluído'}[status] }}
+      </span>
+    </div>
+    <h1>{{ topic.name }}</h1>
+    <p class="muted">Tópico {{ topic.index }} de {{ subject.topics|length }} · {{ track.name }}</p>
+  </div>
+  <div class="topic-head-actions">
+    {% if prev_topic %}<a class="icon-nav" href="/topico/{{ prev_topic.slug }}" title="Tópico anterior">←</a>{% endif %}
+    {% if next_topic %}<a class="icon-nav" href="/topico/{{ next_topic.slug }}" title="Próximo tópico">→</a>{% endif %}
+  </div>
+</section>
+
+<div class="lesson-layout">
+  <div class="lesson-main">
+
+    <!-- PASSO 1 -->
+    <section class="lesson-card" id="passo-video">
+      <header class="step-head">
+        <span class="step-num">1</span>
+        <div>
+          <span class="eyebrow">Vídeo-aula curta</span>
+          <h2>Assista à aula</h2>
+        </div>
+        {% if video.duration %}<span class="duration-badge">{{ video.duration }}</span>{% endif %}
+      </header>
+
+      {% if video.kind == 'video' %}
+      <div class="video-frame" data-video-id="{{ video.id }}" data-video-title="{{ video.title }}">
+        <button class="video-facade" type="button" style="background-image: url('{{ video.thumb }}')" aria-label="Assistir {{ video.title }}">
+          <span class="play-bubble">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+          <span class="video-facade-bottom">
+            <strong>{{ video.title }}</strong>
+            <small>{{ video.channel }}{% if video.duration %} · {{ video.duration }}{% endif %}</small>
+          </span>
+        </button>
+      </div>
+      <div class="video-footer">
+        <span class="muted small">Vídeo verificado no YouTube</span>
+        <a href="{{ video.url }}" target="_blank" rel="noopener noreferrer">Abrir no YouTube ↗</a>
+      </div>
+      {% else %}
+      <div class="video-fallback">
+        <span class="video-fallback-icon">▶</span>
+        <div>
+          <h3>Busque a aula deste assunto</h3>
+          <p>Ainda não há um vídeo validado para este tópico. O botão abre uma busca pronta no YouTube, priorizando aulas curtas em português.</p>
+          <a class="btn btn-primary" href="{{ video.search_url }}" target="_blank" rel="noopener noreferrer">Buscar aula no YouTube ↗</a>
+        </div>
+      </div>
+      <div class="video-footer">
+        <span class="muted small">Link de busca otimizada · nenhum vídeo inventado</span>
+      </div>
+      {% endif %}
+    </section>
+
+    <!-- PASSO 2 -->
+    <section class="lesson-card compact" id="passo-concluir-video">
+      <header class="step-head">
+        <span class="step-num">2</span>
+        <div>
+          <span class="eyebrow">Registre seu avanço</span>
+          <h2>Marcar vídeo como concluído</h2>
+        </div>
+      </header>
+      <p class="muted">Assistiu à aula? Marque abaixo para liberar a etapa de questões e salvar seu progresso.</p>
+      <button class="btn btn-check {{ 'is-done' if progress.video_done else '' }}"
+              type="button"
+              id="videoDoneBtn"
+              data-topic="{{ topic.slug }}"
+              data-done="{{ 'true' if progress.video_done else 'false' }}">
+        <span class="check-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg>
+        </span>
+        <span data-video-btn-label>{{ 'Vídeo concluído ✓' if progress.video_done else 'Marcar vídeo como concluído' }}</span>
+      </button>
+      <p class="hint" data-video-hint>{{ 'Clique novamente se quiser desmarcar.' if progress.video_done else 'Você pode pular o vídeo, mas ele ajuda a fixar o conteúdo.' }}</p>
+    </section>
+
+    <!-- PASSO 3 -->
+    <section class="lesson-card" id="passo-questoes">
+      <header class="step-head">
+        <span class="step-num">3</span>
+        <div>
+          <span class="eyebrow">Pratique agora</span>
+          <h2>Questões do tópico</h2>
+        </div>
+        <span class="duration-badge">{{ questions|length }} questões</span>
+      </header>
+
+      <div class="quiz-note">
+        <span class="quiz-note-icon">💡</span>
+        <p>
+          {% if has_specific %}
+          Responda e receba o gabarito comentado na hora. As questões abaixo são deste tópico e de reforço da disciplina.
+          {% else %}
+          Ainda não há questão exclusiva deste tópico, então selecionamos questões da disciplina para você praticar. O banco cresce com o tempo.
+          {% endif %}
+        </p>
+      </div>
+
+      {% if questions %}
+      <div class="quiz-list">
+        {% for q in questions %}
+        <article class="quiz-card" data-question data-question-id="{{ q.id }}">
+          <div class="quiz-head">
+            <span class="quiz-num">{{ '%02d'|format(loop.index) }}</span>
+            <span class="quiz-subject">{{ subject.name }}</span>
+            <span class="quiz-saved">Progresso salvo</span>
+          </div>
+          <h3 class="quiz-prompt">{{ q.prompt }}</h3>
+          <div class="quiz-options">
+            {% for option in q.options %}
+            <button class="quiz-option" type="button" data-index="{{ loop.index0 }}">
+              <span class="option-letter">{{ 'ABCDE'[loop.index0] }}</span>
+              <span class="option-text">{{ option }}</span>
+            </button>
+            {% endfor %}
+          </div>
+          <div class="quiz-feedback" data-feedback hidden>
+            <div class="feedback-head" data-feedback-head></div>
+            <p data-explanation></p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      <div class="quiz-actions">
+        <button class="btn btn-soft" type="button" data-retry-wrong>Refazer as que errei</button>
+        <span class="muted small">Seu resultado alimenta a taxa de acerto e a sequência de estudos.</span>
+      </div>
+      {% else %}
+      <div class="empty-state">
+        <span>📝</span>
+        <h3>Questões chegando em breve</h3>
+        <p>Use o simulado da área para continuar praticando.</p>
+        <a class="btn btn-primary" href="/simulado?track={{ track_slug }}&area={{ topic.area_slug }}">Ir para o simulado</a>
+      </div>
+      {% endif %}
+    </section>
+
+    <section class="finish-card">
+      <div>
+        <span class="eyebrow light">Fechando o tópico</span>
+        <h2>Terminou vídeo e questões?</h2>
+        <p>Marque como concluído para atualizar sua barra de progresso.</p>
+      </div>
+      <button class="btn btn-light btn-lg"
+              type="button"
+              id="topicCompleteBtn"
+              data-topic="{{ topic.slug }}"
+              data-done="{{ 'true' if progress.completed else 'false' }}"
+              data-video-done="{{ 'true' if progress.video_done else 'false' }}"
+              data-has-answers="{{ 'true' if total_answers > 0 else 'false' }}">
+        {{ 'Tópico concluído ✓' if progress.completed else 'Concluir tópico' }}
+      </button>
+    </section>
+
+  </div>
+
+  <aside class="lesson-sidebar">
+    <section class="side-card sticky">
+      <span class="eyebrow">Seu progresso neste tópico</span>
+      <div class="step-checklist">
+        <div class="check-item {{ 'is-done' if progress.video_done else '' }}" data-check-video>
+          <span class="check-dot"></span>
+          <div><strong>Vídeo-aula</strong><small>{{ 'Concluído' if progress.video_done else 'Assistir e marcar' }}</small></div>
+        </div>
+        <div class="check-item {{ 'is-done' if total_answers > 0 else '' }}" data-check-questions>
+          <span class="check-dot"></span>
+          <div><strong>Questões</strong><small>{{ total_answers }} respondida{{ 's' if total_answers != 1 else '' }}</small></div>
+        </div>
+        <div class="check-item {{ 'is-done' if progress.completed else '' }}" data-check-topic>
+          <span class="check-dot"></span>
+          <div><strong>Tópico concluído</strong><small>{{ 'Finalizado' if progress.completed else 'Falta concluir' }}</small></div>
+        </div>
+      </div>
+
+      <div class="side-stats">
+        <div><strong>{{ total_answers }}</strong><span>questões</span></div>
+        <div><strong>{{ accuracy }}%</strong><span>acertos</span></div>
+      </div>
+
+      {% if next_topic %}
+      <a class="btn btn-primary btn-block" href="/topico/{{ next_topic.slug }}">Próximo tópico →</a>
+      {% else %}
+      <a class="btn btn-primary btn-block" href="/materia/{{ subject.slug }}">Voltar à disciplina</a>
+      {% endif %}
+      <a class="btn btn-ghost btn-block" href="/simulado?track={{ track_slug }}&area={{ topic.area_slug }}">Simulado de {{ topic.area_name }}</a>
+    </section>
+
+    <section class="side-card tip-card">
+      <span class="tip-emoji">🌱</span>
+      <h3>Dica de estudo</h3>
+      <p>Assista à aula, responda as questões e explique em voz alta o que aprendeu. Ensinar para si mesma é uma das melhores formas de memorizar.</p>
+    </section>
+  </aside>
+</div>
+
+{% endblock %}

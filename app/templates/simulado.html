@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% block title %}Simulados · {{ app_name }}{% endblock %}
+{% block content %}
+
+<section class="welcome-row">
+  <div>
+    <span class="eyebrow">Simulados</span>
+    <h1 class="page-title">Teste o que você já aprendeu</h1>
+    <p class="muted">Questões sortidas por área, com correção e explicação no final.</p>
+  </div>
+  <div class="track-switch track-switch-dark" role="group" aria-label="Escolher trilha">
+    {% for t in tracks %}
+    <a href="/simulado?track={{ t.slug }}{% if area %}&area={{ area.slug }}{% endif %}" class="track-pill {{ 'is-active' if t.slug == track_slug else '' }}">{{ t.short }}</a>
+    {% endfor %}
+  </div>
+</section>
+
+{% if not area %}
+<section class="simulado-intro">
+  <div class="simulado-intro-copy">
+    <span class="eyebrow light">Modo misto</span>
+    <h2>Simulado geral · {{ track.name }}</h2>
+    <p>10 questões aleatórias de todas as áreas. Ideal para descobrir os pontos fracos antes da prova.</p>
+    <a class="btn btn-light btn-lg" href="/simulado?track={{ track_slug }}&area=geral">Começar simulado geral</a>
+  </div>
+  <div class="simulado-intro-art" aria-hidden="true">
+    <span class="floating-card fc1">🎯 10 questões</span>
+    <span class="floating-card fc2">📊 resultado na hora</span>
+    <span class="floating-card fc3">💡 gabarito comentado</span>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Por área</span>
+      <h2>Escolha uma área de conhecimento</h2>
+    </div>
+  </div>
+  <div class="area-grid">
+    {% for a in areas %}
+    <a class="area-card area-card-link" href="/simulado?track={{ track_slug }}&area={{ a.slug }}">
+      <div class="area-top">
+        <span class="area-icon">{{ a.icon }}</span>
+        <span class="area-pct">{{ counts.get(a.slug, 0) }} q.</span>
+      </div>
+      <h3>{{ a.name }}</h3>
+      <p>{{ a.topic_count }} tópicos no edital</p>
+      <span class="subject-link">Fazer simulado →</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% else %}
+<nav class="breadcrumb">
+  <a href="/simulado?track={{ track_slug }}">Simulados</a>
+  <span>/</span>
+  <span>{{ area.name }}</span>
+</nav>
+
+<section class="quiz-topbar">
+  <div>
+    <span class="eyebrow">{{ track.name }} · {{ area.name }}</span>
+    <h1 class="page-title">{{ 'Simulado geral' if area.slug == 'geral' else 'Simulado de ' ~ area.name }}</h1>
+    <p class="muted">{{ questions|length }} questões · responda com calma e confira o comentário no final.</p>
+  </div>
+  <div class="quiz-score-box" data-sim-score-box>
+    <strong data-sim-answered>0</strong>
+    <span>de {{ questions|length }} respondidas</span>
+  </div>
+</section>
+
+{% if questions %}
+<form class="sim-form" data-simulado-form data-track="{{ track_slug }}" data-area="{{ area.slug }}">
+  {% for q in questions %}
+  <article class="quiz-card sim-question" data-question-id="{{ q.id }}">
+    <div class="quiz-head">
+      <span class="quiz-num">{{ '%02d'|format(loop.index) }}</span>
+      <span class="quiz-subject">{{ q.subject_slug.split('-', 1)[1]|replace('-', ' ')|title }}</span>
+      <span class="quiz-saved">Múltipla escolha</span>
+    </div>
+    <h3 class="quiz-prompt">{{ q.prompt }}</h3>
+    <div class="quiz-options sim-options">
+      {% for option in q.options %}
+      <label class="quiz-option sim-option">
+        <input type="radio" name="q{{ q.id }}" value="{{ loop.index0 }}">
+        <span class="option-letter">{{ 'ABCDE'[loop.index0] }}</span>
+        <span class="option-text">{{ option }}</span>
+      </label>
+      {% endfor %}
+    </div>
+    <div class="quiz-feedback" data-feedback hidden>
+      <div class="feedback-head" data-feedback-head></div>
+      <p data-explanation></p>
+    </div>
+  </article>
+  {% endfor %}
+
+  <div class="sim-submit-bar">
+    <div>
+      <strong>Pronta para corrigir?</strong>
+      <span class="muted small">Questões em branco não contam como acerto.</span>
+    </div>
+    <button class="btn btn-primary btn-lg" type="submit" data-sim-submit>Corrigir simulado</button>
+  </div>
+</form>
+
+<section class="sim-result" data-sim-result hidden>
+  <div class="result-ring-wrap">
+    <div class="progress-ring" data-result-ring style="--pct: 0">
+      <div class="progress-ring-inner"><strong data-result-score>0%</strong><span>de acerto</span></div>
+    </div>
+  </div>
+  <div class="result-copy">
+    <span class="eyebrow">Resultado</span>
+    <h2 data-result-title>Muito bem!</h2>
+    <p data-result-text></p>
+    <div class="result-actions">
+      <a class="btn btn-primary" href="/simulado?track={{ track_slug }}&area={{ area.slug }}">Fazer outro simulado</a>
+      <a class="btn btn-soft" href="/dashboard?track={{ track_slug }}">Voltar ao painel</a>
+    </div>
+  </div>
+</section>
+{% else %}
+<div class="empty-state">
+  <span>📝</span>
+  <h3>Ainda não há questões desta área</h3>
+  <p>Escolha outra área ou faça o simulado geral.</p>
+  <a class="btn btn-primary" href="/simulado?track={{ track_slug }}">Escolher área</a>
+</div>
+{% endif %}
+{% endif %}
+
+{% endblock %}

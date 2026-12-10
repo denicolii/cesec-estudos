@@ -1,0 +1,33 @@
+{% extends "base_auth.html" %}
+{% block title %}Criar conta · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="auth-box">
+  <span class="eyebrow">Comece agora</span>
+  <h2>Criar sua conta</h2>
+  <p class="muted">É rápido. Seu progresso fica salvo neste computador.</p>
+
+  {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+
+  <form action="/registrar" method="post" class="stack-form">
+    <label>
+      Seu nome
+      <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Como quer ser chamada?" value="{{ name|default('') }}">
+    </label>
+    <label>
+      E-mail
+      <input type="email" name="email" autocomplete="email" required placeholder="seu@email.com" value="{{ email|default('') }}">
+    </label>
+    <label>
+      Senha
+      <input type="password" name="password" autocomplete="new-password" required minlength="6" placeholder="Mínimo de 6 caracteres">
+    </label>
+    <label>
+      Repita a senha
+      <input type="password" name="confirm" autocomplete="new-password" required minlength="6" placeholder="Digite novamente">
+    </label>
+    <button class="btn btn-primary btn-lg btn-block" type="submit">Criar conta e entrar</button>
+  </form>
+
+  <p class="auth-switch">Já tem conta? <a href="/login">Entrar</a></p>
+</div>
+{% endblock %}

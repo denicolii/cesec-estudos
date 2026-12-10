@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Segredos
+.env
+
+# Banco e temporários
+cesec.db
+*.db
+*.sqlite
+*.sqlite3
+data/*.tmp
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

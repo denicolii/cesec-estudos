@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b4bdb">
+  <title>{% block title %}{{ app_name }}{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body class="auth-body">
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+  <main class="auth-shell">
+    <section class="auth-side">
+      <a class="brand brand-light" href="/">
+        <span class="brand-mark">C</span>
+        <span class="brand-text">CESEC<span>Estudos</span></span>
+      </a>
+      <div class="auth-pitch">
+        <span class="eyebrow light">Sua aprovação começa aqui</span>
+        <h1>Estude o edital do CESEC do jeito certo.</h1>
+        <p>Vídeo-aulas curtas, questões comentadas e um painel que mostra exatamente o que falta.</p>
+        <ul class="auth-checks">
+          <li><span>✓</span> 253 tópicos do Ensino Fundamental e Médio</li>
+          <li><span>✓</span> Vídeos do YouTube e explicações em cada questão</li>
+          <li><span>✓</span> Progresso salvo no seu perfil</li>
+        </ul>
+      </div>
+      <div class="auth-orbit" aria-hidden="true">
+        <span class="orbit-card oc-1">📚 22 disciplinas</span>
+        <span class="orbit-card oc-2">🎯 193 questões</span>
+        <span class="orbit-card oc-3">🔥 sequência de estudos</span>
+      </div>
+    </section>
+    <section class="auth-panel">
+      {% block content %}{% endblock %}
+    </section>
+  </main>
+</body>
+</html>

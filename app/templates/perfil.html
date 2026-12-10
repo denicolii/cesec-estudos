@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% block title %}Meu perfil · {{ app_name }}{% endblock %}
+{% block content %}
+
+<section class="welcome-row">
+  <div>
+    <span class="eyebrow">Minha conta</span>
+    <h1 class="page-title">Olá, {{ user.name }}</h1>
+    <p class="muted">Um resumo da sua jornada de estudos no CESEC.</p>
+  </div>
+</section>
+
+<section class="profile-grid">
+  <article class="profile-card profile-main">
+    <div class="profile-avatar">{{ user.name[0]|upper }}</div>
+    <div>
+      <h2>{{ user.name }}</h2>
+      <p class="muted">{{ user.email }}</p>
+      <p class="small muted">Conta criada em {{ user.created_at|shortdate }}</p>
+    </div>
+    <span class="profile-badge">🔥 {{ stats_ef.streak }} dias de sequência</span>
+  </article>
+
+  <article class="profile-card">
+    <span class="eyebrow">Força de estudo</span>
+    <h3>{{ study_days }} dia{{ 's' if study_days != 1 else '' }} com atividade</h3>
+    <p class="muted small">Cada questão respondida ou vídeo marcado conta como um dia de estudo.</p>
+  </article>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Comparativo</span>
+      <h2>Seu progresso nas duas trilhas</h2>
+    </div>
+  </div>
+  <div class="profile-tracks">
+    <article class="track-stat-card">
+      <span class="profile-track-icon">📘</span>
+      <h3>Ensino Fundamental</h3>
+      <div class="progress-ring small" style="--pct: {{ stats_ef.overall }}">
+        <div class="progress-ring-inner"><strong>{{ stats_ef.overall }}%</strong></div>
+      </div>
+      <ul class="mini-list">
+        <li><span>Tópicos concluídos</span><strong>{{ stats_ef.completed }}/{{ stats_ef.total_topics }}</strong></li>
+        <li><span>Vídeos assistidos</span><strong>{{ stats_ef.videos }}</strong></li>
+        <li><span>Questões resolvidas</span><strong>{{ stats_ef.answers }}</strong></li>
+        <li><span>Taxa de acerto</span><strong>{{ stats_ef.accuracy }}%</strong></li>
+      </ul>
+      <a class="btn btn-soft btn-block" href="/dashboard?track=ef">Estudar Fundamental</a>
+    </article>
+
+    <article class="track-stat-card">
+      <span class="profile-track-icon">🎓</span>
+      <h3>Ensino Médio</h3>
+      <div class="progress-ring small" style="--pct: {{ stats_em.overall }}">
+        <div class="progress-ring-inner"><strong>{{ stats_em.overall }}%</strong></div>
+      </div>
+      <ul class="mini-list">
+        <li><span>Tópicos concluídos</span><strong>{{ stats_em.completed }}/{{ stats_em.total_topics }}</strong></li>
+        <li><span>Vídeos assistidos</span><strong>{{ stats_em.videos }}</strong></li>
+        <li><span>Questões resolvidas</span><strong>{{ stats_em.answers }}</strong></li>
+        <li><span>Taxa de acerto</span><strong>{{ stats_em.accuracy }}%</strong></li>
+      </ul>
+      <a class="btn btn-soft btn-block" href="/dashboard?track=em">Estudar Médio</a>
+    </article>
+  </div>
+</section>
+
+<section class="profile-actions">
+  <div>
+    <h2>Precisa sair?</h2>
+    <p class="muted">Seu progresso fica salvo neste computador.</p>
+  </div>
+  <form action="/sair" method="post">
+    <button class="btn btn-danger" type="submit">Sair da conta</button>
+  </form>
+</section>
+
+{% endblock %}

@@ -1,0 +1,197 @@
+{% extends "base.html" %}
+{% block title %}Seu painel · {{ app_name }}{% endblock %}
+{% block content %}
+
+{% if boasvindas %}
+<div class="alert alert-success alert-dismissible">
+  <strong>Conta criada! 🎉</strong> Escolha um tópico abaixo e comece pelo vídeo. Cada pequeno passo conta.
+  <button type="button" class="alert-close" data-dismiss>×</button>
+</div>
+{% endif %}
+
+<section class="welcome-row">
+  <div>
+    <span class="eyebrow">Olá, {{ user.name.split(' ')[0] }} 👋</span>
+    <h1 class="page-title">Pronta para estudar hoje?</h1>
+    <p class="muted">Um vídeo, algumas questões e o progresso aparece. Sem pressa, sem pressão.</p>
+  </div>
+  <div class="date-chip">
+    <span>{{ today.strftime('%d') }}</span>
+    <small>{{ ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][today.month-1] }}</small>
+  </div>
+</section>
+
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow light">Trilha atual · {{ track.tagline }}</span>
+    <h2>{{ track.name }}</h2>
+    <p>{{ track.description }}</p>
+    <div class="track-switch" role="group" aria-label="Escolher trilha">
+      {% for t in tracks %}
+      <a href="/dashboard?track={{ t.slug }}" class="track-pill {{ 'is-active' if t.slug == track_slug else '' }}">
+        {{ t.short }}
+      </a>
+      {% endfor %}
+    </div>
+    {% if continue_topic %}
+    <a class="btn btn-light btn-lg hero-cta" href="/topico/{{ continue_topic.slug }}">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Continuar: {{ continue_topic.name|truncate(38) }}
+    </a>
+    {% endif %}
+  </div>
+  <div class="hero-progress">
+    <div class="progress-ring" style="--pct: {{ stats.overall }}">
+      <div class="progress-ring-inner">
+        <strong>{{ stats.overall }}%</strong>
+        <span>concluído</span>
+      </div>
+    </div>
+    <p><strong>{{ stats.completed }}</strong> de {{ stats.total_topics }} tópicos</p>
+  </div>
+</section>
+
+<section class="stat-grid" aria-label="Resumo dos seus estudos">
+  <article class="stat-card">
+    <span class="stat-icon icon-violet">✅</span>
+    <div><strong>{{ stats.completed }}</strong><span>Tópicos concluídos</span></div>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon icon-blue">▶</span>
+    <div><strong>{{ stats.videos }}</strong><span>Vídeos assistidos</span></div>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon icon-orange">✎</span>
+    <div><strong>{{ stats.answers }}</strong><span>Questões resolvidas</span></div>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon icon-green">🎯</span>
+    <div><strong>{{ stats.accuracy }}%</strong><span>Taxa de acerto</span></div>
+  </article>
+  <article class="stat-card">
+    <span class="stat-icon icon-fire">🔥</span>
+    <div><strong>{{ stats.streak }}</strong><span>{{ 'dia' if stats.streak == 1 else 'dias' }} de sequência</span></div>
+  </article>
+</section>
+
+{% if continue_topic %}
+<section class="continue-card">
+  <div class="continue-icon">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+  </div>
+  <div class="continue-body">
+    <span class="eyebrow">Continuar de onde parei</span>
+    <h3>{{ continue_topic.name }}</h3>
+    <p>{{ continue_topic.subject_icon }} {{ continue_topic.subject_name }} · {{ continue_topic.area_name }}</p>
+  </div>
+  <span class="status-pill status-{{ continue_status }}">
+    {{ {'pendente':'Pendente','andamento':'Em andamento','concluido':'Concluído'}[continue_status] }}
+  </span>
+  <a class="btn btn-primary" href="/topico/{{ continue_topic.slug }}">Retomar</a>
+</section>
+{% endif %}
+
+<section class="section-block">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Visão geral</span>
+      <h2>Progresso por área</h2>
+    </div>
+    <a class="link-arrow" href="/simulado?track={{ track_slug }}">Fazer um simulado <span>→</span></a>
+  </div>
+  <div class="area-grid">
+    {% for area in areas %}
+    <article class="area-card">
+      <div class="area-top">
+        <span class="area-icon">{{ area.icon }}</span>
+        <span class="area-pct">{{ area.pct }}%</span>
+      </div>
+      <h3>{{ area.name }}</h3>
+      <div class="progress-track"><span style="width: {{ area.pct }}%"></span></div>
+      <p>{{ area.completed }} de {{ area.total }} tópicos concluídos</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Suas matérias</span>
+      <h2>Escolha uma disciplina</h2>
+    </div>
+    <span class="muted small">{{ subjects|length }} disciplinas nesta trilha</span>
+  </div>
+  <div class="subject-grid">
+    {% for subject in subjects %}
+    <a class="subject-card" href="/materia/{{ subject.slug }}" style="--subject: {{ subject.color }}">
+      <div class="subject-top">
+        <span class="subject-icon">{{ subject.icon }}</span>
+        <span class="subject-pct">{{ subject.pct }}%</span>
+      </div>
+      <h3>{{ subject.name }}</h3>
+      <p>{{ subject.completed }}/{{ subject.total }} tópicos · {{ subject.question_count }} questões</p>
+      <div class="progress-track"><span style="width: {{ subject.pct }}%"></span></div>
+      <span class="subject-link">Abrir disciplina →</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section-block explorer" data-explorer>
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Todos os conteúdos</span>
+      <h2>Explorar tópicos</h2>
+    </div>
+    <span class="muted small" data-visible-count></span>
+  </div>
+
+  <div class="filter-bar">
+    <label class="search-field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="search" placeholder="Buscar assunto..." data-topic-search>
+    </label>
+    <select data-subject-filter aria-label="Filtrar por disciplina">
+      <option value="">Todas as disciplinas</option>
+      {% for subject in subjects %}
+      <option value="{{ subject.slug }}">{{ subject.name }}</option>
+      {% endfor %}
+    </select>
+    <div class="status-chips" role="group" aria-label="Filtrar por status">
+      <button type="button" class="chip is-active" data-status-filter="todos">Todos</button>
+      <button type="button" class="chip" data-status-filter="pendente">Pendentes</button>
+      <button type="button" class="chip" data-status-filter="andamento">Em andamento</button>
+      <button type="button" class="chip" data-status-filter="concluido">Concluídos</button>
+    </div>
+  </div>
+
+  <div class="topic-list" data-topic-list>
+    {% for topic in all_topics %}
+    <a class="topic-row" href="/topico/{{ topic.slug }}"
+       data-subject="{{ topic.subject_slug }}"
+       data-status="{{ topic.status }}"
+       data-search="{{ (topic.name ~ ' ' ~ topic.subject_name)|lower }}">
+      <span class="topic-bullet" style="--subject: {{ topic.subject_color }}">{{ topic.subject_icon }}</span>
+      <span class="topic-main">
+        <span class="topic-meta">{{ topic.subject_name }} · {{ topic.area_name }}</span>
+        <strong>{{ topic.name }}</strong>
+      </span>
+      <span class="topic-tag">{{ qcounts.get(topic.subject_slug, 0) }} questões</span>
+      <span class="status-pill status-{{ topic.status }}">
+        {{ {'pendente':'Pendente','andamento':'Em andamento','concluido':'Concluído'}[topic.status] }}
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="empty-state" data-empty-state hidden>
+    <span>🔎</span>
+    <h3>Nenhum tópico encontrado</h3>
+    <p>Tente outro filtro ou outra palavra na busca.</p>
+  </div>
+  <div class="load-more-wrap">
+    <button class="btn btn-soft" type="button" data-load-more>Mostrar mais tópicos</button>
+  </div>
+</section>
+
+{% endblock %}

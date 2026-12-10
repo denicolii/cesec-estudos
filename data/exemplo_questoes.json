@@ -1,0 +1,24 @@
+[
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-13",
+    "prompt": "Em um texto, a coesão é responsável principalmente por:",
+    "options": [
+      "Ligar as partes do texto e garantir a continuidade das ideias.",
+      "Aumentar o número de páginas do texto.",
+      "Substituir a pontuação por desenhos.",
+      "Impedir a interpretação do leitor."
+    ],
+    "answer": 0,
+    "explanation": "A coesão conecta palavras, frases e parágrafos, usando pronomes, conectivos e retomadas para manter o texto articulado.",
+    "source": "Exemplo de importação"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "prompt": "Qual é o valor de 2³ + 3²?",
+    "options": ["17", "12", "18", "13"],
+    "answer": 0,
+    "explanation": "2³ = 8 e 3² = 9; portanto, 8 + 9 = 17.",
+    "source": "Exemplo de importação"
+  }
+]
