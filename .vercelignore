@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+cesec.db
+.env
+*.log
+.git/
+data/*.tmp
+scripts/__pycache__/

@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: cesec-estudos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.4"
+      - key: DATABASE_URL
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SESSION_HTTPS_ONLY
+        value: "true"
+      - key: DEMO_EMAIL
+        value: "aluna@cesec.local"
+      - key: DEMO_PASSWORD
+        value: "estudar123"
+      - key: DEMO_NAME
+        value: "Aluna CESEC"

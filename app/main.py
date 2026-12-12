@@ -33,7 +33,10 @@ async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
     db = SessionLocal()
     try:
-        services.seed_questions(db)
+        # Em producao (Postgres) o banco persiste entre deploys/reinicios.
+        # So popula na primeira vez.
+        if db.query(Question).count() == 0:
+            services.seed_questions(db)
         services.seed_demo_user(db)
     finally:
         db.close()
