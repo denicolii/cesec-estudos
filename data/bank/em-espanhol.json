@@ -1,0 +1,470 @@
+[
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Em espanhol, o substantivo «problema» é masculino. Qual artigo definido o acompanha?",
+    "options": ["la", "las", "el", "los"],
+    "answer": 2,
+    "explanation": "«Problema» é masculino, apesar da terminação -a: diz-se «el problema».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Qual artigo indefinido completa «Necesito ___ lápiz para escribir»?",
+    "options": ["un", "una", "unos", "unas"],
+    "answer": 0,
+    "explanation": "«Lápiz» é masculino singular, por isso usa-se o artigo indefinido «un».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Em espanhol, a palavra «mañana» pode indicar um período do dia. Nesse sentido, ela corresponde em português a:",
+    "options": ["tarde", "manhã", "noite", "madrugada"],
+    "answer": 1,
+    "explanation": "«Mañana» significa «manhã» quando se refere ao período do dia; também pode significar «amanhã».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Qual é o artigo definido correto antes do substantivo «universidad»?",
+    "options": ["el", "los", "las", "la"],
+    "answer": 3,
+    "explanation": "«Universidad» é feminino singular, então o artigo definido é «la».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "No vocabulário da casa, o termo espanhol «cocina» designa o ambiente onde se prepara comida. Em português, esse ambiente é a:",
+    "options": ["sala", "varanda", "cozinha", "despensa"],
+    "answer": 2,
+    "explanation": "«Cocina» é a cozinha; «sala» é a sala e «baño» é o banheiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Na frase «Lo importante es estudiar», o artigo «lo» foi empregado para:",
+    "options": ["substantivar um adjetivo", "indicar plural", "marcar o feminino", "substituir um nome próprio"],
+    "answer": 0,
+    "explanation": "O artigo neutro «lo» substantiva o adjetivo «importante», formando a ideia de «o que é importante».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Qual palavra espanhola designa o primeiro dia de trabalho da semana, equivalente à segunda-feira?",
+    "options": ["martes", "jueves", "miércoles", "lunes"],
+    "answer": 3,
+    "explanation": "«Lunes» é segunda-feira; «martes» é terça e «miércoles» é quarta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "O adjetivo «largo» é um falso amigo para falantes de português. Em espanhol, ele significa:",
+    "options": ["largo, amplo", "comprido, longo", "curto", "estreito"],
+    "answer": 1,
+    "explanation": "Em espanhol, «largo» significa comprido; para «largo» no sentido de amplo usa-se «ancho».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-01",
+    "prompt": "Ao terminar uma refeição em um restaurante, a expressão usada para pedir a conta é:",
+    "options": ["La cuenta, por favor", "La carta, por favor", "El menú, por favor", "La propina, por favor"],
+    "answer": 0,
+    "explanation": "«La cuenta» é a conta; «la carta» é o cardápio e «la propina» é a gorjeta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "Complete corretamente: «Voy ___ cine con mis amigos».",
+    "options": ["a el", "al", "del", "en el"],
+    "answer": 1,
+    "explanation": "A preposição «a» contrai-se com o artigo «el», formando «al»: voy al cine.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "Qual forma completa a frase «Vengo ___ mercado de la esquina»?",
+    "options": ["de el", "al", "a el", "del"],
+    "answer": 3,
+    "explanation": "«De» + «el» contrai-se em «del»: vengo del mercado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "O numeral espanhol «dieciséis» corresponde, em português, a:",
+    "options": ["seis", "dezesseis", "sessenta", "vinte e seis"],
+    "answer": 2,
+    "explanation": "«Dieciséis» é dezesseis; «sesenta» é sessenta e «veintiséis» é vinte e seis.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "Como se escreve o número 90 por extenso em espanhol?",
+    "options": ["noventa", "nueve", "novecientos", "nonagésimo"],
+    "answer": 0,
+    "explanation": "90 escreve-se «noventa»; «nueve» é 9 e «novecientos» é 900.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "Na sequência dos ordinais «primero, segundo, ___, cuarto», a forma que falta é:",
+    "options": ["tercero", "tres", "tercer", "trece"],
+    "answer": 1,
+    "explanation": "O ordinal correspondente a três é «tercero», que se apocopa em «tercer» antes de substantivo masculino.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "Complete a frase com a forma correta: «No voy ___ fiesta porque estoy enfermo».",
+    "options": ["al", "de la", "a la", "del"],
+    "answer": 2,
+    "explanation": "Com o artigo feminino «la» não há contração: diz-se «a la fiesta».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-02",
+    "prompt": "O numeral «quinientos» equivale a que quantidade?",
+    "options": ["cinco", "cincuenta", "quince", "quinhentos"],
+    "answer": 3,
+    "explanation": "«Quinientos» é 500; «cincuenta» é 50 e «quince» é 15.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Qual pronome pessoal completa «___ somos estudiantes de intercambio»?",
+    "options": ["Yo", "Tú", "Ellos", "Nosotros"],
+    "answer": 3,
+    "explanation": "«Somos» é a forma da primeira pessoa do plural: «nosotros somos».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Na frase «___ duele la cabeza», o falante se refere a si mesmo. Qual pronome completa a lacuna?",
+    "options": ["Me", "Te", "Le", "Se"],
+    "answer": 0,
+    "explanation": "O pronome de objeto indireto «me» indica que a dor é do próprio falante: «me duele la cabeza».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Complete com o possessivo adequado: «___ hermanos viven en Madrid» (os meus irmãos).",
+    "options": ["Mi", "Míos", "Mis", "Mías"],
+    "answer": 2,
+    "explanation": "«Hermanos» é masculino plural, por isso o possessivo é «mis».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Qual interrogativo completa «¿___ es tu cumpleaños?», pergunta sobre a data?",
+    "options": ["Dónde", "Cuándo", "Quién", "Cómo"],
+    "answer": 1,
+    "explanation": "«Cuándo» pergunta sobre tempo ou data; «dónde» pergunta lugar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Escolha o interrogativo correto para «¿___ años tienes?».",
+    "options": ["Cuánto", "Cuánta", "Cuántas", "Cuántos"],
+    "answer": 3,
+    "explanation": "«Años» é masculino plural, então se usa «cuántos años».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Em «Ana compró flores y ___ puso en la mesa», o pronome substitui «flores». Qual é a forma correta?",
+    "options": ["las", "los", "les", "la"],
+    "answer": 0,
+    "explanation": "«Flores» é feminino plural, e o pronome de objeto direto correspondente é «las».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Qual possessivo tônico completa «Este libro es ___» (o livro é meu)?",
+    "options": ["mi", "mío", "mía", "míos"],
+    "answer": 1,
+    "explanation": "Depois do verbo «ser», usa-se a forma tônica «mío».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-03",
+    "prompt": "Complete com o pronome reflexivo: «Yo ___ levanto a las siete de la mañana».",
+    "options": ["se", "te", "me", "nos"],
+    "answer": 2,
+    "explanation": "O verbo «levantarse» é reflexivo; na primeira pessoa do singular usa-se «me levanto».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Qual demonstrativo indica algo próximo de quem fala? «___ libro que tengo en la mano es mío».",
+    "options": ["Ese", "Este", "Aquel", "Aquello"],
+    "answer": 1,
+    "explanation": "«Este» indica proximidade do falante; «ese» e «aquel» indicam distância.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Complete a frase apontando para uma casa distante: «___ casa de allá es muy antigua».",
+    "options": ["Esta", "Esa", "Estas", "Aquella"],
+    "answer": 3,
+    "explanation": "«Aquella» indica algo distante do falante e do ouvinte, e concorda com «casa» no feminino singular.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Qual é o plural correto de «el lápiz»?",
+    "options": ["los lápizes", "los lápices", "las lápices", "los lápises"],
+    "answer": 1,
+    "explanation": "Palavras terminadas em -z formam o plural trocando o z por c e acrescentando -es: lápiz → lápices.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Qual é o plural de «la ciudad»?",
+    "options": ["las ciudades", "las ciudads", "los ciudad", "las ciudad"],
+    "answer": 0,
+    "explanation": "Palavras terminadas em consoante acrescentam -es: ciudad → ciudades, mantendo o artigo «las».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Complete com a forma correta do adjetivo: «Las chicas son muy ___» (trabalhadoras).",
+    "options": ["trabajador", "trabajadora", "trabajadores", "trabajadoras"],
+    "answer": 3,
+    "explanation": "O adjetivo concorda com «chicas», feminino plural: «trabajadoras».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Complete com a forma apocopada adequada: «Es un ___ hombre» (grande).",
+    "options": ["grande", "gran", "grandes", "granda"],
+    "answer": 1,
+    "explanation": "Antes de substantivo singular, «grande» apocopa-se em «gran»: un gran hombre.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Qual forma completa corretamente «Una ___ decisión» (boa)?",
+    "options": ["bueno", "buena", "buenos", "buen"],
+    "answer": 1,
+    "explanation": "«Decisión» é feminino singular, por isso o adjetivo assume a forma «buena».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-04",
+    "prompt": "Qual é o feminino do adjetivo «feliz» em espanhol?",
+    "options": ["feliza", "felices", "feliz", "feliça"],
+    "answer": 2,
+    "explanation": "«Feliz» é invariável em gênero: «un hombre feliz» e «una mujer feliz».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com o presente do indicativo: «Yo ___ español en la escuela» (hablar).",
+    "options": ["hablas", "habla", "hablo", "hablamos"],
+    "answer": 2,
+    "explanation": "Na primeira pessoa do singular, os verbos em -ar recebem a terminação -o: yo hablo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com o pretérito indefinido: «Ayer ___ en casa de mis padres» (comer).",
+    "options": ["como", "comía", "comeré", "comí"],
+    "answer": 3,
+    "explanation": "O pretérito indefinido de «comer» na primeira pessoa é «comí», usado para ação concluída.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Qual forma do verbo «ir» completa «Nosotros ___ al parque los domingos»?",
+    "options": ["vamos", "van", "voy", "vas"],
+    "answer": 0,
+    "explanation": "«Ir» é irregular; na primeira pessoa do plural do presente: «nosotros vamos».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com o verbo «tener»: «Ella ___ veinte años».",
+    "options": ["tengo", "tiene", "tienes", "tienen"],
+    "answer": 1,
+    "explanation": "«Tener» sofre mudança de e para ie: «ella tiene».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com «ser» ou «estar»: «La sopa ___ caliente».",
+    "options": ["es", "son", "están", "está"],
+    "answer": 3,
+    "explanation": "Usa-se «estar» para estados temporários, como a temperatura da sopa: «la sopa está caliente».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com o pretérito indefinido de «hacer»: «Ayer yo ___ la tarea de casa».",
+    "options": ["hizo", "hacía", "hice", "haré"],
+    "answer": 2,
+    "explanation": "O pretérito indefinido de «hacer» na primeira pessoa é «hice».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com o verbo «conocer»: «Yo ___ a María desde 2020».",
+    "options": ["conoce", "conozco", "conocí", "conoceré"],
+    "answer": 1,
+    "explanation": "«Conocer» é irregular na primeira pessoa do presente: «yo conozco».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-05",
+    "prompt": "Complete com o verbo «dormir»: «Yo ___ ocho horas cada noche».",
+    "options": ["duermo", "duermes", "dormimos", "dormí"],
+    "answer": 0,
+    "explanation": "«Dormir» sofre mudança de o para ue: «yo duermo».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Complete com o pretérito imperfeito: «Cuando era niño, ___ en la calle» (jugar).",
+    "options": ["jugué", "jugaba", "jugaré", "juego"],
+    "answer": 1,
+    "explanation": "O pretérito imperfeito descreve ação habitual no passado: «cuando era niño, jugaba».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Complete com o pretérito perfecto compuesto: «Hoy ___ mucho para el examen» (estudiar).",
+    "options": ["estudié", "estudiaba", "he estudiado", "estudiaré"],
+    "answer": 2,
+    "explanation": "O pretérito perfecto compuesto («he estudiado») indica ação ocorrida no período atual, marcado por «hoy».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Complete com o futuro simples: «Mañana ___ a Lima con mi familia» (viajar).",
+    "options": ["viajaré", "viajo", "viajaba", "viajaría"],
+    "answer": 0,
+    "explanation": "O futuro simples de «viajar» na primeira pessoa é «viajaré».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Complete com o condicional simples: «Si tuviera dinero, ___ un coche» (comprar).",
+    "options": ["compro", "compré", "compraré", "compraría"],
+    "answer": 3,
+    "explanation": "O condicional «compraría» expressa a consequência de uma hipótese: «si tuviera dinero, compraría...».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Complete com o pluscuamperfecto: «Cuando llegué, ellos ya ___» (salir).",
+    "options": ["salieron", "han salido", "habían salido", "saldrían"],
+    "answer": 2,
+    "explanation": "O pluscuamperfecto («habían salido») indica ação anterior a outra ação passada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Complete com o pretérito indefinido: «Mientras cocinaba, el teléfono ___» (sonar).",
+    "options": ["sonó", "sonaba", "suena", "sonará"],
+    "answer": 0,
+    "explanation": "O pretérito indefinido «sonó» indica a interrupção pontual de uma ação em curso («mientras cocinaba»).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-06",
+    "prompt": "Na frase «Mañana lloverá en la ciudad», o futuro simples é empregado para indicar:",
+    "options": ["uma ordem", "uma previsão", "um hábito passado", "uma condição impossível"],
+    "answer": 1,
+    "explanation": "O futuro simples pode expressar previsão ou probabilidade sobre o futuro: «lloverá».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-07",
+    "prompt": "Complete com o presente do subjuntivo: «Espero que ___ pronto para la fiesta» (venir, tú).",
+    "options": ["vienes", "vendrás", "venir", "vengas"],
+    "answer": 3,
+    "explanation": "Após «espero que» usa-se o presente do subjuntivo: «vengas».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-07",
+    "prompt": "Qual forma de imperativo formal (usted) completa «___ más despacio, por favor»?",
+    "options": ["Hable", "Habla", "Hablo", "Hablar"],
+    "answer": 0,
+    "explanation": "O imperativo formal de «hablar» para «usted» é «hable».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-07",
+    "prompt": "Complete o imperativo negativo: «No ___ eso, por favor» (tú, comer).",
+    "options": ["come", "comer", "comes", "comas"],
+    "answer": 3,
+    "explanation": "O imperativo negativo de «tú» usa o subjuntivo: «no comas».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-07",
+    "prompt": "Complete com o gerúndio: «Estoy ___ una carta a mi abuela» (escribir).",
+    "options": ["escribo", "escrito", "escribiendo", "escribir"],
+    "answer": 2,
+    "explanation": "A perífrase «estar + gerúndio» indica ação em progresso: «estoy escribiendo».",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-espanhol",
+    "topic_slug": "em-espanhol-07",
+    "prompt": "Complete com o presente do subjuntivo: «Es necesario que los alumnos ___ más» (estudiar).",
+    "options": ["estudian", "estudien", "estudiarán", "estudiaron"],
+    "answer": 1,
+    "explanation": "A expressão «es necesario que» exige subjuntivo: «estudien».",
+    "source": "Banco SESEC 2026"
+  }
+]

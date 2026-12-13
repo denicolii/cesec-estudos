@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-01",
+    "prompt": "Os três gêneros literários clássicos são:",
+    "options": [
+      "épico, lírico e dramático.",
+      "romance, novela e conto.",
+      "soneto, ode e elegia.",
+      "tragédia, comédia e farsa."
+    ],
+    "answer": 0,
+    "explanation": "A divisão clássica distribui a literatura em épico (narrativa), lírico (expressão do eu) e dramático (texto para encenação).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-01",
+    "prompt": "O gênero épico caracteriza-se por:",
+    "options": [
+      "expressar apenas as emoções pessoais do eu lírico.",
+      "narrar feitos heroicos coletivos em tom grandioso.",
+      "representar conflitos somente por meio de rubricas.",
+      "negar qualquer vínculo com a memória de um povo."
+    ],
+    "answer": 1,
+    "explanation": "A epopeia narra ações de heróis que representam uma coletividade, com tom elevado e intervenção de forças sobre-humanas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-01",
+    "prompt": "Uma peça de teatro integra o gênero dramático porque:",
+    "options": [
+      "é escrita obrigatoriamente em versos decassílabos.",
+      "tem um narrador que conta a história em terceira pessoa.",
+      "foi feita para ser encenada, com diálogos e ação.",
+      "dispensa personagens e qualquer tipo de conflito."
+    ],
+    "answer": 2,
+    "explanation": "O texto dramático é construído para a representação cênica: a história se revela pela fala e pela ação das personagens.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-01",
+    "prompt": "No gênero lírico, chama-se \"eu lírico\":",
+    "options": [
+      "o ator que declama o poema no palco.",
+      "o leitor que interpreta o texto.",
+      "o personagem principal da narrativa.",
+      "a voz que expressa emoções no poema, distinta do autor real."
+    ],
+    "answer": 3,
+    "explanation": "O eu lírico é a voz construída no poema; não deve ser confundido automaticamente com a pessoa do poeta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-01",
+    "prompt": "Na estrutura de uma narrativa, o encadeamento das ações vividas pelos personagens é chamado de:",
+    "options": [
+      "enredo.",
+      "métrica.",
+      "rubrica.",
+      "estrofe."
+    ],
+    "answer": 0,
+    "explanation": "O enredo é a sequência de acontecimentos da narrativa, organizada em situação inicial, conflito e desfecho.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-02",
+    "prompt": "Nas cantigas de amor, o eu lírico é:",
+    "options": [
+      "uma mulher que lamenta a ausência do amado.",
+      "um homem que sofre pela dama e se declara seu vassalo.",
+      "um cavaleiro que satiriza os costumes da corte.",
+      "um narrador que conta aventuras do Rei Artur."
+    ],
+    "answer": 1,
+    "explanation": "Na cantiga de amor, o trovador assume a voz masculina e trata a amada como senhora a quem deve vassalagem e sofrimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-02",
+    "prompt": "A cantiga de amigo distingue-se da cantiga de amor sobretudo porque:",
+    "options": [
+      "é sempre escrita em castelhano.",
+      "tem tom satírico e linguagem grosseira.",
+      "apresenta eu lírico feminino e ambiente popular.",
+      "narra batalhas entre mouros e cristãos."
+    ],
+    "answer": 2,
+    "explanation": "Na cantiga de amigo quem fala é uma mulher, em geral moça do povo, que expressa saudade do amado em cenário campestre.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-02",
+    "prompt": "Nas cantigas satíricas medievais, o \"maldizer\" diferencia-se do \"escárnio\" por:",
+    "options": [
+      "elogiar os nobres de forma indireta.",
+      "ser sempre cantado em latim.",
+      "tratar apenas de temas religiosos.",
+      "fazer a crítica de modo direto e ofensivo."
+    ],
+    "answer": 3,
+    "explanation": "A cantiga de maldizer ataca abertamente e sem disfarces, enquanto a de escárnio critica por meio de ambiguidades e ironia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-02",
+    "prompt": "A prosa medieval portuguesa ficou conhecida principalmente pelas:",
+    "options": [
+      "novelas de cavalaria, como as do ciclo arturiano.",
+      "crônicas de viagem do século XIX.",
+      "cartas jesuítas de catequese no Brasil.",
+      "memórias de navegadores do século XVI."
+    ],
+    "answer": 0,
+    "explanation": "As novelas de cavalaria, com heróis e buscas místicas, foram a principal forma de prosa ficcional do período medieval.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-02",
+    "prompt": "A língua empregada pelos trovadores portugueses em suas cantigas era o:",
+    "options": [
+      "latim clássico.",
+      "galego-português.",
+      "castelhano moderno.",
+      "provençal falado em Lisboa."
+    ],
+    "answer": 1,
+    "explanation": "A lírica trovadoresca de Portugal e da Galiza foi registrada em galego-português, idioma dos cancioneiros medievais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-03",
+    "prompt": "O Classicismo português tem em \"Os Lusíadas\" seu grande poema épico, escrito por:",
+    "options": [
+      "Gil Vicente.",
+      "Sá de Miranda.",
+      "Luís de Camões.",
+      "Fernão Mendes Pinto."
+    ],
+    "answer": 2,
+    "explanation": "\"Os Lusíadas\", publicado em 1572 por Luís de Camões, canta os descobrimentos portugueses em moldes épicos clássicos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-03",
+    "prompt": "A literatura informativa produzida no Brasil colonial tinha como objetivo principal:",
+    "options": [
+      "cantar o amor cortês em moldes medievais.",
+      "defender a independência política da colônia.",
+      "criticar a catequese realizada pelos jesuítas.",
+      "descrever a terra e seus habitantes para informar a metrópole."
+    ],
+    "answer": 3,
+    "explanation": "Os textos informativos, como cartas e relatos de viagem, descreviam a nova terra, a natureza e os povos indígenas para conhecimento de Portugal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-03",
+    "prompt": "A poesia e o teatro do padre José de Anchieta serviram principalmente para:",
+    "options": [
+      "catequizar os indígenas e difundir a fé católica.",
+      "satirizar a corte portuguesa.",
+      "introduzir o romance psicológico no Brasil.",
+      "registrar as sessões da Inconfidência Mineira."
+    ],
+    "answer": 0,
+    "explanation": "A obra de Anchieta faz parte da literatura jesuítica, voltada à catequese dos indígenas e à consolidação do catolicismo na colônia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-03",
+    "prompt": "A medida nova, introduzida no Classicismo português, caracteriza-se pelo uso de:",
+    "options": [
+      "redondilhas maiores de sete sílabas poéticas.",
+      "versos decassílabos e formas como o soneto.",
+      "versos livres sem qualquer preocupação métrica.",
+      "quadras populares de origem oral."
+    ],
+    "answer": 1,
+    "explanation": "A medida nova substitui as redondilhas medievais por versos decassílabos, base do soneto e de outras formas renascentistas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-03",
+    "prompt": "A peça \"Auto da Barca do Inferno\", de Gil Vicente, pertence ao período de transição português conhecido como:",
+    "options": [
+      "Trovadorismo.",
+      "Barroco.",
+      "Humanismo.",
+      "Arcadismo."
+    ],
+    "answer": 2,
+    "explanation": "Gil Vicente é o principal nome do Humanismo português, momento de transição entre a Idade Média e o Classicismo renascentista.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-04",
+    "prompt": "Entre as marcas do Barroco está:",
+    "options": [
+      "a busca de clareza e simplicidade absolutas.",
+      "o elogio exclusivo da vida rural como refúgio.",
+      "a recusa de qualquer tema religioso.",
+      "o gosto pelo contraste, pelo exagero e pelos jogos de linguagem."
+    ],
+    "answer": 3,
+    "explanation": "O Barroco explora dualidades e contradições, com linguagem ornamentada, antíteses e hipérboles.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-04",
+    "prompt": "No Barroco, o cultismo corresponde a:",
+    "options": [
+      "um jogo formal com as palavras, com hipérbatos e vocabulário rebuscado.",
+      "um raciocínio lógico que encadeia ideias abstratas.",
+      "uma poesia de temas campestres e pastores.",
+      "uma prosa científica de estilo objetivo."
+    ],
+    "answer": 0,
+    "explanation": "O cultismo valoriza a forma da linguagem, com inversões sintáticas e palavras raras; já o conceptismo joga com as ideias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-04",
+    "prompt": "O poeta barroco brasileiro conhecido como \"Boca do Inferno\" é:",
+    "options": [
+      "Tomás Antônio Gonzaga.",
+      "Gregório de Matos.",
+      "Cláudio Manuel da Costa.",
+      "Basílio da Gama."
+    ],
+    "answer": 1,
+    "explanation": "Gregório de Matos, autor de poesia lírica, religiosa e satírica, recebeu o apelido de \"Boca do Inferno\" por suas críticas mordazes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-04",
+    "prompt": "O \"Sermão de Santo Antônio\", que compara os homens a peixes para criticar vícios, foi escrito por:",
+    "options": [
+      "Luís de Camões.",
+      "Machado de Assis.",
+      "Padre Antônio Vieira.",
+      "Aluísio Azevedo."
+    ],
+    "answer": 2,
+    "explanation": "Padre Antônio Vieira é o grande prosador do Barroco português, e seus sermões aliam argumentação engenhosa e crítica social.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-04",
+    "prompt": "Uma das palavras de ordem do Arcadismo é \"fugere urbem\", que significa:",
+    "options": [
+      "elogiar a agitação da vida na cidade grande.",
+      "negar a importância da natureza na poesia.",
+      "buscar a glória militar nas batalhas.",
+      "fugir da cidade em direção à vida simples no campo."
+    ],
+    "answer": 3,
+    "explanation": "O Arcadismo idealiza a vida campestre como refúgio de paz, em oposição aos vícios e ao barulho da cidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-04",
+    "prompt": "No Arcadismo brasileiro, Tomás Antônio Gonzaga é autor de:",
+    "options": [
+      "\"Marília de Dirceu\", poesia lírica amorosa ligada à Inconfidência Mineira.",
+      "\"O Cortiço\", romance naturalista sobre um cortiço carioca.",
+      "\"Iracema\", romance indianista do Romantismo.",
+      "\"Os Lusíadas\", epopeia sobre os descobrimentos."
+    ],
+    "answer": 0,
+    "explanation": "\"Marília de Dirceu\" reúne poemas amorosos de Gonzaga, poeta árcade e participante da Inconfidência Mineira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-05",
+    "prompt": "A primeira geração romântica brasileira destacou-se pelo:",
+    "options": [
+      "culto ao pessimismo e à morte.",
+      "nacionalismo e indianismo, com Gonçalves Dias.",
+      "engajamento abolicionista e condoreirismo.",
+      "rigor formal e pela arte pela arte."
+    ],
+    "answer": 1,
+    "explanation": "A primeira geração romântica busca afirmar a identidade nacional, exaltando a pátria e o índio como herói brasileiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-05",
+    "prompt": "O chamado \"mal do século\", marca da segunda geração romântica, expressa-se em:",
+    "options": [
+      "exaltação da vida urbana e do progresso.",
+      "confiança na ciência e no determinismo.",
+      "pessimismo, tédio e obsessão pela morte.",
+      "defesa da objetividade e da impassibilidade."
+    ],
+    "answer": 2,
+    "explanation": "A segunda geração romântica, ou ultra-romântica, cultiva a melancolia, o escapismo e a atração pela morte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-05",
+    "prompt": "A poesia condoreira da terceira geração romântica tem como principal nome:",
+    "options": [
+      "Olavo Bilac.",
+      "Cruz e Sousa.",
+      "Gonçalves Dias.",
+      "Castro Alves."
+    ],
+    "answer": 3,
+    "explanation": "Castro Alves é o grande poeta condoreiro, autor de versos de forte tom social e abolicionista, como \"O Navio Negreiro\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-05",
+    "prompt": "Uma característica recorrente da poesia romântica brasileira é:",
+    "options": [
+      "o subjetivismo e a idealização da mulher amada.",
+      "a preferência pelo soneto e pela métrica rigorosa.",
+      "o uso de sinestesias e de linguagem sugestiva.",
+      "a descrição científica dos tipos sociais."
+    ],
+    "answer": 0,
+    "explanation": "O lirismo romântico é marcado pela expressão do eu, pelo sentimentalismo e pela idealização do amor e da mulher.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-05",
+    "prompt": "O poema \"Canção do Exílio\", de Gonçalves Dias, constrói-se a partir:",
+    "options": [
+      "da sátira aos costumes da corte.",
+      "da saudade da pátria e da idealização da terra natal.",
+      "da narrativa de uma batalha medieval.",
+      "da denúncia do trabalho escravo nas fazendas."
+    ],
+    "answer": 1,
+    "explanation": "No exílio, o eu lírico compara a terra natal a um paraíso, expressando saudade e exaltação ufanista do Brasil.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-06",
+    "prompt": "O romance \"A Moreninha\", de Joaquim Manuel de Macedo, é um exemplo de romance romântico:",
+    "options": [
+      "indianista.",
+      "histórico.",
+      "urbano.",
+      "regionalista."
+    ],
+    "answer": 2,
+    "explanation": "O romance urbano retrata a vida social da cidade, com namoros, festas e costumes da burguesia, como em \"A Moreninha\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-06",
+    "prompt": "José de Alencar consolidou o romance indianista brasileiro com obras como:",
+    "options": [
+      "\"Vidas Secas\" e \"São Bernardo\".",
+      "\"O Cortiço\" e \"Casa de Pensão\".",
+      "\"Memórias Póstumas de Brás Cubas\" e \"Quincas Borba\".",
+      "\"Iracema\" e \"O Guarani\"."
+    ],
+    "answer": 3,
+    "explanation": "\"Iracema\" e \"O Guarani\" transformam o indígena em herói nobre, idealizado, marca do indianismo romântico de Alencar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-06",
+    "prompt": "\"Inocência\", de Visconde de Taunay, representa no Romantismo o romance:",
+    "options": [
+      "rural, ambientado no sertão.",
+      "de costumes urbanos.",
+      "histórico sobre a corte imperial.",
+      "indianista de exaltação do índio."
+    ],
+    "answer": 0,
+    "explanation": "\"Inocência\" é um romance rural: retrata a vida no sertão, com costumes locais e tipos humanos do interior.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-06",
+    "prompt": "O romance \"Memórias de um Sargento de Milícias\" tem como protagonista:",
+    "options": [
+      "um herói nobre e idealizado.",
+      "um anti-herói popular, Leonardo, que vive de expedientes.",
+      "uma índia que se apaixona por um colonizador.",
+      "um cientista que estuda a hereditariedade."
+    ],
+    "answer": 1,
+    "explanation": "Leonardo foge do modelo de herói romântico: é malandro, esperto e sobrevive de pequenos artifícios no Rio de Janeiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-06",
+    "prompt": "Uma marca típica da prosa romântica brasileira é:",
+    "options": [
+      "o determinismo biológico e o cientificismo.",
+      "a análise psicológica irônica e ambígua.",
+      "a idealização dos personagens e o final sentimental feliz.",
+      "a linguagem fragmentada e experimental."
+    ],
+    "answer": 2,
+    "explanation": "A prosa romântica costuma idealizar o amor e os personagens, com enredos lineares que caminham para um desfecho feliz.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-07",
+    "prompt": "O Realismo brasileiro costuma ser inaugurado por:",
+    "options": [
+      "\"O Guarani\", de José de Alencar.",
+      "\"O Cortiço\", de Aluísio Azevedo.",
+      "\"Os Sertões\", de Euclides da Cunha.",
+      "\"Memórias Póstumas de Brás Cubas\", de Machado de Assis."
+    ],
+    "answer": 3,
+    "explanation": "Publicado em 1881, \"Memórias Póstumas de Brás Cubas\" rompe com o Romantismo e inaugura o Realismo no Brasil.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-07",
+    "prompt": "No Naturalismo, a conduta das personagens é explicada principalmente:",
+    "options": [
+      "pelo meio, pela herança biológica e pelo instinto.",
+      "pela livre escolha racional e moral.",
+      "pela intervenção divina na história.",
+      "pelas convenções da arte pela arte."
+    ],
+    "answer": 0,
+    "explanation": "O Naturalismo aplica ideias cientificistas à literatura: o comportamento humano é visto como resultado do meio e da hereditariedade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-07",
+    "prompt": "Em \"O Cortiço\", de Aluísio Azevedo, o cortiço funciona como:",
+    "options": [
+      "cenário secundário sem importância para a trama.",
+      "personagem coletivo que determina o destino dos moradores.",
+      "espaço idealizado e harmônico da vida urbana.",
+      "alegoria religiosa da salvação dos pobres."
+    ],
+    "answer": 1,
+    "explanation": "O cortiço ganha força de personagem: o ambiente coletivo molda os destinos e os instintos dos moradores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-07",
+    "prompt": "Em \"Dom Casmurro\", a dúvida sobre a traição de Capitu é reforçada pelo fato de o narrador:",
+    "options": [
+      "ser onisciente e imparcial.",
+      "narrar em terceira pessoa.",
+      "ser Bentinho, envolvido e ciumento, o que torna seu relato suspeito.",
+      "contar a história por cartas de outros personagens."
+    ],
+    "answer": 2,
+    "explanation": "Bentinho narra em primeira pessoa e seu ciúme compromete a objetividade, deixando a traição como hipótese nunca confirmada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-07",
+    "prompt": "A principal diferença entre Realismo e Naturalismo está em que o Naturalismo:",
+    "options": [
+      "valoriza a fantasia e o sonho.",
+      "recusa qualquer tema social.",
+      "defende o retorno ao ideal medieval.",
+      "acentua o determinismo e a visão cientificista do ser humano."
+    ],
+    "answer": 3,
+    "explanation": "Ambos criticam a sociedade, mas o Naturalismo radicaliza o determinismo biológico e ambiental e a observação científica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-07",
+    "prompt": "A obra \"O Ateneu\", de Raul Pompeia, narra:",
+    "options": [
+      "a experiência de Sérgio em um internato, com crítica ao ambiente educacional.",
+      "a vida de um cortiço na periferia do Rio de Janeiro.",
+      "as aventuras de um índio romântico idealizado.",
+      "a trajetória de um escravo fugido no sul do país."
+    ],
+    "answer": 0,
+    "explanation": "\"O Ateneu\" é um romance de formação: Sérgio recorda o internato, revelando com ironia os mecanismos de poder do colégio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-08",
+    "prompt": "O Parnasianismo brasileiro defende:",
+    "options": [
+      "a poesia engajada e de temática social.",
+      "a arte pela arte, com rigor formal e preferência pelo soneto.",
+      "a linguagem coloquial e o verso livre.",
+      "a sugestão e a musicalidade como centro do poema."
+    ],
+    "answer": 1,
+    "explanation": "O Parnasianismo cultiva a forma perfeita, o soneto, a rima rica e o vocabulário culto, defendendo a arte desinteressada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-08",
+    "prompt": "O poema \"Profissão de Fé\", que compara o poeta a um ourives da palavra, é de:",
+    "options": [
+      "Cruz e Sousa.",
+      "Alphonsus de Guimaraens.",
+      "Olavo Bilac.",
+      "Castro Alves."
+    ],
+    "answer": 2,
+    "explanation": "Olavo Bilac, maior nome do Parnasianismo brasileiro, defende em \"Profissão de Fé\" o trabalho artesanal e rigoroso com o verso.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-08",
+    "prompt": "O Simbolismo brasileiro tem como principal poeta:",
+    "options": [
+      "Alberto de Oliveira.",
+      "Raimundo Correia.",
+      "Olavo Bilac.",
+      "Cruz e Sousa."
+    ],
+    "answer": 3,
+    "explanation": "Cruz e Sousa é o nome central do Simbolismo no Brasil, autor de \"Broquéis\" e \"Missal\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-08",
+    "prompt": "Entre as características do Simbolismo está:",
+    "options": [
+      "a sinestesia e a valorização da musicalidade e da sugestão.",
+      "o culto do soneto e da rima rica.",
+      "a descrição objetiva de tipos sociais.",
+      "o humor e a ironia como recursos centrais."
+    ],
+    "answer": 0,
+    "explanation": "O Simbolismo busca sugerir sensações por meio do som das palavras, usando sinestesias, musicalidade e misticismo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-08",
+    "prompt": "A obra \"Broquéis\", de Cruz e Sousa, pertence ao:",
+    "options": [
+      "Parnasianismo.",
+      "Simbolismo.",
+      "Romantismo.",
+      "Arcadismo."
+    ],
+    "answer": 1,
+    "explanation": "\"Broquéis\", de 1893, é considerada a obra inaugural do Simbolismo no Brasil.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-09",
+    "prompt": "A Semana de Arte Moderna aconteceu em:",
+    "options": [
+      "1822, na Bahia.",
+      "1893, no Rio de Janeiro.",
+      "1922, em São Paulo.",
+      "1930, em Minas Gerais."
+    ],
+    "answer": 2,
+    "explanation": "Realizada no Teatro Municipal de São Paulo em fevereiro de 1922, a Semana marcou o início oficial do Modernismo brasileiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-09",
+    "prompt": "A exposição de Anita Malfatti em 1917 foi importante porque:",
+    "options": [
+      "consolidou o gosto acadêmico na pintura brasileira.",
+      "defendeu o retorno ao estilo parnasiano.",
+      "foi elogiada por todos os críticos da época.",
+      "trouxe linguagem expressionista e provocou reação conservadora."
+    ],
+    "answer": 3,
+    "explanation": "A mostra de Anita Malfatti introduziu traços expressionistas e sofreu ataques, como o artigo de Monteiro Lobato, tornando-se símbolo da renovação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-09",
+    "prompt": "Entre as propostas da primeira fase modernista está:",
+    "options": [
+      "a ruptura com o academicismo e o uso do verso livre.",
+      "o respeito às regras fixas do soneto parnasiano.",
+      "a valorização da linguagem erudita e latinizada.",
+      "a recusa de qualquer tema nacional."
+    ],
+    "answer": 0,
+    "explanation": "Os modernistas de 1922 rompem com as formas acadêmicas, adotam verso livre e linguagem coloquial e valorizam a cultura nacional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-09",
+    "prompt": "\"Macunaíma\", de Mário de Andrade, é definido pelo autor como:",
+    "options": [
+      "um romance histórico sobre a corte imperial.",
+      "uma rapsódia que reúne lendas e traços da cultura popular brasileira.",
+      "um livro de memórias da infância paulista.",
+      "uma coletânea de sonetos simbolistas."
+    ],
+    "answer": 1,
+    "explanation": "Mário de Andrade chamou \"Macunaíma\" de rapsódia, pois o livro combina lendas indígenas, ditos populares e elementos de várias regiões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-09",
+    "prompt": "O Pré-Modernismo é considerado uma fase de transição porque:",
+    "options": [
+      "já aplica integralmente as técnicas da Semana de 1922.",
+      "abandona a literatura do século XIX e cria a poesia concreta.",
+      "convive com traços antigos, mas expõe a realidade social brasileira.",
+      "é posterior à geração de 45."
+    ],
+    "answer": 2,
+    "explanation": "Autores como Euclides da Cunha e Lima Barreto mantêm recursos do século XIX, mas denunciam problemas sociais e regionais do país.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-10",
+    "prompt": "A primeira geração modernista, também chamada heroica, tem como nomes centrais:",
+    "options": [
+      "Graciliano Ramos e Rachel de Queiroz.",
+      "João Cabral de Melo Neto e Clarice Lispector.",
+      "Castro Alves e Gonçalves Dias.",
+      "Mário de Andrade e Oswald de Andrade."
+    ],
+    "answer": 3,
+    "explanation": "A fase heroica (1922-1930) é liderada por Mário e Oswald de Andrade, empenhados na renovação estética e na afirmação nacional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-10",
+    "prompt": "O romance de 1930, da segunda geração modernista, caracteriza-se por:",
+    "options": [
+      "temática social e regionalista, com denúncia das desigualdades.",
+      "culto da forma e rejeição do engajamento.",
+      "retorno ao indianismo romântico.",
+      "poesia bucólica de temas pastoris."
+    ],
+    "answer": 0,
+    "explanation": "A prosa de 30 volta-se para o Nordeste e para as camadas pobres, denunciando seca, miséria e exploração, como em \"Vidas Secas\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-10",
+    "prompt": "\"Vidas Secas\", de Graciliano Ramos, narra a vida de:",
+    "options": [
+      "uma família aristocrática do Rio de Janeiro.",
+      "Fabiano, Sinhá Vitória e seus filhos, retirantes do sertão.",
+      "um cortiço de imigrantes em São Paulo.",
+      "um internato de meninos ricos."
+    ],
+    "answer": 1,
+    "explanation": "O romance acompanha uma família de retirantes que foge da seca, com linguagem enxuta e forte crítica social.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-10",
+    "prompt": "A terceira geração modernista, ligada à \"Geração de 45\", buscou:",
+    "options": [
+      "a abolição de toda métrica e de toda rima.",
+      "o retorno ao romantismo indianista.",
+      "o rigor formal e a poesia depurada, com destaque para João Cabral de Melo Neto.",
+      "a valorização exclusiva da cor local e do folclore."
+    ],
+    "answer": 2,
+    "explanation": "A Geração de 45 reagiu ao verso livre da fase heroica e valorizou o rigor construtivo, tendo João Cabral como poeta exemplar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-literatura",
+    "topic_slug": "em-literatura-10",
+    "prompt": "\"No meio do caminho\", de Carlos Drummond de Andrade, causou estranheza porque:",
+    "options": [
+      "retomava a métrica rigorosa dos sonetos parnasianos.",
+      "narrava uma aventura de cavaleiros medievais.",
+      "descrevia cientificamente a vida em um cortiço.",
+      "repetia versos e tratava de um fato banal, rompendo com o lirismo tradicional."
+    ],
+    "answer": 3,
+    "explanation": "O poema chocou pelo tom prosaico e pela repetição do verso da pedra, mostrando a liberdade formal e o cotidiano como matéria poética.",
+    "source": "Banco SESEC 2026"
+  }
+]

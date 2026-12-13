@@ -1,0 +1,506 @@
+[
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-01",
+    "prompt": "A passagem direta de uma substância do estado sólido para o estado gasoso, sem passar pelo estado líquido, recebe o nome de:",
+    "options": ["Fusão", "Sublimação", "Condensação", "Solidificação"],
+    "answer": 1,
+    "explanation": "A sublimação é a mudança direta do estado sólido para o gasoso, sem a etapa líquida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-01",
+    "prompt": "Qual dos sistemas abaixo é classificado como mistura heterogênea?",
+    "options": ["Água com sal completamente dissolvido", "Álcool etílico e água", "Ar atmosférico filtrado", "Água e óleo"],
+    "answer": 3,
+    "explanation": "Água e óleo não se misturam e formam duas fases visíveis, o que caracteriza uma mistura heterogênea.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-01",
+    "prompt": "Uma amostra de 300 g de certo material ocupa um volume de 60 cm³. Qual é a densidade desse material?",
+    "options": ["5,0 g/cm³", "0,2 g/cm³", "3,6 g/cm³", "18 g/cm³"],
+    "answer": 0,
+    "explanation": "A densidade é a massa dividida pelo volume: 300 g ÷ 60 cm³ = 5,0 g/cm³.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-01",
+    "prompt": "Para separar dois líquidos miscíveis que possuem pontos de ebulição diferentes, o método mais adequado é a:",
+    "options": ["Destilação fracionada", "Filtração simples", "Decantação", "Catação"],
+    "answer": 0,
+    "explanation": "A destilação fracionada separa líquidos miscíveis explorando a diferença entre seus pontos de ebulição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-01",
+    "prompt": "O diamante e a grafite são formas diferentes do mesmo elemento químico, o carbono. Essas formas são chamadas de:",
+    "options": ["Isótopos", "Isômeros", "Alótropos", "Isóbaros"],
+    "answer": 2,
+    "explanation": "Diamante e grafite são alótropos do carbono, pois têm o mesmo elemento em arranjos atômicos diferentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-01",
+    "prompt": "Qual característica permite distinguir uma substância pura de uma mistura durante a mudança de estado físico?",
+    "options": ["Ponto de fusão constante durante a mudança de estado", "Densidade que varia com o tempo", "Cor sempre diferente da mistura", "Condutividade elétrica obrigatória"],
+    "answer": 0,
+    "explanation": "Substâncias puras fundem a uma temperatura constante; misturas fundem em uma faixa de temperatura.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-02",
+    "prompt": "O experimento de Rutherford, com partículas alfa bombardeadas contra uma fina lâmina de ouro, permitiu concluir que:",
+    "options": ["Os elétrons ficam dentro do núcleo", "O núcleo é pequeno e positivamente carregado", "O átomo é indivisível e maciço", "A massa está espalhada uniformemente pelo átomo"],
+    "answer": 1,
+    "explanation": "O desvio de algumas partículas alfa mostrou que a carga positiva e a maior parte da massa estão num núcleo pequeno.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-02",
+    "prompt": "Segundo o modelo atômico de Bohr, os elétrons de um átomo:",
+    "options": ["Formam uma esfera maciça e indivisível", "Ficam dentro do núcleo junto aos prótons", "Distribuem-se numa nuvem sem níveis definidos", "Ocupam níveis de energia quantizados"],
+    "answer": 3,
+    "explanation": "No modelo de Bohr, os elétrons ocupam níveis de energia quantizados e bem definidos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-02",
+    "prompt": "Dois átomos são considerados isótopos quando apresentam:",
+    "options": ["Mesmo número de massa e diferentes números de prótons", "Mesmo número de nêutrons e diferentes números de prótons", "Mesmo número de elétrons e diferentes números de nêutrons", "Mesmo número de prótons e diferentes números de nêutrons"],
+    "answer": 3,
+    "explanation": "Isótopos têm o mesmo número de prótons, pois são do mesmo elemento, e diferentes números de nêutrons.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-02",
+    "prompt": "Os elementos químicos reunidos na família 17 da tabela periódica são conhecidos como:",
+    "options": ["Metais alcalinos", "Gases nobres", "Halogênios", "Metais alcalinoterrosos"],
+    "answer": 2,
+    "explanation": "A família 17 reúne os halogênios, como flúor, cloro, bromo e iodo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-02",
+    "prompt": "Um átomo de sódio (Z = 11) tem distribuição eletrônica 1s² 2s² 2p⁶ 3s¹. Em qual grupo e período ele se localiza?",
+    "options": ["Grupo 2, período 3", "Grupo 17, período 3", "Grupo 1, período 2", "Grupo 1, período 3"],
+    "answer": 3,
+    "explanation": "Como a distribuição termina em 3s¹, o sódio está no grupo 1 e no período 3 da tabela periódica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-02",
+    "prompt": "Comparando o sódio (Na) e o potássio (K), qual átomo possui maior raio atômico e por quê?",
+    "options": ["O sódio, pois tem menos camadas eletrônicas", "O potássio, pois tem mais camadas eletrônicas", "Os dois têm o mesmo raio", "O hidrogênio, pois é o menor átomo"],
+    "answer": 1,
+    "explanation": "O potássio tem mais camadas eletrônicas que o sódio, por isso seu raio atômico é maior.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-03",
+    "prompt": "Na formação do cloreto de sódio (NaCl), a ligação química ocorre por:",
+    "options": ["Transferência de elétrons do sódio para o cloro", "Compartilhamento de elétrons entre dois ametais", "Atração entre dois cátions", "Formação de uma nuvem eletrônica comum a todos os átomos"],
+    "answer": 0,
+    "explanation": "Na ligação iônica há transferência de elétrons do metal (sódio) para o ametal (cloro).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-03",
+    "prompt": "A condutividade elétrica dos metais é explicada pelo modelo da ligação metálica, segundo o qual:",
+    "options": ["A ligação é iônica, com transferência definitiva de elétrons", "As moléculas são unidas por pontes de hidrogênio", "Os elétrons livres permitem conduzir corrente elétrica", "Os átomos não compartilham nem transferem elétrons"],
+    "answer": 2,
+    "explanation": "Nos metais, os elétrons livres formam uma espécie de mar eletrônico que permite conduzir corrente elétrica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-03",
+    "prompt": "O elevado ponto de ebulição da água, quando comparado ao de moléculas de massa semelhante, deve-se principalmente às:",
+    "options": ["Forças de London", "Ligações iônicas", "Interações dipolo-dipolo comuns", "Ligações de hidrogênio"],
+    "answer": 3,
+    "explanation": "As ligações de hidrogênio entre as moléculas de água são fortes e elevam seu ponto de ebulição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-03",
+    "prompt": "A molécula de CO₂ possui ligações covalentes polares, mas é considerada apolar porque:",
+    "options": ["O CO₂ é polar, pois contém ligações polares", "A geometria linear faz os dipolos das ligações se cancelarem", "O CO₂ não possui ligações covalentes", "O CO₂ é iônico e por isso não tem dipolos"],
+    "answer": 1,
+    "explanation": "Na geometria linear do CO₂, os dipolos das duas ligações se cancelam, resultando em molécula apolar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-03",
+    "prompt": "No estado gasoso, as moléculas de HCl interagem principalmente por meio de:",
+    "options": ["Ligações de hidrogênio", "Forças de London apenas", "Interações dipolo-dipolo", "Ligações iônicas"],
+    "answer": 2,
+    "explanation": "O HCl é uma molécula polar, e suas moléculas se atraem por interações dipolo-dipolo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-03",
+    "prompt": "Qual das substâncias abaixo é formada apenas por ligações covalentes?",
+    "options": ["NaCl", "H₂O", "KCl", "CaO"],
+    "answer": 1,
+    "explanation": "A água é formada por ligações covalentes entre hidrogênio e oxigênio; NaCl, KCl e CaO são iônicos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-04",
+    "prompt": "Quais são os coeficientes que balanceiam corretamente a combustão do metano: CH₄ + O₂ → CO₂ + H₂O?",
+    "options": ["1, 1, 1, 2", "1, 2, 1, 2", "2, 2, 1, 2", "1, 2, 2, 2"],
+    "answer": 1,
+    "explanation": "A equação balanceada é CH₄ + 2 O₂ → CO₂ + 2 H₂O, com coeficientes 1, 2, 1 e 2.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-04",
+    "prompt": "Na combustão completa do carbono, 24 g de carbono reagem totalmente com oxigênio formando CO₂. Qual massa de CO₂ é produzida? (C = 12 g/mol; CO₂ = 44 g/mol)",
+    "options": ["44 g", "56 g", "88 g", "100 g"],
+    "answer": 2,
+    "explanation": "24 g de carbono correspondem a 2 mol, que produzem 2 mol de CO₂, ou seja, 88 g.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-04",
+    "prompt": "Qual é a função de um catalisador em uma reação química?",
+    "options": ["Diminui a energia de ativação sem alterar a variação de entalpia", "Aumenta a energia de ativação da reação", "Aumenta a massa dos produtos formados", "Desloca o equilíbrio para o lado dos reagentes"],
+    "answer": 0,
+    "explanation": "O catalisador reduz a energia de ativação e acelera a reação, mas não altera o ΔH do processo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-04",
+    "prompt": "Por que, em geral, o aumento da temperatura acelera uma reação química?",
+    "options": ["Porque diminui a massa dos reagentes", "Porque elimina a energia de ativação", "Porque transforma reagentes em catalisadores", "Porque aumenta a frequência de colisões com energia suficiente"],
+    "answer": 3,
+    "explanation": "Com maior temperatura, ocorrem mais colisões com energia suficiente para romper ligações e formar produtos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-04",
+    "prompt": "Um comprimido efervescente dissolve-se mais rapidamente quando pulverizado porque a pulverização:",
+    "options": ["Aumenta a superfície de contato entre os reagentes", "Aumenta a energia de ativação", "Diminui a temperatura do sistema", "Reduz a concentração dos reagentes"],
+    "answer": 0,
+    "explanation": "Pulverizar aumenta a superfície de contato, o que eleva a velocidade da reação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-04",
+    "prompt": "A equação 2 H₂O₂ → 2 H₂O + O₂ representa qual tipo de reação química?",
+    "options": ["Síntese", "Simples troca", "Dupla troca", "Decomposição"],
+    "answer": 3,
+    "explanation": "Uma substância que se decompõe em duas ou mais substâncias sofre uma reação de decomposição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-05",
+    "prompt": "Em uma reação exotérmica, a variação de entalpia (ΔH) é:",
+    "options": ["Negativa, pois há liberação de calor", "Positiva, pois há absorção de calor", "Nula, pois não há troca de calor", "Negativa, pois há absorção de calor"],
+    "answer": 0,
+    "explanation": "Reações exotérmicas liberam calor para o ambiente e apresentam variação de entalpia negativa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-05",
+    "prompt": "Em uma reação, a entalpia dos reagentes é 500 kJ e a entalpia dos produtos é 300 kJ. Qual é a variação de entalpia (ΔH)?",
+    "options": ["Absorve 200 kJ", "Libera 800 kJ", "Libera 200 kJ", "Absorve 800 kJ"],
+    "answer": 2,
+    "explanation": "ΔH = entalpia dos produtos - entalpia dos reagentes = 300 - 500 = -200 kJ, ou seja, libera 200 kJ.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-05",
+    "prompt": "Em um gráfico de energia de uma reação, a energia de ativação corresponde à diferença entre:",
+    "options": ["A entalpia dos produtos e a dos reagentes", "O pico da curva e a entalpia dos reagentes", "A entalpia dos reagentes e a dos produtos", "A energia dos produtos e zero"],
+    "answer": 1,
+    "explanation": "A energia de ativação é a diferença entre o topo da curva de energia e a entalpia dos reagentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-05",
+    "prompt": "Qual é a entalpia padrão de formação do gás oxigênio (O₂) em sua forma mais estável?",
+    "options": ["-393 kJ/mol", "-286 kJ/mol", "A entalpia de formação do O₂ não é definida", "0 kJ/mol"],
+    "answer": 3,
+    "explanation": "A entalpia de formação de substâncias simples na forma mais estável, como o O₂, é igual a zero.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-05",
+    "prompt": "Durante a quebra de ligações químicas, o que ocorre com a energia?",
+    "options": ["É absorvida", "É liberada", "Não há energia envolvida", "A massa do sistema aumenta"],
+    "answer": 0,
+    "explanation": "Romper ligações exige absorção de energia, enquanto a formação de ligações libera energia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-06",
+    "prompt": "Para a reação N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), qual é a expressão correta da constante de equilíbrio Kc?",
+    "options": ["[NH₃]² / ([N₂] · [H₂])", "([N₂] · [H₂]³) / [NH₃]²", "[NH₃]² / ([N₂] · [H₂]³)", "([N₂] · [H₂]³) / [NH₃]"],
+    "answer": 2,
+    "explanation": "O Kc é o produto das concentrações dos produtos elevadas aos coeficientes dividido pelo dos reagentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-06",
+    "prompt": "No sistema N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), um aumento da pressão total desloca o equilíbrio:",
+    "options": ["Para a direita, formando mais NH₃", "Para a esquerda, formando mais N₂", "Nenhuma alteração ocorre", "Para o lado de maior volume gasoso"],
+    "answer": 0,
+    "explanation": "Com mais pressão, o sistema se desloca para o lado com menor número de mols gasosos, ou seja, para a direita.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-06",
+    "prompt": "Qual é o efeito de um catalisador sobre um sistema em equilíbrio químico?",
+    "options": ["Altera a constante de equilíbrio", "Aumenta a quantidade de produtos no equilíbrio", "Desloca o equilíbrio para os reagentes", "Acelera o alcance do equilíbrio sem alterar sua posição"],
+    "answer": 3,
+    "explanation": "O catalisador acelera igualmente as reações direta e inversa e não desloca a posição do equilíbrio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-06",
+    "prompt": "Na reação N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), a adição de mais gás nitrogênio:",
+    "options": ["Desloca o equilíbrio para a esquerda", "Não altera o equilíbrio", "Diminui a constante Kc", "Desloca o equilíbrio para a direita"],
+    "answer": 3,
+    "explanation": "Adicionar N₂ aumenta a concentração de reagente, e o sistema consome parte dele formando mais NH₃.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-06",
+    "prompt": "Para a reação exotérmica 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g), um aumento de temperatura:",
+    "options": ["Desloca o equilíbrio para a direita", "Desloca o equilíbrio para a esquerda", "Aumenta a quantidade de SO₃", "Não afeta o equilíbrio"],
+    "answer": 1,
+    "explanation": "Como a reação direta é exotérmica, aumentar a temperatura favorece a reação inversa, endotérmica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-06",
+    "prompt": "Um valor muito grande da constante de equilíbrio Kc indica que, no equilíbrio:",
+    "options": ["Há predominância de reagentes", "A reação não ocorre", "A reação é sempre muito rápida", "Há predominância de produtos"],
+    "answer": 3,
+    "explanation": "Um Kc grande significa que as concentrações dos produtos são altas no equilíbrio, predominando sobre os reagentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-07",
+    "prompt": "Qual é a quantidade de matéria, em mols, em 36 g de água? (H₂O = 18 g/mol)",
+    "options": ["1 mol", "2 mol", "18 mol", "36 mol"],
+    "answer": 1,
+    "explanation": "A massa molar da água é 18 g/mol, portanto 36 g correspondem a 2 mol.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-07",
+    "prompt": "Dissolvem-se 0,5 mol de um soluto em água até completar 2 L de solução. Qual é a concentração em mol/L?",
+    "options": ["0,25 mol/L", "0,5 mol/L", "1,0 mol/L", "2,0 mol/L"],
+    "answer": 0,
+    "explanation": "A molaridade é 0,5 mol ÷ 2 L = 0,25 mol/L.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-07",
+    "prompt": "Uma solução foi preparada dissolvendo 20 g de soluto em água até completar 500 mL. Qual é a concentração comum em g/L?",
+    "options": ["10 g/L", "20 g/L", "40 g/L", "80 g/L"],
+    "answer": 2,
+    "explanation": "500 mL equivalem a 0,5 L; assim, 20 g ÷ 0,5 L = 40 g/L.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-07",
+    "prompt": "Diluem-se 100 mL de uma solução 2,0 mol/L até o volume final de 500 mL. Qual é a nova concentração?",
+    "options": ["0,2 mol/L", "0,4 mol/L", "1,0 mol/L", "4,0 mol/L"],
+    "answer": 1,
+    "explanation": "Pela diluição, C₁V₁ = C₂V₂: 2,0 × 100 = C₂ × 500, logo C₂ = 0,4 mol/L.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-07",
+    "prompt": "Quantas moléculas existem em 0,5 mol de uma substância? (Use 6,0 × 10²³ mol⁻¹)",
+    "options": ["1,5 × 10²³", "12 × 10²³", "3,0 × 10²³", "6,0 × 10²³"],
+    "answer": 2,
+    "explanation": "Meio mol contém 0,5 × 6,0 × 10²³ = 3,0 × 10²³ moléculas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-07",
+    "prompt": "Dissolveram-se 10 g de sal em 90 g de água. Qual é a porcentagem em massa do sal na solução?",
+    "options": ["5%", "11%", "90%", "10%"],
+    "answer": 3,
+    "explanation": "A massa da solução é 10 g + 90 g = 100 g, então o sal representa 10% da massa total.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-08",
+    "prompt": "Uma solução apresenta concentração de íons H⁺ igual a 1 × 10⁻³ mol/L. Qual é o pH e o caráter dessa solução?",
+    "options": ["pH = 3, solução ácida", "pH = 11, solução básica", "pH = 3, solução básica", "pH = 7, solução neutra"],
+    "answer": 0,
+    "explanation": "pH = -log(1 × 10⁻³) = 3; como o pH é menor que 7, a solução é ácida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-08",
+    "prompt": "Uma solução aquosa tem pOH igual a 4. Qual é o seu pH?",
+    "options": ["pH = 4", "pH = 6", "pH = 10", "pH = 14"],
+    "answer": 2,
+    "explanation": "Como pH + pOH = 14, então pH = 14 - 4 = 10, indicando solução básica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-08",
+    "prompt": "A reação de neutralização entre ácido clorídrico (HCl) e hidróxido de sódio (NaOH) produz:",
+    "options": ["NaCl + H₂", "NaClO + H₂", "NaCl + H₂O", "NaH + Cl₂"],
+    "answer": 2,
+    "explanation": "HCl + NaOH → NaCl + H₂O é a neutralização típica de um ácido forte com uma base forte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-08",
+    "prompt": "Qual das espécies abaixo é classificada como ácido forte?",
+    "options": ["Ácido acético", "Ácido carbônico", "Amônia", "Ácido clorídrico"],
+    "answer": 3,
+    "explanation": "O ácido clorídrico é um ácido forte; acético e carbônico são fracos, e a amônia é uma base.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-08",
+    "prompt": "Em meio ácido, o indicador fenolftaleína apresenta qual coloração?",
+    "options": ["Rosa", "Incolor", "Azul", "Amarelo"],
+    "answer": 1,
+    "explanation": "A fenolftaleína é incolor em meio ácido e fica rosa em meio básico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-08",
+    "prompt": "Uma solução aquosa apresenta concentração de íons OH⁻ igual a 1 × 10⁻² mol/L. Qual é o seu pH?",
+    "options": ["pH = 12", "pH = 2", "pH = 7", "pH = 14"],
+    "answer": 0,
+    "explanation": "[OH⁻] = 10⁻² mol/L fornece pOH = 2 e, portanto, pH = 14 - 2 = 12.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-09",
+    "prompt": "A adição de um soluto não volátil a um solvente provoca qual efeito sobre a pressão de vapor da solução?",
+    "options": ["Aumenta a pressão de vapor", "Diminui a pressão de vapor", "Não altera a pressão de vapor", "Impede totalmente a ebulição"],
+    "answer": 1,
+    "explanation": "A presença de um soluto não volátil reduz a pressão de vapor do solvente na solução.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-09",
+    "prompt": "Por que se espalha sal nas estradas cobertas de gelo em regiões frias?",
+    "options": ["Porque o sal diminui a temperatura de congelamento da água", "Porque o sal aumenta a temperatura de congelamento da água", "Porque o sal não interfere no gelo", "Porque o sal aumenta a pressão de vapor da água"],
+    "answer": 0,
+    "explanation": "O sal provoca abaixamento do ponto de congelamento, dificultando a formação e a manutenção do gelo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-09",
+    "prompt": "Ao dissolver sal de cozinha em água, o ponto de ebulição da solução, em relação à água pura:",
+    "options": ["Diminui", "Permanece igual", "Varia de forma imprevisível", "Aumenta"],
+    "answer": 3,
+    "explanation": "A adição de soluto eleva o ponto de ebulição da solução, fenômeno chamado de ebulioscopia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-09",
+    "prompt": "No processo de osmose, o solvente atravessa uma membrana semipermeável:",
+    "options": ["Do meio mais concentrado para o menos concentrado", "Do meio menos concentrado para o mais concentrado", "Apenas na forma de solutos dissolvidos", "Igualmente nos dois sentidos, sempre"],
+    "answer": 1,
+    "explanation": "Na osmose, o solvente passa espontaneamente para a solução mais concentrada, onde há menor quantidade de solvente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-10",
+    "prompt": "Qual das fontes de energia abaixo é um combustível fóssil?",
+    "options": ["Etanol", "Carvão mineral", "Energia solar", "Energia eólica"],
+    "answer": 1,
+    "explanation": "O carvão mineral é um combustível fóssil, formado a partir de restos de seres vivos ao longo de milhões de anos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-10",
+    "prompt": "O etanol (C₂H₅OH) pertence a qual função orgânica?",
+    "options": ["Aldeído", "Cetona", "Álcool", "Ácido carboxílico"],
+    "answer": 2,
+    "explanation": "O etanol pertence à função álcool, caracterizada pela presença do grupo hidroxila (OH) ligado a carbono saturado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-10",
+    "prompt": "O ácido acético (CH₃COOH), presente no vinagre, é classificado como:",
+    "options": ["Ácido carboxílico", "Álcool", "Éster", "Amina"],
+    "answer": 0,
+    "explanation": "O ácido acético possui o grupo carboxila (COOH) e por isso é um ácido carboxílico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-10",
+    "prompt": "Qual das fórmulas abaixo representa um hidrocarboneto?",
+    "options": ["CH₄", "CH₃OH", "C₂H₅Cl", "CH₃COOH"],
+    "answer": 0,
+    "explanation": "Hidrocarbonetos contêm apenas carbono e hidrogênio; CH₄, o metano, é o exemplo mais simples.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-quimica",
+    "topic_slug": "em-quimica-10",
+    "prompt": "Qual função orgânica é frequentemente responsável pelo aroma característico de frutas?",
+    "options": ["Aminas", "Ésteres", "Ácidos carboxílicos", "Alcanos"],
+    "answer": 1,
+    "explanation": "Muitos ésteres apresentam aromas agradáveis e são responsáveis pelo odor característico de diversas frutas.",
+    "source": "Banco SESEC 2026"
+  }
+]

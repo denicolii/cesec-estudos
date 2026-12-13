@@ -20,7 +20,7 @@
   <div class="simulado-intro-copy">
     <span class="eyebrow light">Modo misto</span>
     <h2>Simulado geral · {{ track.name }}</h2>
-    <p>10 questões aleatórias de todas as áreas. Ideal para descobrir os pontos fracos antes da prova.</p>
+    <p>10 questões escolhidas de todas as áreas, priorizando o que você ainda não respondeu. Ideal para descobrir os pontos fracos antes da prova.</p>
     <a class="btn btn-light btn-lg" href="/simulado?track={{ track_slug }}&area=geral">Começar simulado geral</a>
   </div>
   <div class="simulado-intro-art" aria-hidden="true">
@@ -89,6 +89,15 @@
         <span class="option-text">{{ option }}</span>
       </label>
       {% endfor %}
+    </div>
+    <div class="quiz-toolbar">
+      <button class="review-toggle {{ 'is-marked' if q.id in reviewed_ids else '' }}"
+              type="button"
+              data-review-toggle
+              data-question-id="{{ q.id }}"
+              data-marked="{{ 'true' if q.id in reviewed_ids else 'false' }}">
+        <span data-review-label>{{ '★ Na revisão' if q.id in reviewed_ids else '☆ Revisar depois' }}</span>
+      </button>
     </div>
     <div class="quiz-feedback" data-feedback hidden>
       <div class="feedback-head" data-feedback-head></div>

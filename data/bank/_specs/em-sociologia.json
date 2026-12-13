@@ -1,0 +1,62 @@
+{
+  "subject_slug": "em-sociologia",
+  "subject_name": "Sociologia",
+  "track_slug": "em",
+  "track_name": "Ensino Médio",
+  "area_name": "Ciências Humanas",
+  "level": "Ensino Médio",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "em-sociologia-01",
+      "name": "Indivíduo e sociedade"
+    },
+    {
+      "slug": "em-sociologia-02",
+      "name": "Diversidade e desigualdade social no Brasil"
+    },
+    {
+      "slug": "em-sociologia-03",
+      "name": "Cultura, trabalho e violência"
+    },
+    {
+      "slug": "em-sociologia-04",
+      "name": "Globalização"
+    },
+    {
+      "slug": "em-sociologia-05",
+      "name": "Cidadania e participação política"
+    },
+    {
+      "slug": "em-sociologia-06",
+      "name": "Organização do Estado brasileiro"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/em-sociologia.json"
+}

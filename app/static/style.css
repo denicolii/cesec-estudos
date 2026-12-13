@@ -854,6 +854,48 @@ svg { width: 20px; height: 20px; }
 .quiz-feedback.is-wrong { background: var(--red-soft); border-color: #f6c9d1; }
 .feedback-head { font-weight: 800; margin-bottom: 3px; display: flex; align-items: center; gap: 5px; }
 .quiz-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+.quiz-toolbar { display: flex; justify-content: flex-end; margin-top: 10px; }
+.review-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border-strong);
+  background: #fff;
+  color: var(--muted);
+  border-radius: 99px;
+  padding: 5px 11px;
+  font-size: 11.5px;
+  font-weight: 700;
+  transition: .18s;
+}
+.review-toggle:hover { color: var(--amber); border-color: #edd9a8; background: var(--amber-soft); }
+.review-toggle.is-marked { color: var(--amber); background: var(--amber-soft); border-color: #edd9a8; }
+
+.review-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(120deg, #fff8e8, #fff);
+  border: 1px solid #f2dfb4;
+  border-left: 4px solid var(--amber);
+  border-radius: 18px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-soft);
+}
+.review-banner-icon {
+  width: 46px; height: 46px;
+  border-radius: 14px;
+  display: grid; place-items: center;
+  background: var(--amber-soft);
+  color: var(--amber);
+  font-size: 24px;
+  flex-shrink: 0;
+}
+.review-banner-body { flex: 1; }
+.review-banner-body h3 { font-size: 16px; margin-bottom: 3px; }
+.review-banner-body p { color: var(--muted); font-size: 12.5px; }
+.review-page .quiz-list { margin-top: 14px; }
 .finish-card {
   background: linear-gradient(120deg, #31256f, #5b4bdb);
   color: #fff;
@@ -1249,6 +1291,8 @@ svg { width: 20px; height: 20px; }
   .stat-icon { width: 33px; height: 33px; border-radius: 9px; font-size: 14px; }
   .stat-card strong { font-size: 18px; }
   .stat-card span { font-size: 10.5px; }
+  .review-banner { flex-wrap: wrap; gap: 12px; padding: 15px; }
+  .review-banner .btn { width: 100%; }
   .continue-card { flex-wrap: wrap; gap: 11px; padding: 15px; }
   .continue-body { flex-basis: calc(100% - 60px); }
   .continue-body h3 { font-size: 15px; }

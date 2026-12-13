@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "Os Jogos Olímpicos da Era Moderna foram criados no final do século XIX. Quem é considerado o principal idealizador desse movimento?",
+    "options": [
+      "Pierre de Coubertin",
+      "Charles Miller",
+      "Juan Antonio Samaranch",
+      "Jesse Owens"
+    ],
+    "answer": 0,
+    "explanation": "Coubertin idealizou os Jogos Olímpicos modernos, realizados pela primeira vez em Atenas, em 1896.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "Em uma partida oficial de futebol de campo adulto, quantos jogadores de cada equipe começam em campo e qual é a duração regulamentar?",
+    "options": [
+      "11 jogadores e dois tempos de 45 minutos",
+      "10 jogadores e dois tempos de 30 minutos",
+      "11 jogadores e quatro tempos de 15 minutos",
+      "12 jogadores e dois tempos de 40 minutos"
+    ],
+    "answer": 0,
+    "explanation": "Uma equipe de futebol de campo joga com 11 atletas e a partida tem dois tempos de 45 minutos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "No voleibol, quantos jogadores de cada equipe permanecem em quadra durante um set?",
+    "options": [
+      "5 jogadores",
+      "6 jogadores",
+      "7 jogadores",
+      "8 jogadores"
+    ],
+    "answer": 1,
+    "explanation": "Cada equipe de voleibol atua com 6 jogadores em quadra, podendo haver substituições.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "No basquetebol, uma cesta convertida de fora da linha de três pontos vale quantos pontos?",
+    "options": [
+      "1 ponto",
+      "2 pontos",
+      "3 pontos",
+      "4 pontos"
+    ],
+    "answer": 2,
+    "explanation": "A cesta marcada de fora da linha de três pontos vale 3 pontos; dentro da área, vale 2.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "No handebol, com quantos jogadores cada equipe atua em quadra durante uma partida oficial?",
+    "options": [
+      "5 jogadores",
+      "6 jogadores",
+      "7 jogadores",
+      "11 jogadores"
+    ],
+    "answer": 2,
+    "explanation": "O handebol é disputado por duas equipes de 7 jogadores em quadra, incluindo o goleiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "No futebol, em qual situação um jogador atacante é considerado impedido?",
+    "options": [
+      "Quando está atrás da linha do meio de campo no momento do passe.",
+      "Quando toca a bola com a mão dentro da área.",
+      "Quando comete falta sobre o goleiro dentro da pequena área.",
+      "Quando está à frente do penúltimo defensor no momento do passe e participa da jogada."
+    ],
+    "answer": 3,
+    "explanation": "O impedimento ocorre quando o atacante está à frente do penúltimo defensor ao receber o passe e se envolve na jogada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-01",
+    "prompt": "Qual esporte foi introduzido no Brasil por Charles Miller, no final do século XIX?",
+    "options": [
+      "Voleibol",
+      "Basquetebol",
+      "Futebol",
+      "Handebol"
+    ],
+    "answer": 2,
+    "explanation": "Charles Miller é considerado o introdutor do futebol no Brasil, ao trazer materiais e regras da Inglaterra.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "Em esportes coletivos, o que se entende por tática?",
+    "options": [
+      "O conjunto de exercícios de aquecimento feitos antes da partida.",
+      "O conjunto de ações e decisões usadas pela equipe para organizar o jogo e superar o adversário.",
+      "A soma de faltas cometidas por uma equipe durante a partida.",
+      "O tempo de descanso entre os períodos do jogo."
+    ],
+    "answer": 1,
+    "explanation": "A tática reúne as escolhas de posicionamento e de jogadas que a equipe usa para enfrentar o adversário.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "Qual é a principal finalidade do aquecimento antes de uma atividade física?",
+    "options": [
+      "Aumentar o peso corporal antes da competição.",
+      "Substituir o treino principal quando há pouco tempo.",
+      "Reduzir a frequência cardíaca a níveis de repouso.",
+      "Elevar a temperatura do corpo e preparar músculos e articulações para o esforço."
+    ],
+    "answer": 3,
+    "explanation": "O aquecimento prepara o organismo para o esforço, melhorando a circulação e reduzindo o risco de lesões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "Qual hábito ajuda a prevenir lesões e a melhorar a recuperação após o esforço?",
+    "options": [
+      "Realizar alongamentos e uma volta à calma ao final da atividade.",
+      "Interromper a atividade de forma brusca e sem descanso.",
+      "Treinar sempre com a mesma intensidade, sem variação.",
+      "Dispensar o aquecimento quando o treino for curto."
+    ],
+    "answer": 0,
+    "explanation": "Alongar e diminuir o ritmo gradualmente ao final ajudam o corpo a se recuperar e previnem lesões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "A prática regular de atividade física contribui para a saúde porque:",
+    "options": [
+      "aumenta permanentemente a pressão arterial.",
+      "melhora o condicionamento cardiorrespiratório e a disposição.",
+      "elimina a necessidade de alimentação equilibrada.",
+      "substitui o descanso e o sono."
+    ],
+    "answer": 1,
+    "explanation": "A atividade física regular fortalece o coração, melhora a respiração e aumenta a disposição no dia a dia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "No basquetebol, o contra-ataque acontece quando a equipe:",
+    "options": [
+      "mantém a posse de bola até o fim do tempo de ataque.",
+      "troca passes lentamente para cansar o adversário.",
+      "recupera a bola e avança rápido para finalizar antes de a defesa se organizar.",
+      "pede tempo para reorganizar a equipe."
+    ],
+    "answer": 2,
+    "explanation": "O contra-ataque explora a velocidade após a recuperação da bola, atacando antes que a defesa se recomponha.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "Na marcação por zona, cada jogador:",
+    "options": [
+      "acompanha sempre o mesmo adversário em qualquer parte da quadra.",
+      "marca apenas o jogador que está com a bola.",
+      "fica livre para atacar sem se preocupar com a defesa.",
+      "é responsável por uma área da quadra, e não por um adversário específico."
+    ],
+    "answer": 3,
+    "explanation": "Na marcação por zona, o atleta cuida de um setor da quadra e marca quem entra naquela área.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-02",
+    "prompt": "Respeitar os limites do próprio corpo durante o exercício é importante para:",
+    "options": [
+      "evitar sobrecarga e lesões, observando sinais como dor e cansaço excessivo.",
+      "provar que o atleta é mais resistente que os colegas.",
+      "aumentar rapidamente o desempenho sem descanso.",
+      "dispensar a orientação de um profissional."
+    ],
+    "answer": 0,
+    "explanation": "Ouvir os sinais do corpo evita sobrecarga e lesões, permitindo um treino seguro e progressivo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "O esporte educacional caracteriza-se por:",
+    "options": [
+      "priorizar recordes e resultados em competições oficiais.",
+      "buscar a formação integral e a inclusão, com participação de todos e regras adaptadas.",
+      "selecionar apenas os atletas mais habilidosos da escola.",
+      "treinar jovens para competições profissionais."
+    ],
+    "answer": 1,
+    "explanation": "No esporte educacional, o foco está na aprendizagem, na inclusão e na formação do aluno, e não no resultado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "O esporte de rendimento é voltado principalmente para:",
+    "options": [
+      "o lazer e a convivência entre amigos.",
+      "a recreação em festas e eventos escolares.",
+      "o alto desempenho e a obtenção de resultados em competições.",
+      "a inclusão de pessoas com deficiência."
+    ],
+    "answer": 2,
+    "explanation": "O esporte de rendimento busca o máximo desempenho e resultados, com treinamento e competições organizadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "O esporte de participação tem como objetivo principal:",
+    "options": [
+      "formar atletas olímpicos.",
+      "bater recordes mundiais.",
+      "selecionar talentos para clubes profissionais.",
+      "proporcionar lazer, saúde e convivência, sem foco em resultados."
+    ],
+    "answer": 3,
+    "explanation": "O esporte de participação valoriza o prazer de praticar, a saúde e a convivência, sem exigir alto rendimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "No esporte educacional, o professor deve:",
+    "options": [
+      "mediar a aprendizagem e adaptar as atividades para que todos participem.",
+      "excluir os alunos menos habilidosos das aulas práticas.",
+      "restringir a aula aos alunos que já dominam a modalidade.",
+      "avaliar apenas o desempenho dos melhores atletas."
+    ],
+    "answer": 0,
+    "explanation": "O professor atua como mediador, adaptando as atividades para garantir a participação e a aprendizagem de todos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "O fair play, ou jogo limpo, consiste em:",
+    "options": [
+      "vencer a qualquer custo, mesmo com trapaça.",
+      "respeitar as regras, os adversários e os árbitros, agindo com honestidade.",
+      "protestar contra toda decisão da arbitragem.",
+      "esconder as faltas cometidas durante a partida."
+    ],
+    "answer": 1,
+    "explanation": "Fair play é agir com honestidade e respeito às regras, aos adversários e à arbitragem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "Uma diferença entre esporte de rendimento e esporte de participação é que:",
+    "options": [
+      "o de participação exige treino diário profissional.",
+      "o de rendimento não possui regras definidas.",
+      "o de rendimento busca resultados e o de participação prioriza o prazer de jogar.",
+      "o de participação só pode ser praticado por adultos."
+    ],
+    "answer": 2,
+    "explanation": "O rendimento visa resultados e desempenho máximo, enquanto a participação valoriza o lazer e o bem-estar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-03",
+    "prompt": "O acesso ao esporte é considerado um direito porque:",
+    "options": [
+      "garante emprego a todos os praticantes.",
+      "substitui a educação escolar.",
+      "é reservado apenas a atletas federados.",
+      "contribui para a saúde, a convivência e o desenvolvimento das pessoas."
+    ],
+    "answer": 3,
+    "explanation": "O esporte é um direito social por contribuir com saúde, convivência e desenvolvimento humano.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-04",
+    "prompt": "Durante o exercício, a hidratação é importante porque:",
+    "options": [
+      "repõe os líquidos perdidos pelo suor e ajuda a regular a temperatura do corpo.",
+      "aumenta a quantidade de sal no organismo.",
+      "substitui a necessidade de alimentação.",
+      "reduz a produção de suor para sempre."
+    ],
+    "answer": 0,
+    "explanation": "A água repõe o que se perde no suor e ajuda o corpo a controlar a temperatura durante o esforço.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-04",
+    "prompt": "Qual vestimenta é mais adequada para a prática de atividades físicas?",
+    "options": [
+      "Roupas apertadas e calçados de sola lisa.",
+      "Roupas leves que permitem movimentar o corpo e calçado adequado à atividade.",
+      "Roupas de tecido grosso e sapatos sem amarração.",
+      "Acessórios pesados que dificultem o movimento."
+    ],
+    "answer": 1,
+    "explanation": "Roupas leves e calçados apropriados favorecem o movimento e reduzem o risco de lesões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-04",
+    "prompt": "Antes de um treino, uma refeição adequada deve fornecer principalmente:",
+    "options": [
+      "grande quantidade de gordura frita.",
+      "apenas água e sal.",
+      "carboidratos, que são a principal fonte de energia para o exercício.",
+      "doces em excesso, para elevar rapidamente o peso."
+    ],
+    "answer": 2,
+    "explanation": "Os carboidratos fornecem energia para o exercício e devem fazer parte da refeição antes do treino.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-04",
+    "prompt": "Qual conjunto de sinais pode indicar desidratação durante a atividade física?",
+    "options": [
+      "Pele fria e úmida e muita salivação.",
+      "Aumento da produção de urina clara.",
+      "Sensação de frio intenso e tremores.",
+      "Sede intensa, boca seca e urina escura."
+    ],
+    "answer": 3,
+    "explanation": "Sede intensa, boca seca e urina escura são sinais de que o corpo precisa de reposição de líquidos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-04",
+    "prompt": "Usar calçado inadequado durante o esporte pode:",
+    "options": [
+      "causar lesões nos pés e nas articulações.",
+      "melhorar o desempenho sem riscos.",
+      "substituir o aquecimento.",
+      "aumentar a flexibilidade dos tornozelos."
+    ],
+    "answer": 0,
+    "explanation": "O calçado inadequado não amortece nem sustenta bem os pés, aumentando o risco de lesões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-04",
+    "prompt": "Após um exercício intenso, a alimentação de recuperação deve incluir:",
+    "options": [
+      "somente café e refrigerante.",
+      "água e alimentos com carboidratos e proteínas.",
+      "apenas frituras e doces.",
+      "grande quantidade de sal."
+    ],
+    "answer": 1,
+    "explanation": "Água, carboidratos e proteínas ajudam a repor energia e a recuperar os músculos após o esforço.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-05",
+    "prompt": "Para incluir um colega com deficiência física em um jogo, a melhor atitude é:",
+    "options": [
+      "deixá-lo apenas observando a atividade.",
+      "exigir que ele jogue com as mesmas regras, sem adaptações.",
+      "adaptar regras e materiais para que ele participe com os demais.",
+      "formar uma equipe separada, sem contato com a turma."
+    ],
+    "answer": 2,
+    "explanation": "Adaptar regras e materiais permite a participação efetiva de todos, promovendo a inclusão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-05",
+    "prompt": "A ética esportiva exige que o atleta:",
+    "options": [
+      "esconda do árbitro as faltas que comete.",
+      "provocação os adversários para desestabilizá-los.",
+      "priorize a vitória sobre o respeito.",
+      "respeite adversários, colegas e árbitros, mesmo na derrota."
+    ],
+    "answer": 3,
+    "explanation": "A ética esportiva se baseia no respeito e na honestidade, independentemente do resultado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-05",
+    "prompt": "Um jogo cooperativo caracteriza-se por:",
+    "options": [
+      "todos colaborarem para alcançar um objetivo comum, sem eliminação de participantes.",
+      "eliminar quem erra para escolher o melhor jogador.",
+      "ter sempre um único vencedor ao final.",
+      "impedir a participação de quem tem menos habilidade."
+    ],
+    "answer": 0,
+    "explanation": "Nos jogos cooperativos, o grupo trabalha junto por um objetivo comum, sem excluir participantes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-05",
+    "prompt": "A amarelinha e o pique-pega são exemplos de:",
+    "options": [
+      "esportes de rendimento olímpicos.",
+      "brincadeiras tradicionais populares.",
+      "modalidades de ginástica artística.",
+      "danças típicas do Nordeste."
+    ],
+    "answer": 1,
+    "explanation": "Amarelinha e pique-pega são brincadeiras tradicionais transmitidas entre gerações.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-05",
+    "prompt": "Adaptar o tamanho da bola e a altura da cesta é uma estratégia para:",
+    "options": [
+      "dificultar a participação dos iniciantes.",
+      "aumentar o nível de exigência dos atletas profissionais.",
+      "incluir crianças e pessoas com diferentes habilidades.",
+      "substituir as regras oficiais do basquetebol."
+    ],
+    "answer": 2,
+    "explanation": "Materiais adaptados tornam a atividade acessível e permitem a participação de todos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-05",
+    "prompt": "Excluir um colega do time por ele ter menos habilidade é uma atitude:",
+    "options": [
+      "correta, pois melhora o desempenho da equipe.",
+      "recomendada em jogos competitivos.",
+      "indiferente para o grupo.",
+      "contrária à inclusão e ao respeito."
+    ],
+    "answer": 3,
+    "explanation": "Excluir alguém pela habilidade fere os princípios de inclusão e respeito que devem orientar o esporte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "A capoeira surgiu no Brasil a partir de práticas trazidas por:",
+    "options": [
+      "africanos escravizados, que as reelaboraram no país.",
+      "imigrantes europeus no século XX.",
+      "povos indígenas da Amazônia.",
+      "soldados portugueses."
+    ],
+    "answer": 0,
+    "explanation": "A capoeira nasceu da reelaboração, no Brasil, de práticas culturais e corporais trazidas por africanos escravizados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "Qual instrumento é considerado o principal da roda de capoeira?",
+    "options": [
+      "Atabaque",
+      "Berimbau",
+      "Pandeiro",
+      "Agogô"
+    ],
+    "answer": 1,
+    "explanation": "O berimbau é o instrumento que comanda o ritmo e o andamento do jogo na roda de capoeira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "A ginga, movimento básico da capoeira, serve para:",
+    "options": [
+      "finalizar a luta com um golpe único.",
+      "marcar o início da competição oficial.",
+      "manter o capoeirista em movimento, alternando o apoio dos pés e preparando defesas e golpes.",
+      "substituir a música durante a roda."
+    ],
+    "answer": 2,
+    "explanation": "A ginga é o movimento contínuo de balanço que mantém o capoeirista pronto para atacar e se defender.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "A roda de capoeira é formada por:",
+    "options": [
+      "uma fila de jogadores que esperam a vez.",
+      "duas equipes separadas por uma rede.",
+      "um círculo de espectadores sem música.",
+      "um círculo de participantes que cantam, tocam e jogam ao centro."
+    ],
+    "answer": 3,
+    "explanation": "Na roda, os participantes formam um círculo, cantam e tocam enquanto dois capoeiristas jogam no centro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "Qual destes movimentos é um golpe típico da capoeira?",
+    "options": [
+      "Meia-lua",
+      "Saque",
+      "Cortada",
+      "Bandeja"
+    ],
+    "answer": 0,
+    "explanation": "A meia-lua é um golpe de capoeira; saque, cortada e bandeja pertencem a outros esportes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "Na capoeira, a música e os cantos têm a função de:",
+    "options": [
+      "distrair o público enquanto os jogadores descansam.",
+      "marcar o ritmo e comandar o jogo dentro da roda.",
+      "substituir as regras da modalidade.",
+      "indicar o vencedor da roda."
+    ],
+    "answer": 1,
+    "explanation": "A música e os cantos marcam o ritmo, orientam o jogo e integram todos os participantes da roda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-06",
+    "prompt": "A capoeira é reconhecida como:",
+    "options": [
+      "esporte olímpico oficial.",
+      "dança de salão europeia.",
+      "patrimônio cultural imaterial do Brasil.",
+      "ginástica de competição."
+    ],
+    "answer": 2,
+    "explanation": "A capoeira é reconhecida como patrimônio cultural imaterial do Brasil, valorizando sua dimensão histórica e cultural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-07",
+    "prompt": "Na Grécia Antiga, a ginástica era praticada com objetivos de:",
+    "options": [
+      "competição apenas entre crianças.",
+      "preparação para o teatro.",
+      "recreação durante festas religiosas.",
+      "preparação física, saúde e formação do corpo."
+    ],
+    "answer": 3,
+    "explanation": "Na Grécia Antiga, a ginástica integrava a formação do corpo e a preparação física para a vida e a guerra.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-07",
+    "prompt": "Quais aparelhos são utilizados na ginástica artística masculina?",
+    "options": [
+      "Barra fixa, cavalo com alças e argolas.",
+      "Fita, bola e arco.",
+      "Maças, corda e bola.",
+      "Trampolim, rede e raquete."
+    ],
+    "answer": 0,
+    "explanation": "Barra fixa, cavalo com alças e argolas são aparelhos da ginástica artística masculina.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-07",
+    "prompt": "A ginástica rítmica utiliza aparelhos como:",
+    "options": [
+      "barra fixa e barras paralelas.",
+      "fita, bola, arco, maças e corda.",
+      "argolas e cavalo com alças.",
+      "trave de equilíbrio e plinto."
+    ],
+    "answer": 1,
+    "explanation": "A ginástica rítmica combina movimentos com fita, bola, arco, maças e corda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-07",
+    "prompt": "A ginástica de condicionamento físico tem como objetivo:",
+    "options": [
+      "preparar atletas para competições olímpicas.",
+      "ensinar apenas coreografias de dança.",
+      "melhorar capacidades como força, flexibilidade e resistência.",
+      "substituir os esportes coletivos na escola."
+    ],
+    "answer": 2,
+    "explanation": "A ginástica de condicionamento físico desenvolve força, flexibilidade, resistência e outras capacidades físicas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-07",
+    "prompt": "A ginástica geral, também chamada de ginástica para todos, caracteriza-se por:",
+    "options": [
+      "exigir nível olímpico dos participantes.",
+      "ser praticada apenas por crianças.",
+      "ter competição obrigatória em todas as aulas.",
+      "incluir pessoas de diferentes idades e habilidades, sem competição obrigatória."
+    ],
+    "answer": 3,
+    "explanation": "A ginástica para todos valoriza a participação de pessoas diversas, sem a exigência de competição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-07",
+    "prompt": "O rolamento para frente na ginástica deve ser executado:",
+    "options": [
+      "com o corpo encolhido, apoiando a nuca e as costas no solo.",
+      "com a cabeça apoiada diretamente no chão, sem encolher o corpo.",
+      "de costas, sem contato das mãos com o solo.",
+      "com os braços estendidos para cima durante todo o movimento."
+    ],
+    "answer": 0,
+    "explanation": "No rolamento para frente, o corpo fica encolhido e o contato com o solo passa pela nuca e pelas costas, protegendo a cabeça.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-08",
+    "prompt": "A dança é considerada uma manifestação cultural porque:",
+    "options": [
+      "depende apenas de movimentos técnicos padronizados.",
+      "expressa identidades, histórias e tradições de um povo.",
+      "só existe em festas religiosas.",
+      "dispensa música e ritmo."
+    ],
+    "answer": 1,
+    "explanation": "A dança expressa a identidade e as tradições de um povo, sendo parte de sua cultura.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-08",
+    "prompt": "O frevo e o maracatu são danças típicas de qual região brasileira?",
+    "options": [
+      "Sul",
+      "Centro-Oeste",
+      "Nordeste",
+      "Norte"
+    ],
+    "answer": 2,
+    "explanation": "Frevo e maracatu nasceram em Pernambuco e são manifestações típicas da região Nordeste.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-08",
+    "prompt": "Nas danças circulares, os participantes:",
+    "options": [
+      "dançam sozinhos, sem contato com o grupo.",
+      "competem entre si para escolher o melhor dançarino.",
+      "seguem uma coreografia fixa, sem música.",
+      "formam uma roda e se movimentam coletivamente ao som da música."
+    ],
+    "answer": 3,
+    "explanation": "Nas danças circulares, o grupo forma uma roda e se movimenta em conjunto, seguindo a música.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-08",
+    "prompt": "Quais elementos estão presentes na dança?",
+    "options": [
+      "Movimento corporal, ritmo e uso do espaço.",
+      "Apenas força física e velocidade.",
+      "Somente regras oficiais e arbitragem.",
+      "Bola, rede e quadra."
+    ],
+    "answer": 0,
+    "explanation": "A dança envolve movimento corporal, ritmo e organização no espaço, entre outros elementos expressivos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-08",
+    "prompt": "A diversidade cultural da dança brasileira resulta:",
+    "options": [
+      "da influência de um único povo europeu.",
+      "da mistura de influências indígenas, africanas e europeias.",
+      "da proibição de danças regionais.",
+      "da padronização de todas as danças em um só estilo."
+    ],
+    "answer": 1,
+    "explanation": "A dança brasileira é marcada pela mistura de influências indígenas, africanas e europeias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-educacao-fisica",
+    "topic_slug": "ef-educacao-fisica-08",
+    "prompt": "Na escola, a criação de uma coreografia coletiva favorece:",
+    "options": [
+      "a exclusão de quem não tem experiência.",
+      "a competição por notas individuais.",
+      "a expressão corporal, a criatividade e o trabalho em grupo.",
+      "a repetição de movimentos sem reflexão."
+    ],
+    "answer": 2,
+    "explanation": "Criar uma coreografia em grupo estimula a expressão corporal, a criatividade e a cooperação.",
+    "source": "Banco SESEC 2026"
+  }
+]

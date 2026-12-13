@@ -1,0 +1,470 @@
+[
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-01",
+    "prompt": "Ao chegar a um lugar pela manhã, qual saudação é mais adequada em inglês?",
+    "options": ["Good night", "Good morning", "Good evening", "Goodbye"],
+    "answer": 1,
+    "explanation": "'Good morning' é a saudação usada pela manhã; 'Good night' serve para despedidas à noite.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-01",
+    "prompt": "Como responder de forma educada à pergunta 'How are you?'",
+    "options": ["My name is Ana.", "I am ten years old.", "I'm fine, thank you.", "It is a book."],
+    "answer": 2,
+    "explanation": "A pergunta 'How are you?' quer saber como a pessoa está, e a resposta educada é 'I'm fine, thank you'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-01",
+    "prompt": "Qual expressão é usada ao conhecer alguém pela primeira vez?",
+    "options": ["See you later", "Nice to meet you", "How old are you", "Thank you very much"],
+    "answer": 1,
+    "explanation": "'Nice to meet you' é a expressão usada ao ser apresentado a alguém pela primeira vez.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-01",
+    "prompt": "Na despedida, qual expressão significa 'até logo'?",
+    "options": ["Good morning", "Good afternoon", "See you later", "Excuse me"],
+    "answer": 2,
+    "explanation": "'See you later' significa 'até logo', uma forma comum de despedida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-01",
+    "prompt": "Para pedir algo educadamente em uma loja, a frase mais adequada é:",
+    "options": ["Give me that shirt.", "I want that shirt now.", "Could I have that shirt, please?", "That shirt is mine."],
+    "answer": 2,
+    "explanation": "'Could I have..., please?' é uma forma educada de pedir algo; as demais soam autoritárias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-01",
+    "prompt": "Quando você precisa chamar a atenção de alguém educadamente, usa:",
+    "options": ["Excuse me", "Hurry up", "Shut up", "Never mind"],
+    "answer": 0,
+    "explanation": "'Excuse me' é usado para chamar a atenção ou pedir licença de forma educada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-02",
+    "prompt": "Escolha a forma plural adequada para 'box'.",
+    "options": ["Boxs", "Boxies", "Box", "Boxes"],
+    "answer": 3,
+    "explanation": "Substantivos terminados em -x recebem -es no plural: box → boxes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-02",
+    "prompt": "A forma plural de 'man' é:",
+    "options": ["Mans", "Men", "Manes", "Mens"],
+    "answer": 1,
+    "explanation": "'Man' tem plural irregular: man → men.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-02",
+    "prompt": "Como se escreve 'leaf' no plural?",
+    "options": ["Leafs", "Leafes", "Leaves", "Leafies"],
+    "answer": 2,
+    "explanation": "Substantivos terminados em -f costumam trocar o f por v e receber -es: leaf → leaves.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-02",
+    "prompt": "Qual alternativa traz o plural do animal 'mouse'?",
+    "options": ["Mouses", "Mices", "Mouse", "Mice"],
+    "answer": 3,
+    "explanation": "'Mouse' tem plural irregular: mouse → mice.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-02",
+    "prompt": "Qual substantivo tem a mesma forma no singular e no plural?",
+    "options": ["Sheep", "Child", "City", "Foot"],
+    "answer": 0,
+    "explanation": "'Sheep' tem a mesma forma no singular e no plural; os outros têm plurais diferentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-02",
+    "prompt": "Passe o substantivo 'city' para o plural:",
+    "options": ["Citys", "Cities", "Cityes", "Citis"],
+    "answer": 1,
+    "explanation": "Substantivos terminados em consoante + y trocam o y por i e recebem -es: city → cities.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-03",
+    "prompt": "Complete: 'She waited for ___ hour before the bus arrived.'",
+    "options": ["a", "an", "the a", "no article"],
+    "answer": 1,
+    "explanation": "Usa-se 'an' antes de som de vogal; em 'hour' o h é mudo, então o som inicial é de vogal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-03",
+    "prompt": "Complete: 'I like ___ cats because they are independent.' (sentido geral)",
+    "options": ["a", "an", "the", "no article"],
+    "answer": 3,
+    "explanation": "Antes de substantivos no plural com sentido geral, não se usa artigo em inglês.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-03",
+    "prompt": "Complete: 'She is ___ best student in the class.'",
+    "options": ["a", "an", "the", "no article"],
+    "answer": 2,
+    "explanation": "Usa-se 'the' antes de superlativos: the best student.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-03",
+    "prompt": "Complete: 'My father is ___ engineer.'",
+    "options": ["a", "an", "the", "no article"],
+    "answer": 1,
+    "explanation": "Usa-se 'an' antes de palavra com som de vogal: an engineer.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-03",
+    "prompt": "Complete: 'I bought a book yesterday. ___ book is very interesting.'",
+    "options": ["A", "An", "The", "No article"],
+    "answer": 2,
+    "explanation": "Usa-se 'the' para retomar algo já mencionado: a book → the book.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-04",
+    "prompt": "Qual é o número cardinal 12 em inglês?",
+    "options": ["Twelve", "Twelfth", "Twenty", "Two"],
+    "answer": 0,
+    "explanation": "O número 12 em inglês é 'twelve'; 'twelfth' é o ordinal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-04",
+    "prompt": "Qual é o ordinal correspondente a 3 (terceiro)?",
+    "options": ["Three", "Threeth", "Thirteen", "Third"],
+    "answer": 3,
+    "explanation": "O ordinal de three é third, formado de modo irregular.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-04",
+    "prompt": "Complete com o comparativo correto: 'My brother is ___ than me.' (tall)",
+    "options": ["Taller", "More tall", "Tallest", "Tall"],
+    "answer": 0,
+    "explanation": "Adjetivos curtos formam o comparativo com -er: tall → taller.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-04",
+    "prompt": "Qual é o comparativo irregular do adjetivo 'good'?",
+    "options": ["Gooder", "More good", "Better", "Best"],
+    "answer": 2,
+    "explanation": "'Good' tem comparativo irregular: good → better.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-04",
+    "prompt": "Em inglês, os adjetivos normalmente aparecem:",
+    "options": ["Depois do substantivo que descrevem", "Sempre no fim da frase", "Somente após o verbo to be", "Antes do substantivo que descrevem"],
+    "answer": 3,
+    "explanation": "Em inglês, o adjetivo costuma vir antes do substantivo, como em 'a red car'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Complete: 'She ___ to school every day.'",
+    "options": ["go", "goes", "going", "gone"],
+    "answer": 1,
+    "explanation": "No simple present, verbos com he/she/it recebem -s: she goes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Complete: 'I ___ to the beach yesterday.'",
+    "options": ["go", "goed", "went", "gone"],
+    "answer": 2,
+    "explanation": "'Yesterday' indica passado; o passado de 'go' é 'went'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Complete: 'Tomorrow I ___ visit my grandmother.'",
+    "options": ["will", "was", "did", "am"],
+    "answer": 0,
+    "explanation": "'Tomorrow' indica futuro, e 'will' é o auxiliar usado para formar o futuro simples.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Complete: 'Look! The children ___ in the garden now.'",
+    "options": ["play", "plays", "are playing", "played"],
+    "answer": 2,
+    "explanation": "'Now' indica ação em progresso, formada com am/is/are + verbo-ing: are playing.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Qual é o passado simples do verbo 'buy'?",
+    "options": ["Buyed", "Buying", "Buys", "Bought"],
+    "answer": 3,
+    "explanation": "'Buy' é irregular; seu passado simples é 'bought'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Complete a negativa: 'She ___ like coffee.'",
+    "options": ["don't", "doesn't", "isn't", "not"],
+    "answer": 1,
+    "explanation": "Na negativa do simple present com she, usa-se doesn't + verbo base.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-05",
+    "prompt": "Complete: 'Look at those dark clouds! It ___ rain.'",
+    "options": ["goes to", "went to", "is going to", "is go to"],
+    "answer": 2,
+    "explanation": "'Going to' expressa futuro com base em evidência presente, como as nuvens escuras.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-06",
+    "prompt": "Em 'I can swim very well', o modal 'can' expressa:",
+    "options": ["Obrigação", "Habilidade", "Permissão no passado", "Dúvida sobre o futuro"],
+    "answer": 1,
+    "explanation": "'Can' indica habilidade ou capacidade: I can swim (Eu sei nadar).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-06",
+    "prompt": "Complete: 'You ___ wear a seat belt in a car. It is the law.'",
+    "options": ["may", "could", "might", "must"],
+    "answer": 3,
+    "explanation": "'Must' expressa obrigação forte, como algo exigido por lei.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-06",
+    "prompt": "Complete com o modal de conselho: 'You ___ study more if you want to pass.'",
+    "options": ["should", "can", "must not", "will"],
+    "answer": 0,
+    "explanation": "'Should' é usado para dar conselhos ou recomendações.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-06",
+    "prompt": "Complete: '___ I come in?' (pedido de permissão)",
+    "options": ["Must", "Should", "Will", "May"],
+    "answer": 3,
+    "explanation": "'May' é usado para pedir permissão de forma educada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-06",
+    "prompt": "Qual modal indica habilidade no passado em 'When I was young, I could run fast'?",
+    "options": ["Could", "Must", "Should", "May"],
+    "answer": 0,
+    "explanation": "'Could' é o passado de 'can' e indica habilidade no passado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-07",
+    "prompt": "Complete a primeira condicional: 'If it rains tomorrow, I ___ at home.'",
+    "options": ["stay", "stayed", "will stay", "would stay"],
+    "answer": 2,
+    "explanation": "Na first conditional usa-se if + present e will + verbo na oração principal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-07",
+    "prompt": "Complete a condicional zero: 'If you heat ice, it ___.'",
+    "options": ["melted", "will melt", "would melt", "melts"],
+    "answer": 3,
+    "explanation": "Na condicional zero, ambos os verbos ficam no presente: if you heat ice, it melts.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-07",
+    "prompt": "Complete a segunda condicional: 'If I had money, I ___ a new bike.'",
+    "options": ["buy", "bought", "would buy", "will buy"],
+    "answer": 2,
+    "explanation": "Na second conditional usa-se if + past e would + verbo na oração principal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-07",
+    "prompt": "O que significa 'unless' em 'You will be late unless you hurry'?",
+    "options": ["Se", "Porque", "Embora", "A menos que"],
+    "answer": 3,
+    "explanation": "'Unless' significa 'a menos que': você vai se atrasar a menos que se apresse.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-07",
+    "prompt": "Qual frase está na primeira condicional (first conditional)?",
+    "options": ["If she studies, she will pass.", "If she studied, she would pass.", "If she had studied, she would have passed.", "If she studies, she passed."],
+    "answer": 0,
+    "explanation": "A first conditional segue o padrão if + simple present, will + verbo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-08",
+    "prompt": "Complete com o advérbio de frequência na posição correta: 'She ___ goes to the gym.'",
+    "options": ["always to", "to always", "always goes", "always"],
+    "answer": 3,
+    "explanation": "Advérbios de frequência como 'always' vêm antes do verbo principal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-08",
+    "prompt": "Qual é a forma adverbial correta do adjetivo 'quick'?",
+    "options": ["Quickly", "Quickness", "Quicker", "Quickest"],
+    "answer": 0,
+    "explanation": "O advérbio de modo é formado geralmente com -ly: quick → quickly.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-08",
+    "prompt": "Reescreva com o caso genitivo: 'the book of Mary'",
+    "options": ["The book's Mary", "Mary's book", "The Mary book", "Mary book's"],
+    "answer": 1,
+    "explanation": "O caso genitivo ('s) indica posse: Mary's book = o livro de Mary.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-08",
+    "prompt": "Complete a question tag: 'You are tired, ___?'",
+    "options": ["aren't you", "are you", "don't you", "isn't it"],
+    "answer": 0,
+    "explanation": "Com verbo 'to be' na afirmativa, a question tag é negativa: are you → aren't you.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-08",
+    "prompt": "Complete a question tag: 'She doesn't like coffee, ___?'",
+    "options": ["does she", "doesn't she", "is she", "don't she"],
+    "answer": 0,
+    "explanation": "Com auxiliar negativo 'doesn't', a question tag fica afirmativa: does she.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "Leia: 'Tom gets up at seven o'clock and has breakfast with his family.' A que horas Tom se levanta?",
+    "options": ["At six o'clock", "At eight o'clock", "At nine o'clock", "At seven o'clock"],
+    "answer": 3,
+    "explanation": "O texto diz 'Tom gets up at seven o'clock', ou seja, ele se levanta às sete.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "Qual palavra tem significado semelhante a 'happy'?",
+    "options": ["Sad", "Glad", "Angry", "Tired"],
+    "answer": 1,
+    "explanation": "'Glad' é sinônimo de 'happy', ambos significam 'feliz'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "Qual é o antônimo de 'big'?",
+    "options": ["Large", "Small", "Tall", "Wide"],
+    "answer": 1,
+    "explanation": "O antônimo de 'big' (grande) é 'small' (pequeno).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "No texto 'Ana always walks to school', a palavra 'always' indica:",
+    "options": ["Frequência", "Lugar", "Tempo passado", "Quantidade de pessoas"],
+    "answer": 0,
+    "explanation": "'Always' (sempre) é um advérbio de frequência, pois indica com que frequência algo ocorre.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "Leia: 'My name is Lucy. I am twelve years old and I live in Brazil.' Quantos anos Lucy tem?",
+    "options": ["Ten", "Eleven", "Twelve", "Twenty"],
+    "answer": 2,
+    "explanation": "O texto informa 'I am twelve years old', então Lucy tem doze anos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "Um 'doctor' normalmente trabalha em:",
+    "options": ["A school", "A bakery", "A library", "A hospital"],
+    "answer": 3,
+    "explanation": "'Doctor' significa médico, profissional que normalmente trabalha em hospital.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "O que significa 'delicious' em 'This cake is delicious'?",
+    "options": ["Delicioso", "Delicado", "Perigoso", "Demorado"],
+    "answer": 0,
+    "explanation": "'Delicious' significa 'delicioso', usado para elogiar a comida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ingles",
+    "topic_slug": "ef-ingles-09",
+    "prompt": "Leia o diálogo: 'Anna: Can you help me with my homework? Ben: Sure, I can.' O que Ben responde?",
+    "options": ["Que não pode ajudar", "Que pode ajudar", "Que não entende a pergunta", "Que está com pressa"],
+    "answer": 1,
+    "explanation": "Ben responde 'Sure, I can', confirmando que pode ajudar Anna.",
+    "source": "Banco SESEC 2026"
+  }
+]

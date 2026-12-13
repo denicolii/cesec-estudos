@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-01",
+    "prompt": "Qual das opções apresenta um exemplo de fonte histórica material?",
+    "options": [
+      "Um vaso de cerâmica produzido por povos antigos",
+      "Uma história contada por um avô aos netos",
+      "Uma canção popular transmitida oralmente",
+      "Uma crença religiosa preservada por um grupo"
+    ],
+    "answer": 0,
+    "explanation": "Fontes materiais são objetos concretos deixados pelos seres humanos, como utensílios e construções. Histórias, canções e crenças são exemplos de fontes imateriais ou orais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-01",
+    "prompt": "Um livro didático que analisa documentos do passado é classificado como fonte:",
+    "options": [
+      "primária, pois foi escrito por um historiador",
+      "secundária, pois interpreta fontes produzidas por outras pessoas",
+      "oral, pois pode ser lido em voz alta",
+      "material, pois é feito de papel"
+    ],
+    "answer": 1,
+    "explanation": "A fonte secundária resulta da análise e interpretação de fontes primárias feitas por pesquisadores. O livro didático se encaixa nessa categoria.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-01",
+    "prompt": "A História se distingue de outras áreas do conhecimento porque estuda:",
+    "options": [
+      "apenas os grandes líderes e governantes",
+      "somente os acontecimentos mais recentes",
+      "as ações humanas ao longo do tempo, com base em evidências",
+      "as leis naturais que regem o universo"
+    ],
+    "answer": 2,
+    "explanation": "A História investiga as ações e transformações das sociedades humanas no tempo, apoiando-se em fontes e evidências. Não se limita a governantes nem a fatos recentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-01",
+    "prompt": "O ano de 1500, quando os portugueses chegaram ao Brasil, pertence a qual século?",
+    "options": [
+      "Século XIV",
+      "Século XVI",
+      "Século XX",
+      "Século XV"
+    ],
+    "answer": 3,
+    "explanation": "O século XV compreende os anos de 1401 a 1500, portanto 1500 faz parte do século XV. O século XVI começa apenas em 1501.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-02",
+    "prompt": "A formação da sociedade brasileira colonial resultou principalmente do encontro entre:",
+    "options": [
+      "ingleses, franceses e holandeses",
+      "povos indígenas, colonizadores portugueses e africanos escravizados",
+      "espanhóis, italianos e japoneses",
+      "portugueses, russos e chineses"
+    ],
+    "answer": 1,
+    "explanation": "A colonização portuguesa articulou povos originários, europeus e africanos trazidos à força, base da formação social brasileira. Os demais grupos citados não protagonizaram esse processo inicial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-02",
+    "prompt": "Nos primeiros anos da colonização, a exploração do pau-brasil foi organizada por meio de:",
+    "options": [
+      "grandes plantações de cana-de-açúcar",
+      "mineração de ouro em Minas Gerais",
+      "escambo com povos indígenas, que trocavam trabalho por mercadorias",
+      "importação de trabalhadores assalariados europeus"
+    ],
+    "answer": 2,
+    "explanation": "Os portugueses obtinham o pau-brasil trocando objetos de pouco valor com os indígenas, prática chamada de escambo. A lavoura açucareira e a mineração vieram depois.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-02",
+    "prompt": "Qual medida da Coroa portuguesa, em 1549, buscou centralizar a administração da colônia?",
+    "options": [
+      "Criação das capitanias hereditárias",
+      "Abertura dos portos às nações amigas",
+      "Instalação da Corte no Rio de Janeiro",
+      "Criação do Governo-Geral, com Tomé de Sousa"
+    ],
+    "answer": 3,
+    "explanation": "O Governo-Geral foi criado para coordenar a colônia e reduzir a fragmentação das capitanias, tendo Tomé de Sousa como primeiro governador. A abertura dos portos ocorreu em 1808.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-02",
+    "prompt": "A economia açucareira colonial baseava-se principalmente em:",
+    "options": [
+      "latifúndios escravistas voltados à exportação",
+      "pequenas propriedades familiares de subsistência",
+      "indústrias têxteis instaladas no litoral",
+      "comércio livre de escravizados africanos"
+    ],
+    "answer": 0,
+    "explanation": "O engenho combinava grandes propriedades, monocultura da cana e trabalho escravizado para atender ao mercado externo. Não havia indústrias têxteis nem comércio livre de escravizados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-03",
+    "prompt": "O Dia dos Povos Indígenas, celebrado em 19 de abril, tem como objetivo:",
+    "options": [
+      "homenagear os bandeirantes paulistas",
+      "comemorar a chegada dos portugueses em 1500",
+      "reconhecer a diversidade e os direitos dos povos originários",
+      "marcar a assinatura da Lei Áurea"
+    ],
+    "answer": 2,
+    "explanation": "A data valoriza a diversidade cultural dos povos indígenas e a defesa de seus direitos. Ela não celebra a colonização nem homenageia bandeirantes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-03",
+    "prompt": "O Dia da Consciência Negra, comemorado em 20 de novembro, faz referência à:",
+    "options": [
+      "assinatura da Lei do Ventre Livre",
+      "fundação da Frente Negra Brasileira",
+      "abolição da escravidão em 13 de maio",
+      "morte de Zumbi dos Palmares, líder do Quilombo dos Palmares"
+    ],
+    "answer": 3,
+    "explanation": "A data lembra a morte de Zumbi dos Palmares, símbolo da resistência negra à escravidão. A abolição é lembrada em 13 de maio, não em 20 de novembro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-03",
+    "prompt": "Os quilombos, formados durante o período escravista no Brasil, eram:",
+    "options": [
+      "comunidades de africanos e afrodescendentes que buscavam viver livres",
+      "fazendas de café mantidas por imigrantes europeus",
+      "aldeias criadas pela Coroa para catequizar indígenas",
+      "associações de comerciantes de escravizados"
+    ],
+    "answer": 0,
+    "explanation": "Quilombos eram núcleos de resistência formados por escravizados fugidos e seus descendentes, que viviam em liberdade. Não eram fazendas, aldeias de catequese ou associações comerciais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-03",
+    "prompt": "Uma importante forma de resistência dos povos indígenas à colonização foi:",
+    "options": [
+      "a adoção imediata da língua portuguesa",
+      "a fuga para regiões distantes e a preservação de costumes e línguas",
+      "o abandono de suas terras para trabalhar nas cidades",
+      "a participação voluntária nas bandeiras de apresamento"
+    ],
+    "answer": 1,
+    "explanation": "Muitos povos resistiram fugindo para áreas de difícil acesso e mantendo suas línguas e tradições. As bandeiras de apresamento capturavam indígenas, não eram forma de resistência.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-04",
+    "prompt": "Uma das principais causas da Conjuração Mineira, em 1789, foi:",
+    "options": [
+      "a cobrança do imposto sobre o café exportado",
+      "o desejo de manter o Pacto Colonial",
+      "a proibição da mineração em Minas Gerais",
+      "a insatisfação com a derrama e os altos impostos sobre o ouro"
+    ],
+    "answer": 3,
+    "explanation": "A ameaça de cobrança da derrama e o peso dos tributos sobre a mineração alimentaram a revolta. Os conjurados queriam maior autonomia, não manter o Pacto Colonial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-04",
+    "prompt": "Joaquim José da Silva Xavier, o Tiradentes, foi:",
+    "options": [
+      "enforcado em 1792 e depois transformado em símbolo da luta pela liberdade",
+      "o primeiro imperador do Brasil independente",
+      "um líder da Revolta dos Malês na Bahia",
+      "um militar que lutou na Guerra do Paraguai"
+    ],
+    "answer": 0,
+    "explanation": "Tiradentes foi condenado e enforcado por participar da Conjuração Mineira, tornando-se mártir da independência. Ele não foi imperador nem atuou nos eventos citados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-04",
+    "prompt": "A vinda da Família Real portuguesa ao Brasil, em 1808, ocorreu porque:",
+    "options": [
+      "Portugal queria transferir sua capital para a América",
+      "a Corte fugia da invasão napoleônica a Portugal",
+      "os ingleses exigiram a independência do Brasil",
+      "havia uma revolta republicana em Minas Gerais"
+    ],
+    "answer": 1,
+    "explanation": "A Corte portuguesa atravessou o Atlântico para escapar das tropas de Napoleão, que invadiram Portugal. A transferência não foi planejada como mudança definitiva de capital.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-04",
+    "prompt": "Em 1815, o Brasil foi elevado à condição de:",
+    "options": [
+      "colônia independente de Portugal",
+      "república federativa",
+      "Reino Unido a Portugal e Algarves",
+      "capitania hereditária autônoma"
+    ],
+    "answer": 2,
+    "explanation": "O Brasil deixou de ser colônia ao ser integrado ao Reino Unido a Portugal e Algarves. A independência só ocorreria em 1822.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-05",
+    "prompt": "A Independência do Brasil foi proclamada em 7 de setembro de 1822 por:",
+    "options": [
+      "D. Pedro, que se tornou o primeiro imperador do Brasil",
+      "D. João VI, que permaneceu no Rio de Janeiro",
+      "Tiradentes, após a Conjuração Mineira",
+      "Marechal Deodoro da Fonseca"
+    ],
+    "answer": 0,
+    "explanation": "D. Pedro proclamou a independência às margens do Ipiranga e foi aclamado imperador com o título de D. Pedro I. Deodoro proclamou a República em 1889.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-05",
+    "prompt": "A Constituição de 1824 caracterizou-se pela criação do:",
+    "options": [
+      "voto feminino obrigatório",
+      "sistema parlamentarista de governo",
+      "Poder Moderador, exercido pelo imperador",
+      "federalismo com autonomia das províncias"
+    ],
+    "answer": 2,
+    "explanation": "A Constituição de 1824 instituiu o Poder Moderador, que dava amplos poderes ao imperador. O voto feminino só foi garantido em 1932.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-05",
+    "prompt": "A abdicação de D. Pedro I, em 1831, foi motivada, entre outros fatores, por:",
+    "options": [
+      "o apoio unânime das províncias ao imperador",
+      "crescente impopularidade, crises econômicas e conflitos com a elite política",
+      "pressão da Inglaterra para o Brasil se tornar república",
+      "derrota militar na Guerra do Paraguai"
+    ],
+    "answer": 1,
+    "explanation": "A perda de apoio político, as dificuldades econômicas e as críticas ao autoritarismo do imperador levaram à abdicação. A Guerra do Paraguai ocorreu décadas depois.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-05",
+    "prompt": "Durante o Período Regencial, a Farroupilha foi uma revolta que ocorreu:",
+    "options": [
+      "na Bahia, liderada por escravizados africanos",
+      "no Pará, envolvendo cabanos e a elite local",
+      "em Pernambuco, contra o domínio holandês",
+      "no Rio Grande do Sul, contra os altos impostos sobre o charque"
+    ],
+    "answer": 3,
+    "explanation": "A Farroupilha eclodiu no Rio Grande do Sul, entre outras razões, pela insatisfação com os impostos sobre o charque. A Cabanagem ocorreu no Pará e a Revolta dos Malês, na Bahia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-06",
+    "prompt": "O chamado Golpe da Maioridade, em 1840, permitiu que:",
+    "options": [
+      "D. Pedro I retornasse ao trono português",
+      "D. Pedro II assumisse o trono antes dos 18 anos",
+      "o Brasil se tornasse uma república presidencialista",
+      "fosse proclamada a Lei Áurea"
+    ],
+    "answer": 1,
+    "explanation": "A antecipação da maioridade permitiu que D. Pedro II fosse declarado maior e assumisse o governo aos 14 anos. O objetivo era dar estabilidade ao país no fim das regências.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-06",
+    "prompt": "A Lei Eusébio de Queirós, de 1850, determinou:",
+    "options": [
+      "a libertação dos filhos de escravizados",
+      "a abolição total da escravidão",
+      "a proibição da imigração europeia",
+      "o fim do tráfico transatlântico de escravizados para o Brasil"
+    ],
+    "answer": 3,
+    "explanation": "A lei proibiu a importação de africanos escravizados, encerrando o tráfico transatlântico. A abolição total só veio com a Lei Áurea, em 1888.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-06",
+    "prompt": "A Lei Áurea, assinada em 13 de maio de 1888 pela Princesa Isabel:",
+    "options": [
+      "aboliu oficialmente a escravidão no Brasil, sem garantir direitos aos libertos",
+      "concedeu terras e indenizações aos ex-escravizados",
+      "proibiu a entrada de imigrantes europeus no país",
+      "criou leis trabalhistas para os libertos"
+    ],
+    "answer": 0,
+    "explanation": "A lei pôs fim à escravidão, mas não previu indenizações, terras ou políticas de integração para os libertos. Por isso, a desigualdade persistiu após 1888.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-06",
+    "prompt": "A expansão da lavoura cafeeira no século XIX estimulou a vinda de imigrantes porque:",
+    "options": [
+      "o café exigia mão de obra especializada em indústrias",
+      "os imigrantes eram proibidos de trabalhar nas cidades",
+      "havia necessidade de substituir a mão de obra escravizada, sobretudo após 1888",
+      "o governo brasileiro queria povoar apenas o interior do Nordeste"
+    ],
+    "answer": 2,
+    "explanation": "Com o fim gradual da escravidão, os fazendeiros buscaram trabalhadores imigrantes, principalmente europeus, para as lavouras de café. O fluxo se dirigiu sobretudo a São Paulo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-07",
+    "prompt": "O café tornou-se o principal produto de exportação brasileiro no fim do século XIX, com destaque para:",
+    "options": [
+      "o sertão do Nordeste e a Amazônia",
+      "Minas Gerais e o litoral do Rio Grande do Sul",
+      "o Vale do Paraíba e o Oeste Paulista",
+      "o Pantanal e o litoral do Ceará"
+    ],
+    "answer": 2,
+    "explanation": "As principais regiões produtoras foram o Vale do Paraíba, no Rio de Janeiro e em São Paulo, e depois o Oeste Paulista. O café impulsionou ferrovias, cidades e a industrialização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-07",
+    "prompt": "A Proclamação da República, em 15 de novembro de 1889, foi liderada principalmente por:",
+    "options": [
+      "militares, com destaque para o Marechal Deodoro da Fonseca",
+      "lideranças monarquistas ligadas a D. Pedro II",
+      "imigrantes europeus recém-chegados",
+      "senhores de engenho do Nordeste"
+    ],
+    "answer": 0,
+    "explanation": "O movimento contou com forte participação de militares, especialmente Deodoro da Fonseca, que se tornou o primeiro presidente. Os monarquistas defendiam a manutenção do império.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-07",
+    "prompt": "A política dos governadores, na República Velha, consistia em:",
+    "options": [
+      "eleição direta para todos os cargos, inclusive o de presidente",
+      "alternância obrigatória entre militares e civis no poder",
+      "controle dos sindicatos pelo governo federal",
+      "acordo entre o governo federal e as oligarquias estaduais para garantir apoio mútuo"
+    ],
+    "answer": 3,
+    "explanation": "O governo federal apoiava as oligarquias estaduais em troca de apoio no Congresso, sustentando a chamada política dos governadores. Esse arranjo marcou a República Velha.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-07",
+    "prompt": "O voto de cabresto, prática comum na República Velha, caracterizava-se por:",
+    "options": [
+      "voto secreto e fiscalizado pela Justiça Eleitoral",
+      "controle do voto dos eleitores por chefes políticos locais, os coronéis",
+      "participação obrigatória de mulheres e analfabetos",
+      "uso de cédulas impressas pelo governo federal"
+    ],
+    "answer": 1,
+    "explanation": "Os coronéis usavam seu poder econômico e social para obrigar os eleitores a votar em seus candidatos. O voto era aberto, o que facilitava a fiscalização e a fraude.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-08",
+    "prompt": "O movimento de Canudos, no sertão da Bahia, foi liderado por:",
+    "options": [
+      "João Cândido, marinheiro da Revolta da Chibata",
+      "Padre Cícero, em Juazeiro do Norte",
+      "Luís Carlos Prestes, líder da Coluna Prestes",
+      "Antônio Conselheiro, que reuniu milhares de seguidores"
+    ],
+    "answer": 3,
+    "explanation": "Antônio Conselheiro liderou a comunidade de Canudos, que atraiu sertanejos pobres em busca de melhores condições de vida. O arraial foi destruído pelo Exército em 1897.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-08",
+    "prompt": "A obra Os Sertões, de Euclides da Cunha, retrata:",
+    "options": [
+      "a Revolta da Vacina no Rio de Janeiro",
+      "a guerra de Canudos e a vida no sertão baiano",
+      "a Guerra do Paraguai",
+      "a Revolução de 1930"
+    ],
+    "answer": 1,
+    "explanation": "Publicado em 1902, o livro narra a campanha militar contra Canudos e descreve a população e a paisagem do sertão. É uma das principais obras do pré-modernismo brasileiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-08",
+    "prompt": "A Revolta da Vacina, ocorrida no Rio de Janeiro em 1904, foi motivada por:",
+    "options": [
+      "a cobrança de impostos sobre o café",
+      "a exigência de vacinação apenas para militares",
+      "a obrigatoriedade da vacina contra a varíola e as medidas autoritárias de saneamento",
+      "a criação da Lei Áurea"
+    ],
+    "answer": 2,
+    "explanation": "A revolta popular contestou a vacinação obrigatória e as reformas urbanas autoritárias que removeram moradores pobres do centro da cidade. O governo de Rodrigues Alves reprimiu o movimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-08",
+    "prompt": "A Revolta da Chibata, em 1910, foi um movimento de:",
+    "options": [
+      "marinheiros que protestavam contra castigos físicos na Marinha",
+      "operários das fábricas de São Paulo",
+      "sertanejos que seguiam Antônio Conselheiro",
+      "estudantes que pediam eleições diretas"
+    ],
+    "answer": 0,
+    "explanation": "Liderados por João Cândido, os marinheiros se rebelaram contra os castigos corporais e as péssimas condições de trabalho. A revolta resultou no fim da chibata na Marinha.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-09",
+    "prompt": "A Revolução de 1930 pôs fim à:",
+    "options": [
+      "República Velha e levou Getúlio Vargas ao poder",
+      "Era Vargas e iniciou a ditadura militar",
+      "monarquia brasileira",
+      "Nova República"
+    ],
+    "answer": 0,
+    "explanation": "O movimento armado derrubou o governo de Washington Luís e encerrou a República Velha, levando Vargas à presidência. A monarquia havia caído em 1889.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-09",
+    "prompt": "O Estado Novo, instalado por Getúlio Vargas em 1937, foi marcado por:",
+    "options": [
+      "ampla liberdade de imprensa e pluripartidarismo",
+      "centralização do poder, censura e fechamento do Congresso",
+      "eleições diretas para presidente a cada quatro anos",
+      "retorno do regime monárquico"
+    ],
+    "answer": 1,
+    "explanation": "O Estado Novo foi um regime ditatorial, com censura, intervenção nos sindicatos e concentração de poderes nas mãos de Vargas. O Congresso foi fechado e os partidos, extintos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-09",
+    "prompt": "A Consolidação das Leis do Trabalho (CLT), de 1943, representou:",
+    "options": [
+      "a extinção dos sindicatos no Brasil",
+      "a proibição do trabalho urbano",
+      "a criação do voto feminino",
+      "a reunião de direitos trabalhistas, como jornada e férias"
+    ],
+    "answer": 3,
+    "explanation": "A CLT organizou e consolidou direitos como jornada de trabalho, férias e descanso semanal. Ela foi criada no contexto do governo Vargas e alcançou sobretudo os trabalhadores urbanos formais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-09",
+    "prompt": "O suicídio de Getúlio Vargas, em 1954, ocorreu em meio a:",
+    "options": [
+      "uma guerra civil no Rio Grande do Sul",
+      "sua renúncia após a criação da CLT",
+      "grave crise política, com pressões militares e pedidos de renúncia",
+      "sua derrota nas eleições de 1955"
+    ],
+    "answer": 2,
+    "explanation": "Vargas enfrentava forte oposição, pressões militares e denúncias de corrupção quando se matou no Palácio do Catete. Sua carta-testamento aumentou a comoção popular.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-10",
+    "prompt": "A Constituição de 1946, após o fim do Estado Novo, estabeleceu:",
+    "options": [
+      "a continuidade da ditadura varguista",
+      "a volta do regime democrático, com eleições e liberdades políticas",
+      "o retorno da monarquia",
+      "a proibição dos partidos políticos"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição de 1946 restaurou o Estado democrático de direito, com eleições, liberdades civis e divisão de poderes. Ela marcou o início do período conhecido como República Populista.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-10",
+    "prompt": "O Plano de Metas do governo Juscelino Kubitschek tinha como lema:",
+    "options": [
+      "cinquenta anos de progresso em cinco de governo",
+      "Brasil acima de tudo",
+      "ordem e progresso",
+      "varre, varre, vassourinha"
+    ],
+    "answer": 0,
+    "explanation": "O lema resumia a proposta de acelerar o desenvolvimento econômico em cinco anos, com metas em energia, transporte, indústria e construção de Brasília. Ordem e progresso é o lema da bandeira nacional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-10",
+    "prompt": "As reformas de base propostas por João Goulart incluíam:",
+    "options": [
+      "a privatização de empresas estatais",
+      "o fim do voto obrigatório",
+      "mudanças na agricultura, na educação e na área urbana",
+      "a extinção dos sindicatos"
+    ],
+    "answer": 2,
+    "explanation": "As reformas de base previam, entre outras medidas, a reforma agrária, educacional e urbana. Elas aumentaram a polarização política que antecedeu o golpe de 1964.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-10",
+    "prompt": "O golpe de 1964 interrompeu o governo de João Goulart e instalou:",
+    "options": [
+      "a Nova República",
+      "o Estado Novo",
+      "a República Velha",
+      "uma ditadura militar que durou até 1985"
+    ],
+    "answer": 3,
+    "explanation": "Os militares assumiram o poder em 1964 e mantiveram um regime autoritário até 1985, quando houve a transição para a democracia. O Estado Novo ocorreu entre 1937 e 1945.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-11",
+    "prompt": "O Ato Institucional nº 5, de 1968, ficou conhecido por:",
+    "options": [
+      "restaurar as eleições diretas para presidente",
+      "criar o Plano Real",
+      "fechar o Congresso e ampliar a repressão e a censura",
+      "anistiar os presos políticos"
+    ],
+    "answer": 2,
+    "explanation": "O AI-5 endureceu a ditadura, permitindo o fechamento do Congresso, a cassação de mandatos e a suspensão do habeas corpus. Foi o período mais repressivo do regime militar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-11",
+    "prompt": "O chamado milagre econômico brasileiro, nos anos 1970, caracterizou-se por:",
+    "options": [
+      "distribuição igualitária da renda",
+      "queda da dívida externa",
+      "redução da desigualdade social",
+      "crescimento acelerado com concentração de renda e endividamento externo"
+    ],
+    "answer": 3,
+    "explanation": "O país cresceu rapidamente, mas os benefícios se concentraram nas camadas mais ricas e a dívida externa aumentou. Por isso, o termo milagre é criticado pelos historiadores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-11",
+    "prompt": "O movimento Diretas Já, em 1984, defendia:",
+    "options": [
+      "a continuidade dos governos militares",
+      "eleições diretas para presidente da República",
+      "o retorno da monarquia",
+      "a privatização da Petrobras"
+    ],
+    "answer": 1,
+    "explanation": "O movimento reuniu partidos, sindicatos e movimentos sociais em favor da eleição direta para presidente. A emenda das Diretas foi rejeitada no Congresso, mas o movimento fortaleceu a redemocratização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-11",
+    "prompt": "Durante a ditadura militar, o sistema partidário foi reduzido a dois partidos:",
+    "options": [
+      "ARENA, de apoio ao governo, e MDB, de oposição",
+      "PT e PSDB",
+      "UDN e PTB",
+      "PCB e Ação Integralista"
+    ],
+    "answer": 0,
+    "explanation": "O bipartidarismo foi imposto em 1965, com a ARENA sustentando o governo e o MDB reunindo a oposição permitida. O pluripartidarismo só foi restaurado nos anos 1980.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-12",
+    "prompt": "A Constituição de 1988 é conhecida como Constituição Cidadã porque:",
+    "options": [
+      "manteve o bipartidarismo",
+      "restringiu os direitos trabalhistas",
+      "instituiu o voto censitário",
+      "ampliou direitos sociais e garantias individuais"
+    ],
+    "answer": 3,
+    "explanation": "A Carta de 1988 assegurou direitos como saúde, educação e previdência, além de liberdades individuais. Por isso recebeu o apelido de Constituição Cidadã.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-12",
+    "prompt": "O impeachment do presidente Fernando Collor de Mello, em 1992, ocorreu por:",
+    "options": [
+      "sua recusa em assumir o cargo",
+      "derrota em guerra contra a Argentina",
+      "denúncias de corrupção e mobilização popular",
+      "apoio ao regime militar"
+    ],
+    "answer": 2,
+    "explanation": "Collor foi afastado após denúncias de corrupção e ampla pressão popular, incluindo o movimento dos caras-pintadas. Ele renunciou antes da conclusão do processo no Senado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-12",
+    "prompt": "O Plano Real, lançado em 1994, teve como principal objetivo:",
+    "options": [
+      "controlar a inflação e estabilizar a moeda",
+      "aumentar a dívida externa",
+      "proibir a entrada de capital estrangeiro",
+      "acabar com a moeda nacional"
+    ],
+    "answer": 0,
+    "explanation": "O plano criou o real e adotou medidas para conter a hiperinflação que atingia o país. A estabilização da moeda trouxe impactos duradouros na economia brasileira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-12",
+    "prompt": "A eleição de Tancredo Neves, em 1985, marcou:",
+    "options": [
+      "o retorno dos militares ao poder",
+      "a transição para a democracia após a ditadura militar",
+      "a fundação do Estado Novo",
+      "a criação da CLT"
+    ],
+    "answer": 1,
+    "explanation": "Tancredo foi eleito de forma indireta pelo Colégio Eleitoral, iniciando a Nova República. Ele faleceu antes de assumir, e seu vice, José Sarney, tornou-se presidente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-13",
+    "prompt": "Um dos principais problemas sociais do Brasil contemporâneo é:",
+    "options": [
+      "a ausência de eleições",
+      "a falta de moeda própria",
+      "a concentração de renda e as desigualdades sociais",
+      "a inexistência de cidades"
+    ],
+    "answer": 2,
+    "explanation": "O Brasil está entre os países com maior concentração de renda do mundo, o que se reflete em desigualdades de acesso a serviços e oportunidades. As demais alternativas não descrevem a realidade do país.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-13",
+    "prompt": "Programas de transferência de renda, como o Bolsa Família, têm como objetivo:",
+    "options": [
+      "substituir a educação pública",
+      "aumentar a carga tributária sobre os pobres",
+      "financiar apenas grandes empresas",
+      "reduzir a pobreza e garantir renda mínima a famílias vulneráveis"
+    ],
+    "answer": 3,
+    "explanation": "Esses programas transferem recursos a famílias de baixa renda, muitas vezes com contrapartidas na saúde e na educação. Seu foco é o alívio imediato da pobreza e a inclusão social.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-13",
+    "prompt": "O crescimento desordenado das cidades brasileiras contribuiu para:",
+    "options": [
+      "a formação de favelas e a ocupação de áreas de risco",
+      "a redução da população urbana",
+      "o fim da desigualdade social",
+      "a diminuição do trabalho informal"
+    ],
+    "answer": 0,
+    "explanation": "A falta de planejamento e de moradia acessível levou muitas famílias a ocupar encostas e margens de rios, áreas sujeitas a deslizamentos e enchentes. Isso agravou os problemas urbanos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-historia",
+    "topic_slug": "ef-historia-13",
+    "prompt": "A informalidade no mercado de trabalho brasileiro é um problema porque:",
+    "options": [
+      "garante todos os direitos trabalhistas",
+      "deixa muitos trabalhadores sem proteção social e previdenciária",
+      "aumenta o salário médio dos empregados",
+      "reduz a concorrência entre empresas"
+    ],
+    "answer": 1,
+    "explanation": "Trabalhadores informais não têm registro em carteira e perdem acesso a direitos como férias, FGTS e aposentadoria. Isso aumenta a vulnerabilidade social e a precarização do trabalho.",
+    "source": "Banco SESEC 2026"
+  }
+]

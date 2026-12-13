@@ -1,0 +1,70 @@
+{
+  "subject_slug": "ef-educacao-fisica",
+  "subject_name": "Educação Física",
+  "track_slug": "ef",
+  "track_name": "Ensino Fundamental",
+  "area_name": "Linguagem e Códigos",
+  "level": "Ensino Fundamental",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "ef-educacao-fisica-01",
+      "name": "Esportes: história, fundamentos e regras"
+    },
+    {
+      "slug": "ef-educacao-fisica-02",
+      "name": "Esportes: tática, riscos e benefícios"
+    },
+    {
+      "slug": "ef-educacao-fisica-03",
+      "name": "Esporte educacional, de rendimento e de participação"
+    },
+    {
+      "slug": "ef-educacao-fisica-04",
+      "name": "Hidratação, vestuário e alimentação"
+    },
+    {
+      "slug": "ef-educacao-fisica-05",
+      "name": "Inclusão, ética, jogos e brincadeiras"
+    },
+    {
+      "slug": "ef-educacao-fisica-06",
+      "name": "Capoeira: origem e fundamentos"
+    },
+    {
+      "slug": "ef-educacao-fisica-07",
+      "name": "Ginástica: origem e fundamentos"
+    },
+    {
+      "slug": "ef-educacao-fisica-08",
+      "name": "Dança e diversidade cultural"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/ef-educacao-fisica.json"
+}

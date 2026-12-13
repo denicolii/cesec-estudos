@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "As pinturas rupestres do Paleolítico, como as encontradas nas cavernas de Lascaux e Altamira, são geralmente interpretadas como",
+    "options": [
+      "registros de animais e cenas de caça ligados a rituais e à sobrevivência do grupo",
+      "retratos de chefes políticos acompanhados de seus nomes escritos",
+      "ilustrações de textos religiosos produzidos por sociedades com escrita",
+      "estudos de perspectiva matemática feitos por artistas acadêmicos"
+    ],
+    "answer": 0,
+    "explanation": "A arte rupestre paleolítica representa sobretudo animais e cenas de caça e costuma ser associada a rituais e à vida do grupo, não a retratos ou textos escritos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "A estatueta pré-histórica conhecida como Vênus de Willendorf caracteriza-se principalmente por",
+    "options": [
+      "representar um guerreiro em tamanho natural, fundido em bronze",
+      "apresentar formas femininas acentuadas, associadas a ideias de fertilidade",
+      "ser uma escultura abstrata formada apenas por linhas geométricas",
+      "reproduzir com realismo anatômico o rosto de uma rainha egípcia"
+    ],
+    "answer": 1,
+    "explanation": "A Vênus de Willendorf é uma pequena escultura com seios, ventre e quadris acentuados, interpretada em geral como ligada à fertilidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "Na pintura do Egito Antigo, a lei da frontalidade estabelece que",
+    "options": [
+      "todas as figuras devem ser desenhadas de frente, sem qualquer perfil",
+      "as figuras devem ser representadas com perspectiva científica e ponto de fuga",
+      "ombros e olhos aparecem de frente, enquanto cabeça e pernas são mostrados de perfil",
+      "somente os deuses podem ser representados, pois humanos eram proibidos"
+    ],
+    "answer": 2,
+    "explanation": "A frontalidade egípcia combina vistas: olhos e ombros de frente, cabeça e pernas de perfil, para mostrar o que era considerado mais característico de cada parte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "Na arquitetura grega antiga, a ordem dórica reconhece-se por",
+    "options": [
+      "capitel decorado com volutas enroladas e base elaborada",
+      "capitel coberto por folhas de acanto e grande riqueza ornamental",
+      "arcos ogivais e vitrais coloridos",
+      "coluna sem base, com capitel simples e fuste marcado por sulcos"
+    ],
+    "answer": 3,
+    "explanation": "A ordem dórica tem coluna sem base, capitel simples e fuste com caneluras; volutas são típicas da jônica e as folhas de acanto, da coríntia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "O cânone de proporções de Policleto e o contraposto são características da escultura grega do período",
+    "options": [
+      "arcaico",
+      "clássico",
+      "helenístico",
+      "bizantino"
+    ],
+    "answer": 1,
+    "explanation": "Policleto definiu um cânone de proporções no período clássico, quando o contraposto passou a dar às estátuas aparência de equilíbrio e movimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "Os mosaicos romanos eram produzidos com",
+    "options": [
+      "pequenas peças de pedra, vidro ou cerâmica chamadas tesselas",
+      "tinta a óleo aplicada sobre tela de linho",
+      "vidro colorido sustentado por estruturas de ferro",
+      "gravuras feitas em placas de cobre com ácido"
+    ],
+    "answer": 0,
+    "explanation": "O mosaico romano era formado pela justaposição de tesselas, pequenas peças que compunham desenhos e figuras no piso ou nas paredes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "Os zigurates da Mesopotâmia eram construções escalonadas com função principalmente",
+    "options": [
+      "militar, servindo de quartel para os exércitos",
+      "comercial, abrigando feiras e mercados",
+      "religiosa, pois serviam de base para templos dedicados a divindades",
+      "residencial, pois abrigavam várias famílias ao mesmo tempo"
+    ],
+    "answer": 2,
+    "explanation": "O zigurate era uma plataforma escalonada que sustentava templos; sua função central era religiosa e simbólica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "No Brasil, um dos mais importantes sítios arqueológicos com pinturas rupestres, localizado no Piauí, é o da",
+    "options": [
+      "Serra do Mar",
+      "Serra da Capivara",
+      "Chapada dos Veadeiros",
+      "Ilha de Marajó"
+    ],
+    "answer": 1,
+    "explanation": "A Serra da Capivara, no Piauí, reúne um dos maiores acervos de pinturas rupestres do país e é patrimônio cultural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "Na cerâmica grega de figuras negras, a técnica consiste em",
+    "options": [
+      "pintar figuras claras sobre fundo totalmente negro",
+      "aplicar esmalte azul sobre porcelana branca",
+      "modelar as figuras em relevo e cobri-las de ouro",
+      "pintar silhuetas escuras sobre o barro claro, com detalhes incisos"
+    ],
+    "answer": 3,
+    "explanation": "Nas figuras negras, as silhuetas eram pintadas com argila escura sobre o fundo claro do vaso, e os detalhes internos eram gravados antes da queima.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-01",
+    "prompt": "Os pigmentos empregados nas pinturas rupestres pré-históricas eram obtidos sobretudo de",
+    "options": [
+      "minerais como ocre e óxidos, além de carvão",
+      "corantes industriais fabricados em laboratório",
+      "resinas sintéticas produzidas a partir do petróleo",
+      "anilinas importadas de outros continentes"
+    ],
+    "answer": 0,
+    "explanation": "Os artistas pré-históricos usavam materiais disponíveis na natureza, como ocres, óxidos de ferro e carvão, misturados a gorduras e água.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "Os mosaicos bizantinos, como os da basílica de San Vitale, em Ravena, caracterizam-se por",
+    "options": [
+      "perspectiva científica e forte ilusão de profundidade",
+      "fundos dourados e figuras frontais, solenes e alongadas",
+      "pinceladas rápidas que captam a luz do instante",
+      "temas mitológicos tratados de forma cômica"
+    ],
+    "answer": 1,
+    "explanation": "A arte bizantina privilegia fundos dourados, frontalidade e figuras alongadas, criando uma atmosfera espiritual e solene.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "A arquitetura românica é reconhecida por",
+    "options": [
+      "muros espessos, arcos plenos e janelas pequenas",
+      "paredes finas, grandes vitrais e arcobotantes",
+      "colunas dóricas e frontões triangulares",
+      "estruturas metálicas aparentes e amplas vidraças"
+    ],
+    "answer": 0,
+    "explanation": "O românico usa muros grossos, arcos de volta perfeita e aberturas reduzidas, o que resulta em interiores mais escuros e protegidos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "O arco ogival, os vitrais coloridos e os arcobotantes são elementos típicos do estilo",
+    "options": [
+      "românico",
+      "renascentista",
+      "gótico",
+      "barroco"
+    ],
+    "answer": 2,
+    "explanation": "O gótico desenvolveu o arco ogival e os arcobotantes, permitindo paredes mais leves e grandes vitrais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "As iluminuras produzidas na Idade Média eram",
+    "options": [
+      "esculturas em pedra colocadas nas fachadas das igrejas",
+      "tapeçarias que cobriam as paredes dos castelos",
+      "mosaicos de piso feitos com pedras coloridas",
+      "pinturas e decorações realizadas em manuscritos"
+    ],
+    "answer": 3,
+    "explanation": "Iluminura é a pintura decorativa que ornava livros manuscritos, muitas vezes com letras capitulares, ouro e cores intensas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "A arte islâmica desenvolveu com grande destaque padrões geométricos e arabescos porque",
+    "options": [
+      "os artistas desconheciam técnicas de desenho de figuras humanas",
+      "a tradição religiosa evitava a representação de figuras humanas, sobretudo em espaços sagrados",
+      "havia uma lei que proibia o uso de qualquer cor nas mesquitas",
+      "os governantes islâmicos proibiam a arquitetura e a cerâmica"
+    ],
+    "answer": 1,
+    "explanation": "A tradição islâmica evitava imagens de seres vivos em contextos religiosos, o que favoreceu a abstração geométrica e os arabescos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "Como a maior parte da população medieval não sabia ler, a arte religiosa tinha também a função de",
+    "options": [
+      "ensinar histórias bíblicas e preceitos da fé por meio das imagens",
+      "registrar contratos comerciais entre senhores e camponeses",
+      "documentar com fidelidade as paisagens das cidades",
+      "divulgar descobertas científicas feitas nas universidades"
+    ],
+    "answer": 0,
+    "explanation": "A arte medieval funcionava como recurso didático: as imagens transmitiam narrativas religiosas a quem não dominava a leitura.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "Nas catedrais góticas, a verticalidade e a luz dos vitrais procuravam",
+    "options": [
+      "demonstrar a superioridade militar dos reis sobre a Igreja",
+      "imitar os templos gregos da Antiguidade clássica",
+      "elevar o olhar do fiel em direção ao divino",
+      "economizar material de construção e reduzir custos"
+    ],
+    "answer": 2,
+    "explanation": "A altura e a luz colorida das catedrais góticas criavam uma experiência voltada para o sagrado, orientando o olhar para o alto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "As esculturas românicas aplicadas em tímpanos e capitéis de igrejas",
+    "options": [
+      "buscavam retratar fielmente pessoas comuns da época",
+      "seguiam rigorosamente a anatomia das estátuas gregas",
+      "eram fundidas em bronze e colocadas no centro das praças",
+      "adaptavam-se à arquitetura e transmitiam ensinamentos religiosos"
+    ],
+    "answer": 3,
+    "explanation": "A escultura românica integrava-se ao edifício e tinha caráter simbólico e didático, ensinando verdades da fé aos fiéis.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-02",
+    "prompt": "Qual inovação estrutural permitiu que as catedrais góticas tivessem paredes mais finas e amplos vitrais?",
+    "options": [
+      "a cúpula de concreto armado",
+      "o arcobotante",
+      "a abóbada de berço maciça",
+      "a coluna dórica"
+    ],
+    "answer": 1,
+    "explanation": "O arcobotante transfere para o exterior parte do empuxo das abóbadas, liberando as paredes para receber grandes vitrais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "A perspectiva linear, sistematizada no Renascimento, permite ao pintor",
+    "options": [
+      "criar a ilusão de profundidade por meio de linhas que convergem para um ponto de fuga",
+      "representar todos os personagens de perfil, sem variação de escala",
+      "dispensar o desenho e trabalhar apenas com manchas de cor",
+      "substituir a pintura por colagens de jornais e revistas"
+    ],
+    "answer": 0,
+    "explanation": "A perspectiva linear organiza o espaço com linhas convergentes e um ponto de fuga, criando a sensação de profundidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "O sfumato, técnica associada a Leonardo da Vinci, consiste em",
+    "options": [
+      "aplicar pontos de cor pura lado a lado, sem mistura",
+      "suavizar as passagens entre luz e sombra, sem contornos rígidos",
+      "usar apenas cores primárias em grandes áreas planas",
+      "colar fragmentos de papel e tecido sobre a tela"
+    ],
+    "answer": 1,
+    "explanation": "O sfumato cria transições delicadas entre luz e sombra, conferindo às figuras contornos suaves e atmosfera esfumada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "O uso dramático do claro-escuro, com fortes contrastes entre luz e sombra, é uma marca do",
+    "options": [
+      "Renascimento",
+      "Neoclassicismo",
+      "Barroco",
+      "Impressionismo"
+    ],
+    "answer": 2,
+    "explanation": "O Barroco explorou o contraste intenso entre luz e sombra para criar dramaticidade e emoção, como nas obras de Caravaggio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "Aleijadinho, artista ativo no Brasil colonial, destacou-se principalmente por",
+    "options": [
+      "pinturas impressionistas de paisagens cariocas",
+      "fotografias documentais do trabalho rural",
+      "projetos de edifícios modernistas em concreto",
+      "esculturas em pedra-sabão e obras em igrejas de Minas Gerais"
+    ],
+    "answer": 3,
+    "explanation": "Aleijadinho é conhecido por esculturas em pedra-sabão, como os profetas de Congonhas, e por sua atuação no barroco mineiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "O Neoclassicismo, surgido no século XVIII, valorizava",
+    "options": [
+      "equilíbrio, clareza e retomada de modelos greco-romanos",
+      "o sonho, o inconsciente e a livre associação de imagens",
+      "a velocidade e a exaltação das máquinas",
+      "a cultura de massa e os produtos industrializados"
+    ],
+    "answer": 0,
+    "explanation": "O Neoclassicismo buscava racionalidade e equilíbrio, inspirando-se na arte da Antiguidade greco-romana.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "No Romantismo, a pintura passou a valorizar sobretudo",
+    "options": [
+      "o rigor matemático das proporções e a imitação dos antigos",
+      "a emoção, a individualidade e a natureza como expressão do sublime",
+      "a denúncia objetiva das condições de trabalho nas fábricas",
+      "a decomposição da luz em pinceladas pontilhadas"
+    ],
+    "answer": 1,
+    "explanation": "O Romantismo privilegia sentimentos, imaginação e natureza, muitas vezes com atmosferas dramáticas e subjetivas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "O Realismo do século XIX, associado a artistas como Courbet, caracteriza-se por",
+    "options": [
+      "temas mitológicos tratados com idealização",
+      "composições geométricas sem referência ao mundo visível",
+      "representar o cotidiano e as condições de vida das classes trabalhadoras",
+      "o uso exclusivo de cores puras e pinceladas rápidas"
+    ],
+    "answer": 2,
+    "explanation": "O Realismo voltou-se para a vida cotidiana e social, retratando trabalhadores e cenas comuns sem idealização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "Os pintores impressionistas procuravam captar",
+    "options": [
+      "contornos nítidos e temas históricos grandiosos",
+      "a geometrização dos corpos em cubos e cilindros",
+      "o inconsciente por meio de imagens oníricas",
+      "os efeitos passageiros da luz, muitas vezes pintando ao ar livre"
+    ],
+    "answer": 3,
+    "explanation": "O Impressionismo buscava registrar a luz e o instante, com pinceladas soltas e trabalho frequente ao ar livre.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "A obra de Cézanne, que reduziu formas da natureza a volumes geométricos, abriu caminho para o",
+    "options": [
+      "Barroco",
+      "Cubismo",
+      "Neoclassicismo",
+      "Romantismo"
+    ],
+    "answer": 1,
+    "explanation": "A simplificação geométrica de Cézanne influenciou Picasso e Braque na criação do Cubismo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "O Cubismo, desenvolvido por Picasso e Braque, propõe",
+    "options": [
+      "a cópia fiel da realidade com perspectiva renascentista",
+      "a representação da luz por meio de pontos coloridos",
+      "a decomposição do objeto em planos e a apresentação de vários pontos de vista",
+      "o retorno aos temas religiosos medievais"
+    ],
+    "answer": 2,
+    "explanation": "O Cubismo fragmenta as formas e mostra o objeto por ângulos diferentes, rompendo com a perspectiva tradicional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-03",
+    "prompt": "A Semana de Arte Moderna de 1922, realizada em São Paulo, foi importante porque",
+    "options": [
+      "implantou oficialmente o ensino acadêmico de belas artes no Brasil",
+      "proibiu a influência de artistas europeus na arte brasileira",
+      "encerrou o período colonial da arte no país",
+      "divulgou novas linguagens e valorizou uma arte brasileira moderna"
+    ],
+    "answer": 3,
+    "explanation": "A Semana de 1922 apresentou propostas modernas e estimulou a busca por uma identidade artística brasileira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "O ready-made, proposto por Marcel Duchamp, questiona principalmente",
+    "options": [
+      "o que pode ser considerado arte e o valor do objeto único feito pelo artista",
+      "a resistência dos materiais usados na escultura em mármore",
+      "a técnica de mistura de tintas a óleo",
+      "as regras de perspectiva do Renascimento"
+    ],
+    "answer": 0,
+    "explanation": "Ao expor objetos industrializados como arte, Duchamp colocou em discussão a definição de arte e o papel do artista.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "O Surrealismo buscou inspiração sobretudo em",
+    "options": [
+      "cálculos de perspectiva e proporção",
+      "sonhos, inconsciente e associações inesperadas",
+      "temas históricos da Antiguidade greco-romana",
+      "paisagens pintadas diretamente ao ar livre"
+    ],
+    "answer": 1,
+    "explanation": "O Surrealismo explorou o sonho e o inconsciente, criando imagens fantásticas e ilógicas, como nas obras de Dalí e Magritte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "A Pop Art, com artistas como Andy Warhol, apropriou-se de",
+    "options": [
+      "mitos gregos e cenas bíblicas",
+      "paisagens românticas da natureza selvagem",
+      "imagens da cultura de massa, como latas, celebridades e histórias em quadrinhos",
+      "técnicas medievais de iluminura sobre pergaminho"
+    ],
+    "answer": 2,
+    "explanation": "A Pop Art aproximou arte e cultura de massa, usando imagens publicitárias, produtos e ícones da mídia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "No abstracionismo, como nas obras de Kandinsky, a arte",
+    "options": [
+      "reproduz fielmente cenas do cotidiano",
+      "depende sempre de modelos ao vivo",
+      "utiliza apenas temas religiosos",
+      "dispensa a representação figurativa e valoriza formas, cores e ritmos"
+    ],
+    "answer": 3,
+    "explanation": "A arte abstrata não representa objetos reconhecíveis, organizando formas e cores por si mesmas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "Na performance, o principal suporte da obra é",
+    "options": [
+      "o corpo e a ação do artista, muitas vezes diante do público",
+      "a tela esticada sobre madeira",
+      "o bloco de mármore esculpido",
+      "o livro impresso em papel"
+    ],
+    "answer": 0,
+    "explanation": "A performance é realizada por meio do corpo e da ação, valorizando o acontecimento e a relação com o público.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "Uma instalação artística caracteriza-se por",
+    "options": [
+      "ser sempre uma pintura pendurada na parede",
+      "ocupar um espaço e propor uma experiência ao visitante",
+      "ser executada apenas com tinta e pincel",
+      "ter obrigatoriamente formato de escultura em bronze"
+    ],
+    "answer": 1,
+    "explanation": "A instalação organiza objetos e elementos no espaço, criando uma experiência que envolve o público.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "Na arte conceitual, o elemento mais importante da obra é",
+    "options": [
+      "a habilidade manual do pintor",
+      "o valor dos materiais empregados",
+      "a ideia ou a proposição do artista",
+      "a semelhança com o modelo real"
+    ],
+    "answer": 2,
+    "explanation": "Na arte conceitual, a ideia tem prioridade sobre o objeto, e a execução material pode ser secundária.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "A Land Art caracteriza-se por",
+    "options": [
+      "usar exclusivamente telas e tintas industriais",
+      "ser realizada apenas em museus fechados",
+      "reproduzir retratos de personalidades famosas",
+      "intervir na paisagem natural, usando terra, pedras e outros elementos do local"
+    ],
+    "answer": 3,
+    "explanation": "A Land Art sai do espaço expositivo e trabalha diretamente na natureza, muitas vezes em grandes dimensões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "Os parangolés de Hélio Oiticica são obras que",
+    "options": [
+      "só ganham sentido quando vestidos e movimentados pelo corpo",
+      "foram feitos para serem observados em molduras fixas",
+      "consistem em esculturas de mármore expostas em praças",
+      "são fotografias documentais de favelas cariocas"
+    ],
+    "answer": 0,
+    "explanation": "Os parangolés são capas e tecidos que se completam com o movimento do corpo, aproximando arte, vida e participação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-04",
+    "prompt": "O grafite e outras formas de arte urbana têm como característica",
+    "options": [
+      "depender exclusivamente de galerias e museus",
+      "usar muros e espaços públicos como suporte",
+      "ser produzidos apenas com tinta a óleo sobre tela",
+      "seguir rígidas normas acadêmicas de composição"
+    ],
+    "answer": 1,
+    "explanation": "A arte urbana ocupa ruas, muros e outros espaços públicos, dialogando com a cidade e com quem circula por ela.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "No teatro grego antigo, as máscaras usadas pelos atores serviam principalmente para",
+    "options": [
+      "esconder a identidade dos autores das peças",
+      "substituir o figurino e evitar o uso de roupas especiais",
+      "amplificar a voz e representar personagens de forma reconhecível",
+      "indicar que a peça era uma comédia musical"
+    ],
+    "answer": 2,
+    "explanation": "As máscaras ajudavam a projetar a voz no anfiteatro e identificavam personagens e estados de espírito.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "A commedia dell'arte, surgida na Itália, caracteriza-se por",
+    "options": [
+      "textos rigorosamente escritos e decorados pelos atores",
+      "ausência de personagens fixos e de humor",
+      "uso de cenários realistas e efeitos de luz elétrica",
+      "improvisação, personagens-tipo e uso de máscaras"
+    ],
+    "answer": 3,
+    "explanation": "A commedia dell'arte baseia-se em improvisação sobre roteiros, com personagens-tipo e máscaras marcantes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "O teatro épico de Bertolt Brecht procura",
+    "options": [
+      "provocar o distanciamento crítico do espectador, em vez de sua identificação emocional",
+      "fazer o público esquecer que está assistindo a uma peça",
+      "eliminar o texto e trabalhar apenas com improvisação",
+      "reproduzir os padrões do teatro grego antigo"
+    ],
+    "answer": 0,
+    "explanation": "Brecht usava recursos de distanciamento para que o público refletisse criticamente sobre a ação e a sociedade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "Na música, o elemento que organiza a duração dos sons e dos silêncios no tempo é",
+    "options": [
+      "a melodia",
+      "o ritmo",
+      "a harmonia",
+      "o timbre"
+    ],
+    "answer": 1,
+    "explanation": "O ritmo organiza a duração e a sucessão dos sons e silêncios; melodia e harmonia tratam de alturas e combinações de notas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "Qual destes instrumentos pertence ao grupo dos sopros de madeira?",
+    "options": [
+      "Trompete",
+      "Violino",
+      "Tímpano",
+      "Flauta"
+    ],
+    "answer": 3,
+    "explanation": "A flauta é um instrumento de sopro de madeira; trompete é sopro de metal, violino é corda e tímpano é percussão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "O samba, gênero musical brasileiro, tem raízes principalmente",
+    "options": [
+      "nas canções folclóricas europeias medievais",
+      "na música erudita do período barroco",
+      "em tradições africanas e na vida urbana do Rio de Janeiro",
+      "no rock inglês dos anos 1960"
+    ],
+    "answer": 2,
+    "explanation": "O samba formou-se a partir de tradições africanas e da experiência urbana carioca, tornando-se símbolo da música brasileira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "A bossa nova, associada a João Gilberto e Tom Jobim, caracteriza-se por",
+    "options": [
+      "batida de violão suave, harmonias elaboradas e letras intimistas",
+      "instrumentos eletrônicos e batidas aceleradas",
+      "cantos gregorianos e ausência de instrumentos",
+      "ritmo de marcha militar e letras patrióticas"
+    ],
+    "answer": 0,
+    "explanation": "A bossa nova trouxe uma batida de violão própria e harmonias sofisticadas, com tom intimista e urbano.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-05",
+    "prompt": "O balé clássico tem como característica",
+    "options": [
+      "ausência de técnica codificada e total improvisação",
+      "uso exclusivo de música percussiva",
+      "figurinos simples e movimentos cotidianos",
+      "vocabulário de passos codificado e uso da sapatilha de ponta"
+    ],
+    "answer": 3,
+    "explanation": "O balé clássico organiza seus passos em um vocabulário codificado, com destaque para o trabalho de ponta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "O princípio da câmara escura, que antecede a invenção da fotografia, baseia-se em",
+    "options": [
+      "refletir a imagem em um espelho convexo sem qualquer entrada de luz",
+      "projetar uma imagem invertida por meio de um pequeno orifício em ambiente escuro",
+      "fixar a imagem diretamente sobre papel sensível à luz",
+      "captar ondas sonoras e convertê-las em imagens"
+    ],
+    "answer": 1,
+    "explanation": "A câmara escura projeta a imagem invertida do exterior por um orifício, princípio óptico aproveitado depois na fotografia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "O daguerreótipo, apresentado em 1839 por Louis Daguerre, foi",
+    "options": [
+      "um programa de edição de imagens digitais",
+      "uma câmera que gravava vídeos em fita magnética",
+      "um dos primeiros processos fotográficos comercializados",
+      "um tipo de filme colorido lançado no século XX"
+    ],
+    "answer": 2,
+    "explanation": "O daguerreótipo foi um processo pioneiro de imagem fixa em placa metálica, divulgado em 1839.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "Na fotografia analógica, o negativo é a imagem",
+    "options": [
+      "digital gravada em cartão de memória",
+      "projetada na parede sem registro permanente",
+      "impressa diretamente pelo sensor da câmera",
+      "em que as luzes e sombras aparecem invertidas e que serve para ampliar cópias"
+    ],
+    "answer": 3,
+    "explanation": "No filme, o negativo registra a cena com valores invertidos; a partir dele se fazem as ampliações em papel.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "Nas câmeras digitais, o sensor CCD ou CMOS tem a função de",
+    "options": [
+      "converter a luz que chega pela lente em sinal elétrico",
+      "armazenar os arquivos de imagem em papel",
+      "regular a abertura do diafragma mecanicamente",
+      "imprimir a fotografia em alta resolução"
+    ],
+    "answer": 0,
+    "explanation": "O sensor capta a luz e a transforma em sinais elétricos, que são processados e gravados como arquivo digital.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "Na fotografia, o valor ISO indica",
+    "options": [
+      "a distância focal da lente",
+      "o tamanho do arquivo final",
+      "a sensibilidade do filme ou do sensor à luz",
+      "a quantidade de fotografias por segundo"
+    ],
+    "answer": 2,
+    "explanation": "Quanto maior o ISO, maior a sensibilidade à luz; isso permite fotografar com menos luz, mas costuma aumentar o ruído.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "A profundidade de campo é a faixa de distância em que os objetos aparecem nítidos e pode ser reduzida ao",
+    "options": [
+      "fechar bastante o diafragma, usando aberturas pequenas",
+      "aumentar a distância entre a câmera e o assunto",
+      "usar uma lente grande-angular e luz intensa",
+      "abrir o diafragma, usando aberturas maiores"
+    ],
+    "answer": 3,
+    "explanation": "Aberturas maiores reduzem a profundidade de campo, deixando em foco apenas a região próxima do assunto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "A regra dos terços, usada na composição fotográfica, orienta o fotógrafo a",
+    "options": [
+      "colocar sempre o assunto no centro exato do quadro",
+      "usar apenas três cores em cada imagem",
+      "dividir o quadro em terços e posicionar os elementos de interesse nas linhas ou cruzamentos",
+      "fazer três exposições da mesma cena e somá-las"
+    ],
+    "answer": 2,
+    "explanation": "A regra dos terços distribui o quadro em uma grade 3x3 e sugere colocar o assunto nos pontos de interseção para composições mais equilibradas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-arte",
+    "topic_slug": "em-arte-06",
+    "prompt": "O fotógrafo brasileiro Sebastião Salgado é reconhecido por",
+    "options": [
+      "ensaios documentais em preto e branco sobre trabalho, migrações e meio ambiente",
+      "fotografias de moda coloridas feitas em estúdio",
+      "retratos oficiais de chefes de Estado",
+      "imagens astronômicas feitas por telescópios"
+    ],
+    "answer": 0,
+    "explanation": "Salgado realiza projetos documentais de longo prazo, com forte preocupação social e ambiental, em imagens geralmente em preto e branco.",
+    "source": "Banco SESEC 2026"
+  }
+]

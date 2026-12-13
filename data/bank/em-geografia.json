@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-01",
+    "prompt": "A ordem mundial que emergiu após o fim da Guerra Fria é geralmente descrita como multipolar porque:",
+    "options": [
+      "passou a ser dominada por apenas duas superpotências rivais",
+      "todos os países passaram a ter o mesmo peso econômico",
+      "o poder econômico e político se distribui entre vários centros de influência",
+      "as alianças militares deixaram de existir no planeta"
+    ],
+    "answer": 2,
+    "explanation": "Com o fim da bipolaridade, vários polos de poder passaram a influenciar a política e a economia mundial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-01",
+    "prompt": "A aliança militar liderada pelos Estados Unidos durante a Guerra Fria e a organização rival criada pelo bloco soviético eram, respectivamente:",
+    "options": [
+      "OTAN e Pacto de Varsóvia",
+      "Pacto de Varsóvia e OTAN",
+      "ONU e OTAN",
+      "União Europeia e COMECON"
+    ],
+    "answer": 0,
+    "explanation": "A OTAN reunia os países capitalistas e o Pacto de Varsóvia agrupava os países socialistas sob liderança soviética.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-01",
+    "prompt": "Qual fator explica a formação de blocos econômicos como a União Europeia e o Mercosul no contexto da globalização?",
+    "options": [
+      "a tentativa de reduzir o comércio entre países vizinhos",
+      "a proibição de investimentos estrangeiros",
+      "a criação de barreiras alfandegárias totais contra todos os parceiros",
+      "a busca de maior integração comercial e poder de negociação entre os membros"
+    ],
+    "answer": 3,
+    "explanation": "Os blocos econômicos facilitam o comércio entre os membros e aumentam seu poder de negociação no mercado mundial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-01",
+    "prompt": "A disputa entre palestinos e israelenses, um dos conflitos mais duradouros da ordem mundial atual, tem entre suas raízes:",
+    "options": [
+      "a invasão da Europa Oriental pelas tropas da OTAN",
+      "a divisão do território da Palestina após a Segunda Guerra e a criação do Estado de Israel em 1948",
+      "a disputa por petróleo entre China e Japão",
+      "a separação da Iugoslávia em várias repúblicas"
+    ],
+    "answer": 1,
+    "explanation": "A partilha da Palestina e a criação de Israel em 1948 acirraram a disputa territorial e nacionalista na região.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-01",
+    "prompt": "O grupo formado por Brasil, Rússia, Índia, China e África do Sul (BRICS) é frequentemente citado como exemplo de:",
+    "options": [
+      "aliança militar oposta à OTAN",
+      "organização exclusivamente cultural",
+      "bloco de países emergentes que busca maior peso na economia e na política mundial",
+      "tratado de livre-comércio limitado à América do Sul"
+    ],
+    "answer": 2,
+    "explanation": "O BRICS reúne economias emergentes que pretendem ampliar sua influência nas decisões globais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-01",
+    "prompt": "Os atentados de 11 de setembro de 2001 nos Estados Unidos tiveram como consequência geopolítica imediata:",
+    "options": [
+      "o início de uma guerra contra o terrorismo liderada pelos EUA, com intervenções no Afeganistão e no Iraque",
+      "o fim da globalização",
+      "a extinção da ONU",
+      "a unificação política do Oriente Médio"
+    ],
+    "answer": 0,
+    "explanation": "Após os atentados, os EUA lideraram uma ofensiva contra o terrorismo, invadindo o Afeganistão e, depois, o Iraque.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-02",
+    "prompt": "A queda do Muro de Berlim, em 1989, é considerada um marco porque:",
+    "options": [
+      "marcou o início da Primeira Guerra Mundial",
+      "simbolizou o fim da divisão entre os blocos capitalista e socialista na Europa",
+      "representou a unificação da Alemanha com a Polônia",
+      "encerrou o domínio britânico sobre a Europa"
+    ],
+    "answer": 1,
+    "explanation": "O muro separava Berlim Ocidental e Oriental e sua queda expressou o colapso dos regimes socialistas no Leste Europeu.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-02",
+    "prompt": "A fragmentação da Iugoslávia na década de 1990 resultou em:",
+    "options": [
+      "uma única república comunista estável",
+      "a anexação do território pela União Soviética",
+      "a união com a Áustria",
+      "vários países independentes e conflitos étnicos, como os da Bósnia"
+    ],
+    "answer": 3,
+    "explanation": "A antiga Iugoslávia se dividiu em países como Sérvia, Croácia e Bósnia, cenário de violentos conflitos étnicos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-02",
+    "prompt": "A China combina um regime político de partido único com:",
+    "options": [
+      "reformas econômicas que permitiram zonas especiais e forte presença de empresas estrangeiras",
+      "uma economia totalmente fechada",
+      "a proibição de qualquer comércio exterior",
+      "um sistema democrático multipartidário"
+    ],
+    "answer": 0,
+    "explanation": "Desde as reformas de 1978, a China mantém o controle político do Partido Comunista e abriu a economia a investimentos estrangeiros.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-02",
+    "prompt": "A Revolução Cubana de 1959 levou ao poder:",
+    "options": [
+      "um governo militar apoiado pelos EUA",
+      "a monarquia espanhola",
+      "Fidel Castro e um governo de orientação socialista, posteriormente alinhado à URSS",
+      "um regime democrático liberal"
+    ],
+    "answer": 2,
+    "explanation": "Fidel Castro comandou a revolução que derrubou Batista e aproximou Cuba da União Soviética.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-02",
+    "prompt": "A Comunidade dos Estados Independentes (CEI) foi criada após:",
+    "options": [
+      "a fundação da União Europeia",
+      "a Guerra da Coreia",
+      "a independência da Índia",
+      "a dissolução da União Soviética, reunindo parte das antigas repúblicas soviéticas"
+    ],
+    "answer": 3,
+    "explanation": "A CEI surgiu em 1991 para reunir repúblicas que se tornaram independentes com o fim da URSS.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-03",
+    "prompt": "O IDH (Índice de Desenvolvimento Humano) é composto por indicadores de:",
+    "options": [
+      "renda, educação e saúde (longevidade)",
+      "apenas o PIB total do país",
+      "população e área territorial",
+      "exportações e importações"
+    ],
+    "answer": 0,
+    "explanation": "O IDH combina renda per capita, escolaridade e expectativa de vida para medir o desenvolvimento humano.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-03",
+    "prompt": "Uma diferença importante entre países desenvolvidos e subdesenvolvidos é que, em geral, os desenvolvidos apresentam:",
+    "options": [
+      "maior mortalidade infantil",
+      "menor expectativa de vida",
+      "melhor distribuição de renda e serviços básicos mais acessíveis",
+      "economia baseada apenas na agricultura de subsistência"
+    ],
+    "answer": 2,
+    "explanation": "Países desenvolvidos costumam ter renda mais bem distribuída e ampla oferta de saúde, educação e saneamento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-03",
+    "prompt": "A expressão 'Norte-Sul' no debate sobre desenvolvimento refere-se à:",
+    "options": [
+      "divisão física do planeta pelo Meridiano de Greenwich",
+      "separação entre países ricos, em sua maioria no Hemisfério Norte, e países pobres, muitos no Hemisfério Sul",
+      "diferença entre os polos geográficos",
+      "oposição entre América e Europa"
+    ],
+    "answer": 1,
+    "explanation": "A divisão Norte-Sul é uma construção geopolítica que opõe, grosso modo, países ricos do Norte aos pobres do Sul.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-03",
+    "prompt": "A Ásia é o continente que se destaca por:",
+    "options": [
+      "ser o menor continente em área",
+      "não possuir países industrializados",
+      "ter a menor diversidade cultural",
+      "concentrar a maior população e a maior área territorial entre os continentes"
+    ],
+    "answer": 3,
+    "explanation": "A Ásia é o maior e mais populoso continente, abrigando China e Índia, os dois países mais populosos do mundo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-03",
+    "prompt": "Países subdesenvolvidos costumam apresentar, em sua estrutura econômica, maior participação de:",
+    "options": [
+      "exportação de produtos primários (commodities)",
+      "indústrias de alta tecnologia",
+      "serviços financeiros internacionais",
+      "pesquisa científica de ponta"
+    ],
+    "answer": 0,
+    "explanation": "Muitas economias subdesenvolvidas dependem da venda de matérias-primas e produtos agrícolas no mercado externo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-04",
+    "prompt": "Quando um país exporta mais do que importa em determinado período, sua balança comercial apresenta:",
+    "options": [
+      "déficit",
+      "superávit",
+      "equilíbrio obrigatório",
+      "dívida externa nula"
+    ],
+    "answer": 1,
+    "explanation": "O superávit ocorre quando o valor das exportações supera o das importações no período considerado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-04",
+    "prompt": "A Organização Mundial do Comércio (OMC) tem como principal função:",
+    "options": [
+      "controlar as taxas de juros mundiais",
+      "comandar forças militares da ONU",
+      "regular o comércio internacional e mediar disputas comerciais entre países",
+      "definir as leis trabalhistas de cada país"
+    ],
+    "answer": 2,
+    "explanation": "A OMC estabelece regras para o comércio entre nações e serve de fórum para resolver disputas comerciais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-04",
+    "prompt": "A transição demográfica descreve a passagem de uma população com:",
+    "options": [
+      "crescimento constante e ilimitado",
+      "ausência de migrações",
+      "predominância de idosos em todas as fases",
+      "altas taxas de natalidade e mortalidade para taxas menores e maior expectativa de vida"
+    ],
+    "answer": 3,
+    "explanation": "Esse processo acompanha a queda da mortalidade e, depois, da natalidade, elevando a expectativa de vida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-04",
+    "prompt": "Uma pirâmide etária com base larga e topo estreito é típica de países:",
+    "options": [
+      "em desenvolvimento, com alta proporção de jovens",
+      "com população muito envelhecida",
+      "com queda acentuada da natalidade há décadas",
+      "com crescimento populacional negativo"
+    ],
+    "answer": 0,
+    "explanation": "A base larga indica muitos jovens, o que é comum em países com natalidade elevada e população mais jovem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-04",
+    "prompt": "O crescimento vegetativo de uma população é calculado pela diferença entre:",
+    "options": [
+      "imigrantes e emigrantes",
+      "população urbana e rural",
+      "nascimentos e mortes",
+      "homens e mulheres"
+    ],
+    "answer": 2,
+    "explanation": "O crescimento vegetativo ou natural resulta da diferença entre o número de nascimentos e de óbitos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-05",
+    "prompt": "A chuva ácida é causada principalmente pela emissão de:",
+    "options": [
+      "gás carbônico e metano",
+      "clorofluorcarbonetos",
+      "vapor d'água",
+      "óxidos de enxofre e de nitrogênio lançados por indústrias e veículos"
+    ],
+    "answer": 3,
+    "explanation": "Esses óxidos reagem com a umidade do ar e formam ácidos que retornam ao solo com a precipitação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-05",
+    "prompt": "O efeito estufa intensificado pela ação humana está associado ao aumento de gases como:",
+    "options": [
+      "oxigênio e nitrogênio",
+      "gás carbônico e metano",
+      "hélio e argônio",
+      "ozônio estratosférico apenas"
+    ],
+    "answer": 1,
+    "explanation": "A queima de combustíveis fósseis e a pecuária elevam a concentração de gás carbônico e metano na atmosfera.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-05",
+    "prompt": "A destruição da camada de ozônio foi associada ao uso de:",
+    "options": [
+      "clorofluorcarbonetos (CFCs), usados em aerossóis e refrigeração",
+      "combustíveis fósseis",
+      "fertilizantes nitrogenados",
+      "detergentes biodegradáveis"
+    ],
+    "answer": 0,
+    "explanation": "Os CFCs liberam cloro na estratosfera, que destrói moléculas de ozônio; seu uso foi restringido pelo Protocolo de Montreal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-05",
+    "prompt": "O fenômeno das ilhas de calor nas grandes cidades ocorre porque:",
+    "options": [
+      "a vegetação urbana é mais densa que no campo",
+      "as cidades recebem menos radiação solar",
+      "a pavimentação e a concentração de construções retêm calor e reduzem a evapotranspiração",
+      "os rios urbanos aumentam a umidade"
+    ],
+    "answer": 2,
+    "explanation": "Asfalto e concreto absorvem e reemitem calor, enquanto a falta de vegetação reduz o resfriamento por evapotranspiração.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-05",
+    "prompt": "O conceito de desenvolvimento sustentável busca conciliar:",
+    "options": [
+      "crescimento econômico imediato e esgotamento dos recursos",
+      "industrialização sem controle de poluição",
+      "aumento do consumo de energia fóssil",
+      "atendimento das necessidades atuais sem comprometer as gerações futuras"
+    ],
+    "answer": 3,
+    "explanation": "Desenvolvimento sustentável equilibra crescimento econômico, justiça social e preservação ambiental para o futuro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-06",
+    "prompt": "São exemplos de fontes de energia renováveis:",
+    "options": [
+      "solar, eólica e hidrelétrica",
+      "petróleo e carvão mineral",
+      "gás natural e urânio",
+      "xisto e turfa"
+    ],
+    "answer": 0,
+    "explanation": "Essas fontes se recompõem em escala humana, ao contrário dos combustíveis fósseis, que são finitos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-06",
+    "prompt": "A maior parte da energia elétrica produzida no Brasil vem de:",
+    "options": [
+      "usinas nucleares",
+      "usinas hidrelétricas",
+      "termelétricas a carvão",
+      "energia solar"
+    ],
+    "answer": 1,
+    "explanation": "O Brasil possui grande potencial hídrico, e as hidrelétricas respondem pela maior parte da geração elétrica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-06",
+    "prompt": "A OPEP (Organização dos Países Exportadores de Petróleo) foi criada com o objetivo de:",
+    "options": [
+      "proibir a exploração de petróleo",
+      "controlar a energia nuclear mundial",
+      "coordenar políticas de produção e preços do petróleo entre países exportadores",
+      "regular o comércio de carvão"
+    ],
+    "answer": 2,
+    "explanation": "A OPEP reúne grandes exportadores de petróleo para coordenar produção e influenciar os preços internacionais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-06",
+    "prompt": "Uma desvantagem das fontes solar e eólica é que:",
+    "options": [
+      "emitem grande quantidade de gases estufa durante a operação",
+      "são totalmente inviáveis em qualquer região",
+      "não podem ser usadas para gerar eletricidade",
+      "dependem de condições naturais, como sol e vento, que variam ao longo do dia"
+    ],
+    "answer": 3,
+    "explanation": "A geração solar e eólica é intermitente, pois depende da incidência de sol e da velocidade dos ventos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-06",
+    "prompt": "O urânio é um recurso natural utilizado principalmente para:",
+    "options": [
+      "produção de plásticos",
+      "produção de energia nuclear e fabricação de armas",
+      "fertilização do solo",
+      "geração de energia solar"
+    ],
+    "answer": 1,
+    "explanation": "O urânio é o combustível das usinas nucleares e também é empregado na fabricação de armamentos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-07",
+    "prompt": "O território brasileiro é cortado por dois importantes paralelos:",
+    "options": [
+      "o Equador e o Trópico de Capricórnio",
+      "o Trópico de Câncer e o Círculo Polar Ártico",
+      "o Meridiano de Greenwich e o Equador",
+      "o Trópico de Câncer e o Trópico de Capricórnio"
+    ],
+    "answer": 0,
+    "explanation": "A linha do Equador atravessa o norte do país e o Trópico de Capricórnio passa pelo sul, definindo zonas climáticas distintas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-07",
+    "prompt": "Devido à sua extensão leste-oeste, o Brasil possui:",
+    "options": [
+      "um único fuso horário",
+      "dois fusos horários",
+      "quatro fusos horários, incluindo o de Fernando de Noronha",
+      "cinco fusos horários"
+    ],
+    "answer": 2,
+    "explanation": "O país adota quatro fusos, sendo o de Brasília o oficial e o de Fernando de Noronha adiantado em relação a ele.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-07",
+    "prompt": "A divisão regional oficial do Brasil feita pelo IBGE agrupa o país em:",
+    "options": [
+      "quatro regiões",
+      "três regiões",
+      "seis regiões",
+      "cinco regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul"
+    ],
+    "answer": 3,
+    "explanation": "O IBGE adota cinco grandes regiões, usadas para organizar dados estatísticos e planejamento oficial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-07",
+    "prompt": "Qual destes pares de países não faz fronteira terrestre com o Brasil?",
+    "options": [
+      "Chile e Equador",
+      "Argentina e Paraguai",
+      "Peru e Bolívia",
+      "Venezuela e Guiana"
+    ],
+    "answer": 0,
+    "explanation": "O Brasil limita-se com quase todos os países da América do Sul, exceto Chile e Equador.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-07",
+    "prompt": "A maior parte do território brasileiro está situada no Hemisfério:",
+    "options": [
+      "Norte e Oriental",
+      "Sul e Ocidental",
+      "Norte e Ocidental",
+      "Sul e Oriental"
+    ],
+    "answer": 1,
+    "explanation": "A maior parte do país fica ao sul da linha do Equador e a oeste do Meridiano de Greenwich.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-08",
+    "prompt": "Os domínios morfoclimáticos brasileiros, propostos por Aziz Ab'Saber, combinam:",
+    "options": [
+      "apenas tipos de solo",
+      "somente dados econômicos",
+      "apenas a divisão política do território",
+      "relevo, clima, vegetação e hidrografia de determinada área"
+    ],
+    "answer": 3,
+    "explanation": "Os domínios morfoclimáticos integram características do relevo, do clima, da vegetação e da rede hidrográfica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-08",
+    "prompt": "O clima semiárido, presente principalmente no interior do Nordeste, caracteriza-se por:",
+    "options": [
+      "chuvas abundantes o ano todo",
+      "invernos rigorosos com neve",
+      "chuvas escassas e irregulares e altas temperaturas",
+      "baixa evapotranspiração"
+    ],
+    "answer": 2,
+    "explanation": "O semiárido tem precipitação baixa e concentrada em poucos meses, com temperaturas elevadas e forte evaporação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-08",
+    "prompt": "O Cerrado, segundo maior bioma brasileiro, é típico de áreas de:",
+    "options": [
+      "clima tropical com estação seca, em altitudes médias do Planalto Central",
+      "planícies alagadas da Amazônia",
+      "clima subtropical do Sul",
+      "restingas litorâneas"
+    ],
+    "answer": 0,
+    "explanation": "O Cerrado ocupa o Planalto Central, em clima tropical com inverno seco e vegetação de árvores e arbustos retorcidos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-08",
+    "prompt": "A Bacia Amazônica se destaca por:",
+    "options": [
+      "possuir apenas rios intermitentes",
+      "ser a maior bacia hidrográfica do mundo em volume de água e área",
+      "não ter relação com o clima regional",
+      "estar totalmente fora do território brasileiro"
+    ],
+    "answer": 1,
+    "explanation": "A Bacia Amazônica drena a maior floresta tropical do planeta e concentra enorme volume de água doce.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-08",
+    "prompt": "O Pico da Neblina, ponto mais alto do Brasil, localiza-se:",
+    "options": [
+      "na Serra do Mar, em São Paulo",
+      "no Pico da Bandeira, no Espírito Santo",
+      "na Serra do Imeri, no Amazonas, próximo à fronteira com a Venezuela",
+      "na Serra Geral, no Rio Grande do Sul"
+    ],
+    "answer": 2,
+    "explanation": "O Pico da Neblina está no Amazonas, na Serra do Imeri, na fronteira com a Venezuela, com cerca de 2.995 metros.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-09",
+    "prompt": "A população brasileira distribui-se de forma desigual, com maior concentração:",
+    "options": [
+      "no interior da Amazônia",
+      "no Centro-Oeste",
+      "na região Sul apenas",
+      "na faixa litorânea, especialmente no Sudeste"
+    ],
+    "answer": 3,
+    "explanation": "A ocupação histórica e econômica concentrou a população no litoral, com destaque para o Sudeste.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-09",
+    "prompt": "As migrações internas no Brasil do século XX foram marcadas pelo deslocamento:",
+    "options": [
+      "do Nordeste para o Sudeste, em busca de empregos na indústria e nos serviços",
+      "do Sudeste para o Nordeste rural",
+      "do Sul para a Europa",
+      "da Amazônia para o litoral"
+    ],
+    "answer": 0,
+    "explanation": "A industrialização do Sudeste atraiu milhões de nordestinos, sobretudo entre as décadas de 1950 e 1980.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-09",
+    "prompt": "A taxa de urbanização brasileira é considerada elevada porque:",
+    "options": [
+      "a maior parte vive no campo",
+      "a maior parte da população vive em cidades",
+      "as cidades são todas pequenas",
+      "não há êxodo rural"
+    ],
+    "answer": 1,
+    "explanation": "Mais de 80% da população brasileira vive em áreas urbanas, resultado de um intenso processo de urbanização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-09",
+    "prompt": "A transição demográfica brasileira tem como característica recente:",
+    "options": [
+      "aumento acelerado da natalidade",
+      "redução da expectativa de vida",
+      "queda da natalidade e envelhecimento gradual da população",
+      "crescimento vegetativo negativo"
+    ],
+    "answer": 2,
+    "explanation": "A queda da fecundidade e o aumento da longevidade vêm reduzindo o crescimento populacional e envelhecendo a população.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-09",
+    "prompt": "O êxodo rural corresponde ao movimento de:",
+    "options": [
+      "pessoas das cidades para o campo",
+      "migração entre países",
+      "deslocamento pendular dentro da cidade",
+      "pessoas do campo para as cidades"
+    ],
+    "answer": 3,
+    "explanation": "O êxodo rural é a saída da população do campo em direção às cidades, geralmente por motivos econômicos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-10",
+    "prompt": "O agronegócio brasileiro tornou-se competitivo no mercado internacional principalmente pela produção de:",
+    "options": [
+      "commodities como soja, carne e minério",
+      "produtos industrializados de alta tecnologia",
+      "softwares e serviços digitais",
+      "apenas produtos artesanais"
+    ],
+    "answer": 0,
+    "explanation": "O país é um dos maiores exportadores mundiais de soja, carne e minério de ferro, produtos de baixo valor agregado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-10",
+    "prompt": "A estrutura fundiária brasileira é marcada por:",
+    "options": [
+      "distribuição igualitária de terras",
+      "forte concentração de terras em grandes propriedades",
+      "predomínio absoluto de minifúndios",
+      "ausência de latifúndios"
+    ],
+    "answer": 1,
+    "explanation": "O índice de Gini da terra é elevado, indicando que poucos proprietários controlam grande parte das áreas rurais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-10",
+    "prompt": "A agricultura familiar no Brasil caracteriza-se por:",
+    "options": [
+      "uso exclusivo de mão de obra escrava",
+      "grandes extensões voltadas à exportação",
+      "gestão e trabalho predominantemente da própria família, com menor área de terra",
+      "produção apenas para exportação"
+    ],
+    "answer": 2,
+    "explanation": "Na agricultura familiar, a família administra e trabalha na propriedade, que costuma ser menor que os latifúndios.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-10",
+    "prompt": "O avanço da fronteira agrícola brasileira em direção ao Centro-Oeste e ao Norte deve-se, entre outros fatores, a:",
+    "options": [
+      "à proibição do uso de máquinas",
+      "à redução da demanda mundial por alimentos",
+      "ao fim das exportações",
+      "à abundância de terras e à expansão de lavouras e pastagens"
+    ],
+    "answer": 3,
+    "explanation": "Terras mais baratas e a demanda externa por alimentos estimularam a ocupação agrícola do interior do país.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-10",
+    "prompt": "A pecuária extensiva, comum em áreas do Brasil Central, caracteriza-se por:",
+    "options": [
+      "criação em grandes pastagens, com baixa densidade de animais por hectare",
+      "confinamento total dos animais",
+      "uso intensivo de tecnologia em pequenas áreas",
+      "criação apenas de aves"
+    ],
+    "answer": 0,
+    "explanation": "Na pecuária extensiva, o rebanho é criado solto em grandes áreas de pastagem, com produtividade por hectare menor.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-11",
+    "prompt": "O processo de industrialização brasileira, a partir do século XX, foi impulsionado pela:",
+    "options": [
+      "eliminação total do setor agrícola",
+      "substituição de importações, com produção interna de bens que antes eram comprados no exterior",
+      "desindustrialização imediata do Sudeste",
+      "proibição de investimentos estrangeiros"
+    ],
+    "answer": 1,
+    "explanation": "A política de substituição de importações incentivou a produção nacional de bens industrializados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-11",
+    "prompt": "A concentração industrial no Sudeste brasileiro historicamente se explica pela:",
+    "options": [
+      "ausência de infraestrutura",
+      "localização distante dos portos",
+      "presença de capital, mercado consumidor e infraestrutura de transportes e energia",
+      "escassez de mão de obra"
+    ],
+    "answer": 2,
+    "explanation": "O Sudeste reuniu capitais, mão de obra, mercado consumidor e infraestrutura, atraindo a maior parte das indústrias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-11",
+    "prompt": "O modal de transporte mais utilizado no Brasil para o deslocamento de cargas é o:",
+    "options": [
+      "ferroviário",
+      "hidroviário",
+      "aéreo",
+      "rodoviário"
+    ],
+    "answer": 3,
+    "explanation": "O transporte rodoviário responde pela maior parte das cargas no país, apesar de seu custo e impacto ambiental.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-11",
+    "prompt": "A expansão das comunicações no Brasil, especialmente da internet, tem sido impulsionada por:",
+    "options": [
+      "apenas redes de satélites internacionais",
+      "cabos de fibra óptica e redes de telefonia móvel",
+      "correio tradicional",
+      "telégrafos"
+    ],
+    "answer": 1,
+    "explanation": "A fibra óptica e as redes móveis ampliaram a conexão de cidades e áreas rurais, reduzindo a exclusão digital.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-geografia",
+    "topic_slug": "em-geografia-11",
+    "prompt": "A matriz elétrica brasileira é considerada relativamente renovável, com destaque para:",
+    "options": [
+      "carvão mineral",
+      "hidrelétricas, complementadas por eólicas e solares",
+      "petróleo e derivados",
+      "energia nuclear como principal fonte"
+    ],
+    "answer": 1,
+    "explanation": "As hidrelétricas predominam, e a participação de eólicas e solares vem crescendo na geração de eletricidade.",
+    "source": "Banco SESEC 2026"
+  }
+]

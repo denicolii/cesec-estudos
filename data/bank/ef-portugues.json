@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-01",
+    "prompt": "Em um jornal, a notícia tem como função principal:",
+    "options": [
+      "informar o leitor sobre um fato real e de interesse público, de modo claro e relativamente objetivo.",
+      "defender a opinião do repórter por meio de argumentos pessoais.",
+      "contar uma história inventada para entreter o leitor.",
+      "ensinar o leitor a montar um móvel, passo a passo."
+    ],
+    "answer": 0,
+    "explanation": "A notícia é um texto informativo: relata um fato verdadeiro de interesse coletivo, com clareza e sem assumir abertamente a opinião do autor.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-01",
+    "prompt": "O anúncio publicitário se diferencia da notícia porque sua finalidade central é:",
+    "options": [
+      "relatar acontecimentos do dia com precisão e imparcialidade.",
+      "persuadir o público a consumir um produto ou aderir a uma ideia.",
+      "apresentar o resultado de uma pesquisa científica.",
+      "registrar por escrito uma entrevista completa."
+    ],
+    "answer": 1,
+    "explanation": "A propaganda é persuasiva: usa recursos visuais e verbais para convencer o público, enquanto a notícia busca informar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-01",
+    "prompt": "A charge é um desenho de humor que circula em jornais e redes sociais. Sua marca principal é:",
+    "options": [
+      "a ausência total de personagens e de cenário.",
+      "o uso exclusivo de linguagem técnica e científica.",
+      "a crítica a um fato atual, geralmente político ou social, por meio do humor.",
+      "a narração de uma longa história de ficção em capítulos."
+    ],
+    "answer": 2,
+    "explanation": "A charge alia imagem e humor para comentar e criticar, de forma irônica, acontecimentos atuais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-01",
+    "prompt": "Comparando notícia e reportagem, é correto afirmar que a reportagem:",
+    "options": [
+      "dispensa completamente fontes e entrevistas.",
+      "é sempre escrita em primeira pessoa e expressa apenas a opinião do autor.",
+      "trata apenas de fatos inventados, sem relação com a realidade.",
+      "costuma aprofundar o tema, com entrevistas, dados e contextualização."
+    ],
+    "answer": 3,
+    "explanation": "A reportagem amplia a notícia: investiga o assunto, ouve fontes e oferece contexto e detalhes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-02",
+    "prompt": "A crônica é um gênero literário que, em geral:",
+    "options": [
+      "apresenta leis e contratos em linguagem jurídica.",
+      "parte de fatos do cotidiano e os trata com olhar pessoal e linguagem leve.",
+      "lista preços e produtos de um mercado.",
+      "descreve apenas paisagens de planetas distantes."
+    ],
+    "answer": 1,
+    "explanation": "A crônica nasce de situações comuns do dia a dia e recebe tratamento literário, muitas vezes com humor ou reflexão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-02",
+    "prompt": "No poema, a organização dos versos em estrofes e o uso de ritmo e sonoridade mostram que esse gênero:",
+    "options": [
+      "precisa sempre narrar uma história com começo, meio e fim.",
+      "é escrito apenas em prosa corrida, sem quebras de linha.",
+      "explora recursos sonoros e visuais da linguagem, como ritmo, rima e imagens.",
+      "tem a função de informar notícias factuais ao leitor."
+    ],
+    "answer": 2,
+    "explanation": "O poema valoriza a forma da linguagem: versos, estrofes, ritmo, sonoridade e imagens poéticas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-02",
+    "prompt": "Um conto se caracteriza por:",
+    "options": [
+      "ser um texto argumentativo com tese e conclusão.",
+      "descrever detalhadamente apenas um objeto, sem ações.",
+      "apresentar longas listas de dados e fontes de pesquisa.",
+      "narrar uma história curta, com poucos personagens e um conflito central."
+    ],
+    "answer": 3,
+    "explanation": "O conto é uma narrativa breve, com poucos personagens, tempo e espaço reduzidos e um conflito bem definido.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-02",
+    "prompt": "Em uma narrativa, o narrador que participa da história e conta os fatos em primeira pessoa é chamado de:",
+    "options": [
+      "narrador-personagem.",
+      "narrador-observador.",
+      "narrador onisciente.",
+      "autor implícito."
+    ],
+    "answer": 0,
+    "explanation": "O narrador-personagem faz parte da história e fala em primeira pessoa; o observador relata de fora, em terceira pessoa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-03",
+    "prompt": "Assinale a frase em que o aposto explicativo está corretamente isolado por vírgulas:",
+    "options": [
+      "Maria minha vizinha chegou cedo ao trabalho.",
+      "Ontem, o professor, explicou a matéria.",
+      "Meu tio, o médico, viajou ontem.",
+      "O livro que li, era muito bom."
+    ],
+    "answer": 2,
+    "explanation": "O aposto explicativo o médico deve ficar entre vírgulas, pois esclarece quem é o tio; as outras frases separam termos que não admitem vírgula.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-03",
+    "prompt": "Em qual frase a vírgula está empregada corretamente para separar o vocativo?",
+    "options": [
+      "João trouxe, o caderno novo.",
+      "O caderno, novo trouxe João.",
+      "Trouxe o caderno novo, João ontem.",
+      "Maria, venha cá agora."
+    ],
+    "answer": 3,
+    "explanation": "O vocativo é o termo que chama o interlocutor e deve ser separado por vírgula: Maria, venha cá agora.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-03",
+    "prompt": "Assinale a frase com pontuação correta segundo a norma-padrão.",
+    "options": [
+      "Quando chegou em casa, ela preparou o jantar.",
+      "Meu irmão, comprou pão e leite na padaria.",
+      "A prova, foi difícil para todos os alunos.",
+      "Os alunos estudaram, para a prova de ciências."
+    ],
+    "answer": 0,
+    "explanation": "A oração subordinada adverbial antecipada deve ser separada por vírgula: Quando chegou em casa, ela preparou o jantar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-03",
+    "prompt": "Em 'Ela estudou muito, porém não passou', a vírgula antes de porém serve para:",
+    "options": [
+      "separar o sujeito do predicado.",
+      "separar orações coordenadas adversativas.",
+      "isolar um aposto explicativo.",
+      "indicar a supressão de um termo."
+    ],
+    "answer": 1,
+    "explanation": "Porém é conjunção coordenativa adversativa, e a vírgula separa as duas orações que ela liga.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-04",
+    "prompt": "A palavra café é acentuada porque é:",
+    "options": [
+      "proparoxítona terminada em vogal.",
+      "paroxítona terminada em a.",
+      "monossílabo átono.",
+      "oxítona terminada em e."
+    ],
+    "answer": 3,
+    "explanation": "Café é oxítona: a última sílaba é a tônica, e as oxítonas terminadas em e recebem acento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-04",
+    "prompt": "Qual palavra é proparoxítona?",
+    "options": [
+      "lâmpada",
+      "caderno",
+      "papel",
+      "sofá"
+    ],
+    "answer": 0,
+    "explanation": "Em lâmpada a antepenúltima sílaba (lâm) é a tônica; por isso é proparoxítona e recebe acento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-04",
+    "prompt": "Assinale o par em que as duas palavras são paroxítonas:",
+    "options": [
+      "café e urubu",
+      "fácil e tórax",
+      "lâmpada e médico",
+      "papel e anzol"
+    ],
+    "answer": 1,
+    "explanation": "Fácil e tórax têm a penúltima sílaba como tônica, ou seja, são paroxítonas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-04",
+    "prompt": "A palavra herói recebe acento porque é:",
+    "options": [
+      "paroxítona terminada em i.",
+      "proparoxítona.",
+      "oxítona terminada em ditongo aberto oi.",
+      "monossílabo tônico terminado em i."
+    ],
+    "answer": 2,
+    "explanation": "Herói é oxítona terminada em ditongo aberto (ói), caso que exige acento gráfico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-05",
+    "prompt": "Na frase 'O cachorro correu pelo quintal', o sujeito é:",
+    "options": [
+      "O cachorro",
+      "correu",
+      "pelo quintal",
+      "quintal"
+    ],
+    "answer": 0,
+    "explanation": "O sujeito é o termo sobre o qual se declara algo; O cachorro pratica a ação de correr.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-05",
+    "prompt": "Em 'Os alunos entregaram os trabalhos ao professor', o verbo entregaram é:",
+    "options": [
+      "intransitivo.",
+      "transitivo direto e indireto.",
+      "transitivo indireto apenas.",
+      "de ligação."
+    ],
+    "answer": 1,
+    "explanation": "Entregar pede dois complementos: os trabalhos (objeto direto) e ao professor (objeto indireto).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-05",
+    "prompt": "Na oração 'A cidade amanheceu tranquila', o termo tranquila funciona como:",
+    "options": [
+      "objeto direto.",
+      "adjunto adverbial.",
+      "predicativo do sujeito.",
+      "aposto."
+    ],
+    "answer": 2,
+    "explanation": "Tranquila atribui uma característica ao sujeito a cidade, ligado pelo verbo de ligação amanheceu; é predicativo do sujeito.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-05",
+    "prompt": "Em 'Choveu muito ontem à noite', o sujeito da oração é:",
+    "options": [
+      "muito.",
+      "ontem.",
+      "à noite.",
+      "inexistente, pois o verbo é impessoal."
+    ],
+    "answer": 3,
+    "explanation": "O verbo chover é impessoal e não tem sujeito; muito e à noite são adjuntos adverbiais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-06",
+    "prompt": "Em 'Comprei um livro muito interessante', o termo muito exerce a função de:",
+    "options": [
+      "adjunto adnominal.",
+      "adjunto adverbial de intensidade.",
+      "predicativo do objeto.",
+      "complemento nominal."
+    ],
+    "answer": 1,
+    "explanation": "Muito intensifica o adjetivo interessante, funcionando como adjunto adverbial de intensidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-06",
+    "prompt": "Em 'A notícia do acidente circulou rapidamente', o trecho do acidente é:",
+    "options": [
+      "objeto indireto.",
+      "adjunto adverbial de lugar.",
+      "complemento nominal.",
+      "aposto."
+    ],
+    "answer": 2,
+    "explanation": "Do acidente completa o sentido do substantivo abstrato notícia e é introduzido por preposição: é complemento nominal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-06",
+    "prompt": "Na frase 'Ele mora em uma casa antiga', o termo antiga é:",
+    "options": [
+      "predicativo do sujeito.",
+      "objeto direto.",
+      "complemento nominal.",
+      "adjunto adnominal."
+    ],
+    "answer": 3,
+    "explanation": "Antiga caracteriza o substantivo casa sem intermediário de verbo, por isso é adjunto adnominal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-06",
+    "prompt": "Em 'O professor explicou a matéria aos alunos com paciência', o trecho com paciência é:",
+    "options": [
+      "adjunto adverbial de modo.",
+      "objeto indireto.",
+      "predicativo do objeto.",
+      "complemento nominal."
+    ],
+    "answer": 0,
+    "explanation": "Com paciência indica o modo como a ação foi realizada, funcionando como adjunto adverbial de modo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-07",
+    "prompt": "Assinale a frase com concordância verbal correta:",
+    "options": [
+      "Fazem dois anos que ele saiu da cidade.",
+      "Fazem dois ano que ele saiu da cidade.",
+      "Faz dois anos que ele saiu da cidade.",
+      "Faz dois anos que ele saíram da cidade."
+    ],
+    "answer": 2,
+    "explanation": "O verbo fazer indicando tempo decorrido é impessoal e fica no singular: faz dois anos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-07",
+    "prompt": "Assinale a opção em que a concordância nominal está de acordo com a norma-padrão.",
+    "options": [
+      "Seguem anexo as fotos solicitadas.",
+      "A aluna ficou meia nervosa com a prova.",
+      "Ela mesmo preparou o relatório.",
+      "As meninas ficaram meio cansadas depois da corrida."
+    ],
+    "answer": 3,
+    "explanation": "Meio, no sentido de um pouco, é advérbio e não varia; já cansadas concorda com as meninas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-07",
+    "prompt": "Assinale a frase em que o verbo concorda corretamente com o sujeito.",
+    "options": [
+      "Chegaram ontem os alunos estrangeiros.",
+      "Chegou ontem os alunos estrangeiros.",
+      "Chegaram ontem o aluno estrangeiro.",
+      "Chegaram ontem a aluna estrangeira."
+    ],
+    "answer": 0,
+    "explanation": "O sujeito os alunos estrangeiros está no plural e depois do verbo, que deve concordar com ele: chegaram.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-07",
+    "prompt": "Qual frase apresenta concordância verbal adequada à norma-padrão?",
+    "options": [
+      "Houveram muitas reclamações na reunião.",
+      "Havia muitas pessoas na fila do cinema.",
+      "Haviam muitas pessoas na fila do cinema.",
+      "Houveram muitos problemas na escola."
+    ],
+    "answer": 1,
+    "explanation": "O verbo haver, no sentido de existir, é impessoal e permanece na 3ª pessoa do singular: havia muitas pessoas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-08",
+    "prompt": "De acordo com a norma-padrão, está correta a regência em:",
+    "options": [
+      "Assistimos o filme na televisão.",
+      "Assistimos no filme na televisão.",
+      "Assistimos com o filme na televisão.",
+      "Assistimos ao filme na televisão."
+    ],
+    "answer": 3,
+    "explanation": "No sentido de ver, assistir é transitivo indireto e exige a preposição a: assistir ao filme.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-08",
+    "prompt": "Qual alternativa apresenta regência verbal de acordo com a norma-padrão?",
+    "options": [
+      "Prefiro ler livros a assistir à televisão.",
+      "Prefiro mais ler livros do que assistir à televisão.",
+      "Prefiro ler livros do que assistir à televisão.",
+      "Prefiro mais ler livros a assistir à televisão."
+    ],
+    "answer": 0,
+    "explanation": "O verbo preferir pede a preposição a e não admite mais nem do que: prefiro X a Y.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-08",
+    "prompt": "Assinale a frase em que o adjetivo favorável foi empregado com a preposição exigida pela norma-padrão.",
+    "options": [
+      "O parecer foi favorável com o projeto.",
+      "O parecer foi favorável ao projeto.",
+      "O parecer foi favorável no projeto.",
+      "O parecer foi favorável para o projeto."
+    ],
+    "answer": 1,
+    "explanation": "O adjetivo favorável rege a preposição a: favorável a algo, isto é, favorável ao projeto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-08",
+    "prompt": "Qual frase apresenta regência verbal correta segundo a norma-padrão?",
+    "options": [
+      "Ele obedeceu o regulamento da escola.",
+      "Ele obedeceu no regulamento da escola.",
+      "Ele obedeceu ao regulamento da escola.",
+      "Ele obedeceu com o regulamento da escola."
+    ],
+    "answer": 2,
+    "explanation": "Obedecer é transitivo indireto e exige a preposição a: obedecer ao regulamento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-09",
+    "prompt": "Assinale a frase em que se empregou corretamente a conjunção causal porque:",
+    "options": [
+      "Não fui à aula porque estava doente.",
+      "Porquê ninguém avisou sobre a prova?",
+      "Ele faltou, por quê estava viajando.",
+      "Não sei o por quê de tanta confusão."
+    ],
+    "answer": 0,
+    "explanation": "Porque, junto e sem acento, é conjunção causal; no início de perguntas usa-se por que, e o substantivo se escreve porquê.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-09",
+    "prompt": "Assinale a alternativa em que o uso de maiúsculas e minúsculas está correto.",
+    "options": [
+      "Estudamos Português e Matemática no colégio estadual.",
+      "Estudamos português e matemática na escola municipal.",
+      "estudamos português e matemática na escola pública.",
+      "Estudamos Português e matemática na escola particular."
+    ],
+    "answer": 1,
+    "explanation": "Nomes de disciplinas são substantivos comuns e ficam em minúscula; usa-se maiúscula no início da frase e em nomes próprios.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-09",
+    "prompt": "Qual alternativa traz uma palavra composta escrita corretamente com hífen?",
+    "options": [
+      "anti-social",
+      "contra-regra",
+      "micro-ondas",
+      "auto-escola"
+    ],
+    "answer": 2,
+    "explanation": "Micro-ondas mantém o hífen porque há encontro de vogais iguais (o + o); as demais formas corretas são antissocial, contrarregra e autoescola.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-09",
+    "prompt": "Assinale a palavra escrita corretamente.",
+    "options": [
+      "esperiência",
+      "pretenção",
+      "excessão",
+      "exceção"
+    ],
+    "answer": 3,
+    "explanation": "A forma correta é exceção, com ç; já pretensão se escreve com s, e experiência tem i depois do p.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-10",
+    "prompt": "Em 'Ele é forte como um touro', a figura de linguagem presente é:",
+    "options": [
+      "metáfora.",
+      "comparação.",
+      "metonímia.",
+      "hipérbole."
+    ],
+    "answer": 1,
+    "explanation": "Há comparação (símile) porque o confronto entre os termos vem explicitado pelo conectivo como.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-10",
+    "prompt": "Na frase 'Seus cabelos são fios de ouro', ocorre:",
+    "options": [
+      "comparação explícita.",
+      "metonímia.",
+      "metáfora.",
+      "eufemismo."
+    ],
+    "answer": 2,
+    "explanation": "A metáfora é uma comparação implícita, sem conectivo: os cabelos são identificados diretamente com fios de ouro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-10",
+    "prompt": "Em 'Li Machado de Assis no fim de semana', a figura de linguagem é:",
+    "options": [
+      "metáfora.",
+      "comparação.",
+      "hipérbole.",
+      "metonímia."
+    ],
+    "answer": 3,
+    "explanation": "Há metonímia: o nome do autor substitui a obra que foi lida, numa relação de proximidade de sentido.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-10",
+    "prompt": "Qual frase apresenta uma metonímia?",
+    "options": [
+      "Ele é o melhor cérebro da turma.",
+      "Ele luta como um gigante.",
+      "Ele é um leão nas batalhas.",
+      "Ele morreu de rir."
+    ],
+    "answer": 0,
+    "explanation": "Em o melhor cérebro, o órgão substitui a pessoa, numa relação de proximidade: é metonímia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-11",
+    "prompt": "Em 'Choveu tanto que as ruas viraram rios', há:",
+    "options": [
+      "eufemismo.",
+      "antítese.",
+      "hipérbole.",
+      "personificação."
+    ],
+    "answer": 2,
+    "explanation": "A hipérbole é o exagero intencional: dizer que as ruas viraram rios amplia a intensidade da chuva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-11",
+    "prompt": "Na frase 'O vento sussurrava entre as árvores', ocorre:",
+    "options": [
+      "metonímia.",
+      "comparação.",
+      "antítese.",
+      "personificação (prosopopeia)."
+    ],
+    "answer": 3,
+    "explanation": "Atribuir ao vento a ação humana de sussurrar é personificação, também chamada prosopopeia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-11",
+    "prompt": "Em 'Ele foi morar com Deus', a figura que suaviza a ideia de morte é:",
+    "options": [
+      "eufemismo.",
+      "hipérbole.",
+      "metonímia.",
+      "ironia."
+    ],
+    "answer": 0,
+    "explanation": "O eufemismo substitui uma expressão dura (morrer) por outra mais branda, como foi morar com Deus.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-11",
+    "prompt": "Na frase 'Aquele médico é uma máquina de salvar vidas', a palavra máquina foi usada em sentido:",
+    "options": [
+      "denotativo, referindo-se a um equipamento real.",
+      "conotativo, com sentido figurado de eficiência.",
+      "denotativo, porque nomeia um objeto concreto.",
+      "conotativo, mas com valor de eufemismo."
+    ],
+    "answer": 1,
+    "explanation": "No uso conotativo (figurado), máquina destaca a eficiência do médico, e não um equipamento literal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-12",
+    "prompt": "'A sala era ampla, com paredes brancas e móveis antigos espalhados pelo chão.' Esse trecho é predominantemente:",
+    "options": [
+      "narrativo, pois há ações em sequência.",
+      "dissertativo, pois defende uma opinião.",
+      "injuntivo, pois dá instruções.",
+      "descritivo, pois apresenta características de um espaço."
+    ],
+    "answer": 3,
+    "explanation": "O trecho caracteriza um espaço por meio de adjetivos e detalhes, sem ações em sequência: é descrição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-12",
+    "prompt": "'Primeiro, separe os ingredientes; depois, misture tudo e leve ao forno.' O tipo textual predominante é:",
+    "options": [
+      "injuntivo (instrucional), pois orienta como realizar uma tarefa.",
+      "narrativo, pois conta uma história.",
+      "descritivo, pois caracteriza um lugar.",
+      "dissertativo, pois defende um ponto de vista."
+    ],
+    "answer": 0,
+    "explanation": "O texto dá instruções em sequência para executar uma tarefa, característica do tipo injuntivo ou instrucional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-12",
+    "prompt": "Um texto dissertativo-argumentativo tem como marca principal:",
+    "options": [
+      "a sequência de ações de personagens em um enredo.",
+      "a defesa de um ponto de vista com argumentos e conclusão.",
+      "a descrição minuciosa de um objeto.",
+      "a listagem de ingredientes e modos de preparo."
+    ],
+    "answer": 1,
+    "explanation": "Na dissertação argumentativa, o autor expõe uma tese e a sustenta com argumentos, concluindo o raciocínio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-12",
+    "prompt": "Qual elemento é típico da estrutura de uma narração?",
+    "options": [
+      "Apresentação de tese e argumentos.",
+      "Uso de verbos no imperativo para instruir.",
+      "Enredo com personagens, conflito, tempo e espaço.",
+      "Definição de conceitos sem personagens."
+    ],
+    "answer": 2,
+    "explanation": "A narração organiza ações em um enredo, com personagens, conflito, tempo e espaço.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-13",
+    "prompt": "Leia: 'Ana chegou cedo à festa. Ela queria ajudar na decoração.' O pronome Ela retoma:",
+    "options": [
+      "Ana.",
+      "a festa.",
+      "a decoração.",
+      "cedo."
+    ],
+    "answer": 0,
+    "explanation": "O pronome ela retoma Ana, evitando a repetição do nome e garantindo a coesão do texto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-13",
+    "prompt": "No trecho 'Comprei um carro novo, mas ele já deu problemas', a conjunção mas estabelece relação de:",
+    "options": [
+      "adição.",
+      "oposição.",
+      "causa.",
+      "conclusão."
+    ],
+    "answer": 1,
+    "explanation": "Mas é conjunção adversativa: liga ideias que se opõem, indicando contraste.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-13",
+    "prompt": "Leia: 'Estudou muito para a prova. Por isso, obteve uma boa nota.' A expressão Por isso introduz uma ideia de:",
+    "options": [
+      "oposição.",
+      "finalidade.",
+      "consequência ou conclusão.",
+      "condição."
+    ],
+    "answer": 2,
+    "explanation": "Por isso retoma a causa anterior e introduz a consequência ou conclusão dela: estudou, portanto tirou boa nota.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-portugues",
+    "topic_slug": "ef-portugues-13",
+    "prompt": "Em 'O menino correu para o portão e o cachorro o seguiu', o pronome o em 'o seguiu' refere-se a:",
+    "options": [
+      "o portão.",
+      "o cachorro.",
+      "a corrida.",
+      "o menino."
+    ],
+    "answer": 3,
+    "explanation": "O pronome oblíquo o retoma o menino, que é o ser seguido pelo cachorro.",
+    "source": "Banco SESEC 2026"
+  }
+]

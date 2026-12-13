@@ -136,6 +136,15 @@
             </button>
             {% endfor %}
           </div>
+          <div class="quiz-toolbar">
+            <button class="review-toggle {{ 'is-marked' if q.id in reviewed_ids else '' }}"
+                    type="button"
+                    data-review-toggle
+                    data-question-id="{{ q.id }}"
+                    data-marked="{{ 'true' if q.id in reviewed_ids else 'false' }}">
+              <span data-review-label>{{ '★ Na revisão' if q.id in reviewed_ids else '☆ Revisar depois' }}</span>
+            </button>
+          </div>
           <div class="quiz-feedback" data-feedback hidden>
             <div class="feedback-head" data-feedback-head></div>
             <p data-explanation></p>

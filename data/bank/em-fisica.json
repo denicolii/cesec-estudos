@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-01",
+    "prompt": "Um automóvel de 1000 kg trafega a 72 km/h. Qual é a sua energia cinética?",
+    "options": [
+      "100 kJ",
+      "400 kJ",
+      "200 kJ",
+      "800 kJ"
+    ],
+    "answer": 2,
+    "explanation": "Convertendo 72 km/h para 20 m/s, Ec = m·v²/2 = 1000·400/2 = 200 000 J = 200 kJ.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-01",
+    "prompt": "Uma caixa de 4 kg é elevada a 3 m de altura. Considerando g = 10 m/s², qual é a energia potencial gravitacional adquirida?",
+    "options": [
+      "120 J",
+      "40 J",
+      "70 J",
+      "360 J"
+    ],
+    "answer": 0,
+    "explanation": "A energia potencial gravitacional é Ep = m·g·h = 4·10·3 = 120 J.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-01",
+    "prompt": "Um motor realiza um trabalho de 6000 J em 20 s. Qual é a potência média desenvolvida?",
+    "options": [
+      "150 W",
+      "300 W",
+      "600 W",
+      "1200 W"
+    ],
+    "answer": 1,
+    "explanation": "A potência é o trabalho dividido pelo tempo: P = 6000/20 = 300 W.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-01",
+    "prompt": "Assinale a alternativa que apresenta uma fonte renovável de energia.",
+    "options": [
+      "Petróleo",
+      "Carvão mineral",
+      "Gás natural",
+      "Energia eólica"
+    ],
+    "answer": 3,
+    "explanation": "A energia eólica é renovável, pois o vento é um recurso natural que se renova continuamente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-02",
+    "prompt": "A temperatura de 27 °C corresponde, na escala Kelvin, a:",
+    "options": [
+      "227 K",
+      "300 K",
+      "327 K",
+      "373 K"
+    ],
+    "answer": 1,
+    "explanation": "Usando T(K) = T(°C) + 273, temos 27 + 273 = 300 K.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-02",
+    "prompt": "Uma barra de 2 m tem coeficiente de dilatação linear 1,2×10⁻⁵ °C⁻¹ e sofre variação de temperatura de 50 °C. Quanto ela se dilata?",
+    "options": [
+      "0,12 mm",
+      "0,6 mm",
+      "1,0 mm",
+      "1,2 mm"
+    ],
+    "answer": 3,
+    "explanation": "ΔL = L0·α·ΔT = 2·1,2×10⁻⁵·50 = 1,2×10⁻³ m = 1,2 mm.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-02",
+    "prompt": "Qual é o calor necessário para aquecer 2 kg de água de 20 °C para 30 °C? (c = 4200 J/kg·°C)",
+    "options": [
+      "8,4 kJ",
+      "42 kJ",
+      "84 kJ",
+      "840 kJ"
+    ],
+    "answer": 2,
+    "explanation": "Q = m·c·ΔT = 2·4200·10 = 84 000 J = 84 kJ.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-02",
+    "prompt": "Dois corpos com temperaturas diferentes são colocados em contato térmico isolado do ambiente. Dizemos que eles atingem o equilíbrio térmico quando:",
+    "options": [
+      "atingem a mesma temperatura",
+      "possuem a mesma quantidade de calor",
+      "possuem a mesma massa",
+      "possuem o mesmo volume"
+    ],
+    "answer": 0,
+    "explanation": "No equilíbrio térmico os corpos atingem a mesma temperatura e o fluxo líquido de calor cessa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-03",
+    "prompt": "Para fundir completamente 0,5 kg de gelo a 0 °C, qual é a energia necessária? (calor latente de fusão = 334 kJ/kg)",
+    "options": [
+      "33,4 kJ",
+      "66,8 kJ",
+      "334 kJ",
+      "167 kJ"
+    ],
+    "answer": 3,
+    "explanation": "Q = m·L = 0,5·334 = 167 kJ, pois o calor latente de fusão da água é 334 kJ/kg.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-03",
+    "prompt": "Em líquidos e gases, a transferência de calor ocorre principalmente por:",
+    "options": [
+      "condução",
+      "convecção",
+      "irradiação",
+      "reflexão"
+    ],
+    "answer": 1,
+    "explanation": "Nos fluidos o calor se propaga principalmente por convecção, com correntes de material quente que sobe e frio que desce.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-03",
+    "prompt": "A passagem direta da substância do estado sólido para o estado de vapor é denominada:",
+    "options": [
+      "sublimação",
+      "fusão",
+      "condensação",
+      "solidificação"
+    ],
+    "answer": 0,
+    "explanation": "A passagem direta de sólido para vapor é a sublimação, como ocorre com o gelo seco.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-04",
+    "prompt": "Um gás recebe 500 J de calor e realiza 200 J de trabalho. Qual é a variação de sua energia interna?",
+    "options": [
+      "100 J",
+      "200 J",
+      "300 J",
+      "700 J"
+    ],
+    "answer": 2,
+    "explanation": "Pela primeira lei da termodinâmica, ΔU = Q − W = 500 − 200 = 300 J.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-04",
+    "prompt": "Uma máquina térmica recebe 1000 J de calor da fonte quente e realiza 300 J de trabalho. Qual é o seu rendimento?",
+    "options": [
+      "3%",
+      "27%",
+      "30%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation": "O rendimento é η = W/Q1 = 300/1000 = 0,30, ou 30%.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-04",
+    "prompt": "Uma máquina de Carnot opera entre 500 K e 300 K. Qual é o rendimento máximo teórico?",
+    "options": [
+      "40%",
+      "60%",
+      "80%",
+      "100%"
+    ],
+    "answer": 0,
+    "explanation": "No ciclo de Carnot, η = 1 − Tf/Tq = 1 − 300/500 = 0,40, ou 40%.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-04",
+    "prompt": "Em uma transformação isovolumétrica sofrida por um gás ideal, pode-se afirmar que:",
+    "options": [
+      "o gás realiza o trabalho máximo possível",
+      "o gás recebe trabalho igual ao calor trocado",
+      "a temperatura permanece constante",
+      "o trabalho realizado pelo gás é nulo"
+    ],
+    "answer": 3,
+    "explanation": "Com volume constante não há variação de volume, então W = p·ΔV = 0.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-05",
+    "prompt": "Um ciclista mantém velocidade constante de 20 m/s durante 15 s. Qual distância ele percorre?",
+    "options": [
+      "150 m",
+      "300 m",
+      "350 m",
+      "400 m"
+    ],
+    "answer": 1,
+    "explanation": "No movimento uniforme, d = v·t = 20·15 = 300 m.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-05",
+    "prompt": "Um carro parte do repouso e atinge 30 m/s em 10 s. Qual é a sua aceleração média?",
+    "options": [
+      "3 m/s²",
+      "10 m/s²",
+      "30 m/s²",
+      "300 m/s²"
+    ],
+    "answer": 0,
+    "explanation": "A aceleração média é a = Δv/Δt = 30/10 = 3 m/s².",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-05",
+    "prompt": "Um corpo parte do repouso com aceleração constante de 2 m/s². Qual é o deslocamento após 5 s?",
+    "options": [
+      "10 m",
+      "20 m",
+      "25 m",
+      "50 m"
+    ],
+    "answer": 2,
+    "explanation": "Com v0 = 0, d = a·t²/2 = 2·25/2 = 25 m.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-05",
+    "prompt": "Um móvel com velocidade inicial de 10 m/s acelera a 2 m/s². Qual é sua velocidade após percorrer 24 m?",
+    "options": [
+      "12 m/s",
+      "16 m/s",
+      "20 m/s",
+      "14 m/s"
+    ],
+    "answer": 3,
+    "explanation": "Por Torricelli, v² = v0² + 2·a·d = 100 + 2·2·24 = 196, logo v = 14 m/s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-06",
+    "prompt": "Um corpo de 5 kg adquire aceleração de 4 m/s². Qual é a força resultante que atua sobre ele?",
+    "options": [
+      "5 N",
+      "9 N",
+      "80 N",
+      "20 N"
+    ],
+    "answer": 3,
+    "explanation": "Pela segunda lei de Newton, F = m·a = 5·4 = 20 N.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-06",
+    "prompt": "Um corpo de 60 kg está em repouso na superfície da Terra, onde g = 10 m/s². Qual é o seu peso?",
+    "options": [
+      "6 N",
+      "60 N",
+      "6000 N",
+      "600 N"
+    ],
+    "answer": 3,
+    "explanation": "O peso é P = m·g = 60·10 = 600 N.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-06",
+    "prompt": "Quando um ônibus freia bruscamente, um passageiro em pé é lançado para a frente. Esse fato é explicado pela:",
+    "options": [
+      "segunda lei de Newton, pois a força resultante é nula",
+      "primeira lei de Newton, pois o corpo tende a manter seu movimento",
+      "terceira lei de Newton, pois há ação e reação",
+      "lei da gravitação universal, pois o peso atua no passageiro"
+    ],
+    "answer": 1,
+    "explanation": "Pela inércia (primeira lei), o passageiro tende a manter o movimento que tinha quando o ônibus freia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-06",
+    "prompt": "Uma pessoa empurra uma parede e sente uma força de mesma intensidade e sentido oposto. A lei de Newton que explica esse par de forças é a:",
+    "options": [
+      "terceira lei, pois as forças de ação e reação atuam em corpos diferentes",
+      "primeira lei, pois a parede permanece em repouso",
+      "segunda lei, pois a aceleração depende da massa",
+      "lei da gravitação, pois as massas se atraem"
+    ],
+    "answer": 0,
+    "explanation": "A terceira lei afirma que ação e reação têm mesma intensidade e sentidos opostos e atuam em corpos diferentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-07",
+    "prompt": "Um corpo de 0,5 kg se move com velocidade de 20 m/s. Qual é a sua quantidade de movimento?",
+    "options": [
+      "0,5 kg·m/s",
+      "5 kg·m/s",
+      "10 kg·m/s",
+      "40 kg·m/s"
+    ],
+    "answer": 2,
+    "explanation": "p = m·v = 0,5·20 = 10 kg·m/s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-07",
+    "prompt": "Uma força constante de 200 N atua sobre um corpo durante 0,5 s. Qual é o impulso produzido?",
+    "options": [
+      "50 N·s",
+      "100 N·s",
+      "200 N·s",
+      "400 N·s"
+    ],
+    "answer": 1,
+    "explanation": "O impulso é I = F·Δt = 200·0,5 = 100 N·s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-07",
+    "prompt": "Um carrinho de 2 kg a 3 m/s colide com outro de 4 kg em repouso e os dois seguem juntos. Qual é a velocidade após a colisão?",
+    "options": [
+      "3 m/s",
+      "2 m/s",
+      "1,5 m/s",
+      "1 m/s"
+    ],
+    "answer": 3,
+    "explanation": "Conservando a quantidade de movimento: 2·3 = (2+4)·v, então v = 1 m/s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-07",
+    "prompt": "Um corpo de 2 kg percorre uma circunferência de raio 5 m com velocidade de 10 m/s. Qual é a força centrípeta?",
+    "options": [
+      "4 N",
+      "20 N",
+      "40 N",
+      "100 N"
+    ],
+    "answer": 2,
+    "explanation": "Fc = m·v²/R = 2·100/5 = 40 N.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-08",
+    "prompt": "A distância entre dois corpos com massas fixas é duplicada. A nova força gravitacional entre eles, em relação à original, fica:",
+    "options": [
+      "quatro vezes menor",
+      "duas vezes menor",
+      "duas vezes maior",
+      "inalterada"
+    ],
+    "answer": 0,
+    "explanation": "A força gravitacional é inversamente proporcional ao quadrado da distância, então dobrar d reduz F a 1/4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-08",
+    "prompt": "Um astronauta viaja da Terra para a Lua, onde a aceleração da gravidade é menor. Em relação à Terra, o astronauta na Lua apresenta:",
+    "options": [
+      "mesma massa e menor peso",
+      "mesma massa e mesmo peso",
+      "menor massa e menor peso",
+      "menor massa e mesmo peso"
+    ],
+    "answer": 0,
+    "explanation": "A massa é propriedade do corpo e não muda; o peso depende de g, que é menor na Lua.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-08",
+    "prompt": "Qual é a pressão exercida por uma coluna de água de 2 m de altura? (ρ = 1000 kg/m³ e g = 10 m/s²)",
+    "options": [
+      "2 000 Pa",
+      "10 000 Pa",
+      "20 000 Pa",
+      "200 000 Pa"
+    ],
+    "answer": 2,
+    "explanation": "p = ρ·g·h = 1000·10·2 = 20 000 Pa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-08",
+    "prompt": "Um corpo de volume 0,002 m³ está totalmente imerso em água (ρ = 1000 kg/m³, g = 10 m/s²). Qual é o empuxo recebido?",
+    "options": [
+      "2 N",
+      "10 N",
+      "0,02 N",
+      "20 N"
+    ],
+    "answer": 3,
+    "explanation": "E = ρ·V·g = 1000·0,002·10 = 20 N.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-09",
+    "prompt": "Uma pessoa está a 2 m de um espelho plano. Qual é a distância entre a pessoa e a imagem dela formada pelo espelho?",
+    "options": [
+      "1 m",
+      "4 m",
+      "3 m",
+      "6 m"
+    ],
+    "answer": 1,
+    "explanation": "A imagem se forma 2 m atrás do espelho, então a distância pessoa-imagem é 2 + 2 = 4 m.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-09",
+    "prompt": "Um objeto que reflete apenas a luz vermelha é iluminado por luz verde. Ele será visto com a cor:",
+    "options": [
+      "vermelha",
+      "preta",
+      "verde",
+      "branca"
+    ],
+    "answer": 1,
+    "explanation": "O objeto reflete apenas vermelho; sob luz verde não há luz vermelha para refletir, e ele aparece preto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-09",
+    "prompt": "Ao passar do ar para a água, um raio de luz:",
+    "options": [
+      "aumenta a velocidade e se aproxima da normal",
+      "aumenta a velocidade e se afasta da normal",
+      "diminui a velocidade e se afasta da normal",
+      "diminui a velocidade e se aproxima da normal"
+    ],
+    "answer": 3,
+    "explanation": "Na água a luz é mais lenta e, passando do ar para a água, o raio se aproxima da normal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-10",
+    "prompt": "Uma onda tem frequência de 50 Hz e comprimento de onda de 4 m. Qual é a sua velocidade de propagação?",
+    "options": [
+      "200 m/s",
+      "54 m/s",
+      "12,5 m/s",
+      "0,08 m/s"
+    ],
+    "answer": 0,
+    "explanation": "v = λ·f = 4·50 = 200 m/s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-10",
+    "prompt": "Uma fonte realiza 2 ciclos completos por segundo. Qual é o período da onda produzida?",
+    "options": [
+      "2 s",
+      "4 s",
+      "0,5 s",
+      "0,2 s"
+    ],
+    "answer": 2,
+    "explanation": "O período é o inverso da frequência: T = 1/f = 1/2 = 0,5 s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-10",
+    "prompt": "Por que o som não se propaga no vácuo?",
+    "options": [
+      "Porque é uma onda eletromagnética",
+      "Porque sua velocidade é sempre de 340 m/s",
+      "Porque é uma onda mecânica e precisa de um meio material",
+      "Porque só existe em meios sólidos"
+    ],
+    "answer": 2,
+    "explanation": "O som é onda mecânica e precisa de um meio material para se propagar; no vácuo não há meio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-10",
+    "prompt": "Um som emitido é refletido por um obstáculo e retorna ao emissor após 2 s. Sendo a velocidade do som 340 m/s, qual é a distância até o obstáculo?",
+    "options": [
+      "340 m",
+      "680 m",
+      "170 m",
+      "1 360 m"
+    ],
+    "answer": 0,
+    "explanation": "O som percorre a distância de ida e volta em 2 s: 2d = 340·2, logo d = 340 m.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-11",
+    "prompt": "Qual das radiações eletromagnéticas listadas possui a maior frequência?",
+    "options": [
+      "Ondas de rádio",
+      "Infravermelho",
+      "Ultravioleta",
+      "Raios gama"
+    ],
+    "answer": 3,
+    "explanation": "Os raios gama estão na extremidade de maior frequência e menor comprimento de onda do espectro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-11",
+    "prompt": "Sobre a propagação das ondas eletromagnéticas no vácuo, é correto afirmar que:",
+    "options": [
+      "apenas a luz visível se propaga",
+      "todas se propagam com a mesma velocidade, próxima de 3×10⁸ m/s",
+      "apenas raios X e raios gama se propagam",
+      "nenhuma se propaga, pois precisam de meio material"
+    ],
+    "answer": 1,
+    "explanation": "Todas as ondas eletromagnéticas se propagam no vácuo com a mesma velocidade c, cerca de 3×10⁸ m/s.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-11",
+    "prompt": "Qual das radiações abaixo é ionizante e pode danificar o DNA das células?",
+    "options": [
+      "Raios X",
+      "Ondas de rádio",
+      "Micro-ondas",
+      "Infravermelho"
+    ],
+    "answer": 0,
+    "explanation": "Os raios X são ionizantes e podem remover elétrons dos átomos, danificando o DNA.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-12",
+    "prompt": "Duas cargas puntiformes se atraem com força F. Se a carga de uma delas for dobrada e a distância entre elas reduzida à metade, a nova força será:",
+    "options": [
+      "8F",
+      "4F",
+      "2F",
+      "F/2"
+    ],
+    "answer": 0,
+    "explanation": "F = k·q1·q2/d²; dobrando uma carga e dividindo d por 2, F cresce 2·4 = 8 vezes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-12",
+    "prompt": "Um corpo recebe 2×10¹³ elétrons. Sendo e = 1,6×10⁻¹⁹ C, qual é a carga elétrica adquirida?",
+    "options": [
+      "1,6×10⁻⁶ C",
+      "3,2×10⁻⁶ C",
+      "3,2×10⁻¹⁹ C",
+      "2,0×10¹³ C"
+    ],
+    "answer": 1,
+    "explanation": "Q = n·e = 2×10¹³·1,6×10⁻¹⁹ = 3,2×10⁻⁶ C.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-12",
+    "prompt": "Duas esferas metálicas idênticas e isoladas têm cargas +6 μC e −2 μC. Após o contato e a separação, a carga de cada uma é:",
+    "options": [
+      "+2 μC",
+      "+4 μC",
+      "−6 μC",
+      "+8 μC"
+    ],
+    "answer": 0,
+    "explanation": "Na eletrização por contato a carga se divide igualmente: (6 + (−2))/2 = +2 μC.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-12",
+    "prompt": "Uma carga de 4×10⁻⁶ C sofre uma força de 0,02 N em um ponto do espaço. Qual é a intensidade do campo elétrico nesse ponto?",
+    "options": [
+      "1,25×10⁻³ N/C",
+      "8×10⁻⁸ N/C",
+      "5×10³ N/C",
+      "2×10⁴ N/C"
+    ],
+    "answer": 2,
+    "explanation": "E = F/q = 0,02/(4×10⁻⁶) = 5×10³ N/C.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-13",
+    "prompt": "Um resistor de 20 Ω é percorrido por uma corrente de 3 A. Qual é a tensão entre seus terminais?",
+    "options": [
+      "23 V",
+      "60 V",
+      "6,7 V",
+      "180 V"
+    ],
+    "answer": 1,
+    "explanation": "Pela lei de Ohm, U = R·i = 20·3 = 60 V.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-13",
+    "prompt": "Por um condutor passam 60 C de carga em 30 s. Qual é a intensidade da corrente média?",
+    "options": [
+      "0,5 A",
+      "30 A",
+      "1800 A",
+      "2 A"
+    ],
+    "answer": 3,
+    "explanation": "i = Q/t = 60/30 = 2 A.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-13",
+    "prompt": "Dois resistores de 6 Ω e 3 Ω são associados em paralelo. Qual é a resistência equivalente?",
+    "options": [
+      "2 Ω",
+      "9 Ω",
+      "4,5 Ω",
+      "18 Ω"
+    ],
+    "answer": 0,
+    "explanation": "Em paralelo, 1/Req = 1/6 + 1/3 = 1/2, portanto Req = 2 Ω.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-13",
+    "prompt": "Em um circuito com resistores associados em série, qual grandeza é a mesma em todos os resistores?",
+    "options": [
+      "A tensão elétrica",
+      "A potência dissipada",
+      "A corrente elétrica",
+      "A resistência de cada resistor"
+    ],
+    "answer": 2,
+    "explanation": "Na associação em série a corrente é a mesma em todos os resistores; a tensão se divide entre eles.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-14",
+    "prompt": "Um aparelho ligado a 220 V é percorrido por uma corrente de 5 A. Qual é a potência elétrica consumida?",
+    "options": [
+      "44 W",
+      "1100 W",
+      "225 W",
+      "220 W"
+    ],
+    "answer": 1,
+    "explanation": "P = U·i = 220·5 = 1100 W.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-14",
+    "prompt": "Um aparelho de 2000 W funciona 3 horas por dia. Qual é o consumo diário de energia elétrica?",
+    "options": [
+      "0,6 kWh",
+      "2 kWh",
+      "3 kWh",
+      "6 kWh"
+    ],
+    "answer": 3,
+    "explanation": "E = P·Δt = 2 kW·3 h = 6 kWh.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-14",
+    "prompt": "Um chuveiro elétrico tem resistência de 11 Ω e é ligado a 220 V. Qual é a potência dissipada por efeito Joule?",
+    "options": [
+      "20 W",
+      "2200 W",
+      "4400 W",
+      "48 400 W"
+    ],
+    "answer": 2,
+    "explanation": "P = U²/R = 220²/11 = 48 400/11 = 4400 W.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-14",
+    "prompt": "Ao partir um ímã permanente ao meio, o que ocorre com cada pedaço?",
+    "options": [
+      "Cada pedaço fica apenas com o polo norte",
+      "Cada pedaço fica apenas com o polo sul",
+      "Os pedaços perdem completamente o magnetismo",
+      "Cada pedaço mantém um polo norte e um polo sul"
+    ],
+    "answer": 3,
+    "explanation": "Ao partir um ímã, cada pedaço mantém os dois polos, norte e sul, pois os polos magnéticos não se separam.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-15",
+    "prompt": "A partícula alfa emitida por núcleos radioativos é composta por:",
+    "options": [
+      "um elétron",
+      "um pósitron",
+      "um fóton",
+      "dois prótons e dois nêutrons"
+    ],
+    "answer": 3,
+    "explanation": "A partícula alfa é um núcleo de hélio, formado por dois prótons e dois nêutrons.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-15",
+    "prompt": "Uma amostra radioativa de 80 g tem meia-vida de 8 dias. Qual é a massa restante após 24 dias?",
+    "options": [
+      "40 g",
+      "20 g",
+      "10 g",
+      "5 g"
+    ],
+    "answer": 2,
+    "explanation": "24 dias correspondem a 3 meias-vidas: 80 → 40 → 20 → 10 g.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-fisica",
+    "topic_slug": "em-fisica-15",
+    "prompt": "No efeito fotoelétrico, qual alteração na luz incidente aumenta a energia cinética máxima dos elétrons ejetados?",
+    "options": [
+      "Aumentar a intensidade da luz, mantendo a frequência",
+      "Aumentar a frequência da luz, mantendo-a acima da frequência de corte",
+      "Aumentar o comprimento de onda da luz",
+      "Afastar a fonte de luz do metal"
+    ],
+    "answer": 1,
+    "explanation": "A energia cinética máxima depende da frequência da luz; aumentá-la acima da frequência de corte aumenta essa energia.",
+    "source": "Banco SESEC 2026"
+  }
+]

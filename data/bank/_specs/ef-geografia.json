@@ -1,0 +1,70 @@
+{
+  "subject_slug": "ef-geografia",
+  "subject_name": "Geografia",
+  "track_slug": "ef",
+  "track_name": "Ensino Fundamental",
+  "area_name": "Ciências Humanas",
+  "level": "Ensino Fundamental",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "ef-geografia-01",
+      "name": "Paisagem natural e cultural"
+    },
+    {
+      "slug": "ef-geografia-02",
+      "name": "Universo e sistema solar"
+    },
+    {
+      "slug": "ef-geografia-03",
+      "name": "Continentes e oceanos"
+    },
+    {
+      "slug": "ef-geografia-04",
+      "name": "Coordenadas geográficas: latitude e longitude"
+    },
+    {
+      "slug": "ef-geografia-05",
+      "name": "Natureza e ação humana"
+    },
+    {
+      "slug": "ef-geografia-06",
+      "name": "Clima e tempo: pressão, umidade e temperatura"
+    },
+    {
+      "slug": "ef-geografia-07",
+      "name": "Oceanos, mares e bacias hidrográficas"
+    },
+    {
+      "slug": "ef-geografia-08",
+      "name": "Plataforma continental e lagos"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/ef-geografia.json"
+}

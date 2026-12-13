@@ -34,8 +34,10 @@ async def lifespan(app: FastAPI):
     db = SessionLocal()
     try:
         # Em producao (Postgres) o banco persiste entre deploys/reinicios.
-        # So popula na primeira vez.
-        if db.query(Question).count() == 0:
+        # O seed e idempotente e so roda quando falta alguma questao do banco novo.
+        from .questions_data import QUESTIONS
+
+        if services.active_question_count(db) < len(QUESTIONS):
             services.seed_questions(db)
         services.seed_demo_user(db)
     finally:
@@ -220,7 +222,10 @@ def dashboard(request: Request, track: str | None = None, boasvindas: int = 0, d
     all_topics = services.topics_with_progress(db, user.id, track_slug)
     continue_topic, continue_progress = services.find_continue_topic(db, user.id, track_slug)
     qcounts = dict(
-        db.query(Question.subject_slug, func.count(Question.id)).group_by(Question.subject_slug).all()
+        services.active_questions(db)
+        .with_entities(Question.subject_slug, func.count(Question.id))
+        .group_by(Question.subject_slug)
+        .all()
     )
     return render(request, "dashboard.html", {
         **ctx,
@@ -289,7 +294,8 @@ def topic_page(topic_slug: str, request: Request, db: Session = Depends(get_db))
     subject = curriculum.get_subject(topic["subject_slug"])
     progress = services.touch_topic(db, user.id, topic_slug)
     video = services.video_for_topic(topic)
-    questions, has_specific = services.topic_questions(db, topic)
+    questions, has_specific = services.topic_questions(db, user.id, topic)
+    reviewed = services.review_ids(db, user.id)
     attempts = (
         db.query(QuestionAttempt)
         .join(Question, Question.id == QuestionAttempt.question_id)
@@ -315,6 +321,7 @@ def topic_page(topic_slug: str, request: Request, db: Session = Depends(get_db))
         "video": video,
         "questions": questions,
         "has_specific": has_specific,
+        "reviewed_ids": reviewed,
         "total_answers": total_answers,
         "correct": correct,
         "accuracy": round(correct / total_answers * 100) if total_answers else 0,
@@ -349,7 +356,18 @@ def simulado_page(request: Request, track: str | None = None, area: str | None =
         area_obj = {"slug": "geral", "name": "Todas as áreas", "icon": "🎯", "topic_count": curriculum.topic_count(track_slug)}
     if not area_obj:
         raise HTTPException(status_code=404, detail="Área não encontrada")
-    questions = services.simulado_questions(db, track_slug, None if area == "geral" else area, 10)
+    session_key = f"last_simulado:{track_slug}:{area}"
+    previous = set(request.session.get(session_key) or [])
+    questions = services.simulado_questions(
+        db,
+        user.id,
+        track_slug,
+        None if area == "geral" else area,
+        10,
+        exclude_ids=previous,
+    )
+    if questions:
+        request.session[session_key] = [q.id for q in questions]
     return render(request, "simulado.html", {
         **ctx,
         "user": user,
@@ -358,7 +376,25 @@ def simulado_page(request: Request, track: str | None = None, area: str | None =
         "counts": counts,
         "questions": questions,
         "question_total": len(questions),
+        "reviewed_ids": services.review_ids(db, user.id),
         "page": "simulado",
+    }, track=track_slug)
+
+
+@app.get("/revisar")
+def review_page(request: Request, track: str | None = None, db: Session = Depends(get_db)):
+    user, redirect = page_user(request, db)
+    if redirect:
+        return redirect
+    track_slug = chosen_track(request, track)
+    ctx = track_context(request, track_slug)
+    questions = services.review_questions(db, user.id, 20, track_slug)
+    return render(request, "review.html", {
+        **ctx,
+        "user": user,
+        "questions": questions,
+        "reviewed_ids": services.review_ids(db, user.id),
+        "page": "revisar",
     }, track=track_slug)
 
 
@@ -397,8 +433,14 @@ def api_user(request: Request, db: Session) -> User:
 
 
 @app.get("/api/health")
-def health():
-    return {"status": "ok", "app": APP_NAME, "topics": curriculum.topic_count()}
+def health(db: Session = Depends(get_db)):
+    return {
+        "status": "ok",
+        "app": APP_NAME,
+        "topics": curriculum.topic_count(),
+        "questions": services.active_question_count(db),
+        "bank": services.BANK_SOURCE,
+    }
 
 
 @app.get("/api/stats")
@@ -460,7 +502,7 @@ async def mark_topic(request: Request, db: Session = Depends(get_db)):
             )
             .count()
         )
-        has_questions = db.query(Question).filter(Question.subject_slug == topic["subject_slug"]).count() > 0
+        has_questions = services.active_questions(db).filter(Question.subject_slug == topic["subject_slug"]).count() > 0
         if has_questions and answers == 0:
             return JSONResponse(
                 {"ok": False, "detail": "Responda pelo menos uma questão para concluir o tópico."},
@@ -502,6 +544,9 @@ async def answer_question(request: Request, db: Session = Depends(get_db)):
         is_correct=correct,
         context=str(data.get("context", "topico"))[:40],
     ))
+    if not correct:
+        # Errou? Já entra na fila de revisão automaticamente.
+        services.ensure_review(db, user.id, question.id)
     db.commit()
     services.record_study_day(db, user.id)
     return {
@@ -509,6 +554,7 @@ async def answer_question(request: Request, db: Session = Depends(get_db)):
         "correct": correct,
         "correct_index": question.answer,
         "explanation": question.explanation,
+        "reviewed": question.id in services.review_ids(db, user.id),
         "stats": services.user_stats(db, user.id, question.subject_slug.split("-")[0]),
     }
 
@@ -521,7 +567,8 @@ async def submit_simulado(request: Request, db: Session = Depends(get_db)):
     answers = data.get("answers") or {}
     if not isinstance(ids, list):
         raise HTTPException(status_code=400, detail="Lista de questões inválida.")
-    ids = [int(i) for i in ids if str(i).isdigit()][:50]
+    clean_ids = [int(i) for i in ids if str(i).isdigit()]
+    ids = list(dict.fromkeys(clean_ids))[:50]
     questions = db.query(Question).filter(Question.id.in_(ids)).all() if ids else []
     by_id = {q.id: q for q in questions}
     results = []
@@ -544,6 +591,8 @@ async def submit_simulado(request: Request, db: Session = Depends(get_db)):
                 is_correct=is_correct,
                 context="simulado",
             ))
+            if not is_correct:
+                services.ensure_review(db, user.id, question.id)
         results.append({
             "id": question.id,
             "chosen": chosen,
@@ -561,6 +610,25 @@ async def submit_simulado(request: Request, db: Session = Depends(get_db)):
         "correct": correct_count,
         "score": round(correct_count / len(results) * 100) if results else 0,
         "results": results,
+    }
+
+
+@app.post("/api/review")
+async def toggle_review(request: Request, db: Session = Depends(get_db)):
+    user = api_user(request, db)
+    data = await request.json()
+    try:
+        question_id = int(data.get("question_id"))
+    except (TypeError, ValueError):
+        raise HTTPException(status_code=400, detail="Questão inválida.")
+    question = db.get(Question, question_id)
+    if not question or question.source == services.LEGACY_SOURCE:
+        raise HTTPException(status_code=404, detail="Questão não encontrada.")
+    marked = services.set_review(db, user.id, question_id, bool(data.get("marked", True)))
+    return {
+        "ok": True,
+        "marked": marked,
+        "review_count": services.user_stats(db, user.id, "ef")["review_count"],
     }
 
 
@@ -614,18 +682,12 @@ async def import_questions(request: Request, db: Session = Depends(get_db)):
 
 @app.get("/api/questions/subject/{subject_slug}")
 def api_questions_subject(subject_slug: str, request: Request, limit: int = 20, db: Session = Depends(get_db)):
-    api_user(request, db)
+    user = api_user(request, db)
     subject = curriculum.get_subject(subject_slug)
     if not subject:
         raise HTTPException(status_code=404, detail="Disciplina não encontrada")
     limit = max(1, min(limit, 50))
-    rows = (
-        db.query(Question)
-        .filter(Question.subject_slug == subject_slug)
-        .order_by(func.random())
-        .limit(limit)
-        .all()
-    )
+    rows = services.subject_questions(db, user.id, subject_slug, limit)
     # Não enviamos o gabarito; o front usa /api/answer.
     return [services.shuffle_question_for_display(q) for q in rows]
 

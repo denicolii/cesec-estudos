@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Os primeiros Jogos Olímpicos da Era Moderna foram realizados em 1896. Em qual cidade eles aconteceram?",
+    "options": [
+      "Atenas",
+      "Paris",
+      "Londres",
+      "Roma"
+    ],
+    "answer": 0,
+    "explanation": "A primeira edição dos Jogos Olímpicos modernos foi realizada em Atenas, na Grécia, em 1896.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Em uma partida oficial de futebol, a marca do pênalti fica a que distância da linha do gol?",
+    "options": [
+      "9 metros",
+      "10 metros",
+      "12 metros",
+      "11 metros"
+    ],
+    "answer": 3,
+    "explanation": "A marca penal está a 11 metros da linha de gol, medida perpendicularmente ao centro da meta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "No voleibol, quantos toques no máximo uma equipe pode dar na bola antes de devolvê-la ao lado adversário?",
+    "options": [
+      "Dois toques",
+      "Três toques",
+      "Quatro toques",
+      "Cinco toques"
+    ],
+    "answer": 1,
+    "explanation": "Cada equipe pode tocar a bola até três vezes antes de enviá-la de volta; o bloqueio não conta como toque.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Nas regras da FIBA, quanto tempo uma equipe tem para tentar um arremesso ao cesto após assumir a posse de bola?",
+    "options": [
+      "14 segundos",
+      "24 segundos",
+      "20 segundos",
+      "30 segundos"
+    ],
+    "answer": 1,
+    "explanation": "O relógio de 24 segundos limita o tempo de posse para estimular o jogo ofensivo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "No handebol, quantos passos com a bola na mão um jogador pode dar antes de driblar, passar ou arremessar?",
+    "options": [
+      "Três passos",
+      "Dois passos",
+      "Quatro passos",
+      "Cinco passos"
+    ],
+    "answer": 0,
+    "explanation": "A regra permite no máximo três passos com a posse de bola; depois disso, o jogador deve driblar, passar ou arremessar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Qual é a distância oficial da maratona, prova clássica do atletismo?",
+    "options": [
+      "21,0975 quilômetros",
+      "42,195 quilômetros",
+      "40 quilômetros",
+      "45 quilômetros"
+    ],
+    "answer": 1,
+    "explanation": "A distância oficial é 42,195 km; a meia maratona corresponde a 21,0975 km.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Na natação, qual estilo exige que os dois braços sejam levados simultaneamente à frente e as pernas realizem o movimento de golfinho?",
+    "options": [
+      "Costas",
+      "Peito",
+      "Borboleta",
+      "Livre"
+    ],
+    "answer": 2,
+    "explanation": "O borboleta combina braçadas simultâneas e ondulação de pernas semelhante à golfinho.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Nas provas de revezamento do atletismo, qual objeto deve ser entregue pelo corredor ao companheiro dentro da zona de passagem?",
+    "options": [
+      "O bastão",
+      "O disco",
+      "O dardo",
+      "A raquete"
+    ],
+    "answer": 0,
+    "explanation": "O bastão é o implemento do revezamento e precisa ser passado dentro da zona delimitada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "No vôlei de praia, quantos jogadores compõem cada equipe em quadra?",
+    "options": [
+      "Três jogadores",
+      "Dois jogadores",
+      "Quatro jogadores",
+      "Seis jogadores"
+    ],
+    "answer": 1,
+    "explanation": "O vôlei de praia é disputado por duplas, ou seja, dois jogadores por equipe.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "No futsal, quantos jogadores de cada equipe atuam em quadra, incluindo o goleiro?",
+    "options": [
+      "Cinco jogadores",
+      "Quatro jogadores",
+      "Seis jogadores",
+      "Sete jogadores"
+    ],
+    "answer": 0,
+    "explanation": "Cada equipe de futsal joga com cinco atletas em quadra, um deles o goleiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Em uma partida de futebol, o que o árbitro indica ao mostrar um cartão vermelho a um jogador?",
+    "options": [
+      "Uma advertência verbal sem registro",
+      "A suspensão automática por uma partida futura",
+      "A marcação de um tiro livre indireto",
+      "A expulsão do jogador da partida"
+    ],
+    "answer": 3,
+    "explanation": "O cartão vermelho expulsa o jogador, que não pode ser substituído e deixa a equipe com um atleta a menos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "No voleibol, qual jogador tem como função principal organizar o ataque e levantar a bola para os atacantes?",
+    "options": [
+      "O líbero",
+      "O central",
+      "O ponteiro",
+      "O levantador"
+    ],
+    "answer": 3,
+    "explanation": "O levantador é responsável pela distribuição das jogadas e pelo levantamento que possibilita o ataque.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "No basquetebol, quantos pontos são marcados quando um lance livre é convertido?",
+    "options": [
+      "Um ponto",
+      "Dois pontos",
+      "Três pontos",
+      "Quatro pontos"
+    ],
+    "answer": 0,
+    "explanation": "Cada lance livre convertido vale um ponto, independentemente da posição do arremesso.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Qual modalidade olímpica reúne cinco provas diferentes e é disputada por atletas que somam pontos ao longo da competição?",
+    "options": [
+      "Decatlo",
+      "Pentatlo moderno",
+      "Triatlo",
+      "Heptatlo"
+    ],
+    "answer": 1,
+    "explanation": "O pentatlo moderno inclui esgrima, natação, hipismo e uma prova combinada de corrida e tiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Os Jogos Paralímpicos são uma competição esportiva destinada principalmente a quais atletas?",
+    "options": [
+      "Atletas amadores de países em desenvolvimento",
+      "Atletas com deficiência física, visual ou intelectual",
+      "Atletas veteranos com mais de 40 anos",
+      "Atletas de esportes coletivos apenas"
+    ],
+    "answer": 1,
+    "explanation": "Os Jogos Paralímpicos reúnem atletas com diferentes tipos de deficiência, em modalidades adaptadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Qual característica diferencia o esporte do jogo recreativo?",
+    "options": [
+      "O uso obrigatório de bola",
+      "A participação exclusiva de profissionais",
+      "A presença de regras formalizadas, competição e instituições que organizam a prática",
+      "A ausência de qualquer forma de lazer"
+    ],
+    "answer": 2,
+    "explanation": "O esporte se organiza por regras e instituições e envolve competição; o jogo pode existir apenas como lazer.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "O conceito de fair play, ou jogo limpo, está relacionado a qual atitude?",
+    "options": [
+      "Priorizar a vitória em qualquer circunstância",
+      "Respeitar as regras, os adversários e os árbitros",
+      "Evitar a participação de atletas iniciantes",
+      "Treinar apenas para melhorar o desempenho físico"
+    ],
+    "answer": 1,
+    "explanation": "Fair play valoriza a ética, o respeito e a igualdade de condições na prática esportiva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Quantas casas compõem o tabuleiro de xadrez?",
+    "options": [
+      "36 casas",
+      "49 casas",
+      "81 casas",
+      "64 casas"
+    ],
+    "answer": 3,
+    "explanation": "O tabuleiro de xadrez tem oito linhas por oito colunas, totalizando 64 casas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Qual é a duração regulamentar de uma partida adulta de handebol?",
+    "options": [
+      "Dois tempos de 20 minutos",
+      "Dois tempos de 25 minutos",
+      "Dois tempos de 30 minutos",
+      "Quatro tempos de 15 minutos"
+    ],
+    "answer": 2,
+    "explanation": "A partida adulta tem dois tempos de 30 minutos, com intervalo de 10 minutos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-01",
+    "prompt": "Qual prova do atletismo é disputada em pista reta com dez barreiras e tem 110 metros na categoria masculina?",
+    "options": [
+      "100 metros rasos",
+      "400 metros com barreiras",
+      "110 metros com barreiras",
+      "3.000 metros com obstáculos"
+    ],
+    "answer": 2,
+    "explanation": "Os 110 m com barreiras são uma prova masculina de velocidade com dez barreiras ao longo da pista.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Historicamente, a capoeira foi desenvolvida no Brasil principalmente por quais grupos?",
+    "options": [
+      "Pessoas escravizadas de origem africana e seus descendentes",
+      "Imigrantes europeus recém-chegados",
+      "Militares portugueses",
+      "Populações indígenas do litoral"
+    ],
+    "answer": 0,
+    "explanation": "A capoeira nasceu entre africanos escravizados e seus descendentes como forma de luta, resistência e expressão cultural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual instrumento é considerado o líder da roda de capoeira e orienta o ritmo dos demais?",
+    "options": [
+      "Atabaque",
+      "Pandeiro",
+      "Berimbau",
+      "Agogô"
+    ],
+    "answer": 2,
+    "explanation": "O berimbau abre e conduz a roda, definindo o toque e o ritmo a que os capoeiristas respondem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual movimento básico mantém o capoeirista em constante balanço e deslocamento na roda?",
+    "options": [
+      "Queda de rins",
+      "Au",
+      "Ginga",
+      "Role"
+    ],
+    "answer": 2,
+    "explanation": "A ginga é o movimento de base da capoeira, mantendo o corpo em balanço e preparado para atacar ou defender.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Em uma roda de capoeira, o que acontece?",
+    "options": [
+      "Os atletas disputam uma corrida em linha reta",
+      "Os participantes formam um círculo para tocar, cantar e jogar capoeira",
+      "Duas equipes se enfrentam em uma partida com bola",
+      "Os praticantes executam apenas saltos sobre aparelhos"
+    ],
+    "answer": 1,
+    "explanation": "A roda é o espaço coletivo da capoeira, onde instrumentos, canto e jogo corporal se integram.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Quem é reconhecido como criador da Luta Regional Baiana, uma vertente da capoeira?",
+    "options": [
+      "Mestre Pastinha",
+      "Mestre João Grande",
+      "Mestre Caiçara",
+      "Mestre Bimba"
+    ],
+    "answer": 3,
+    "explanation": "Mestre Bimba sistematizou a capoeira regional em Salvador, criando a Luta Regional Baiana.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual vertente da capoeira é associada a Mestre Pastinha e valoriza o ritmo mais lento e a malandragem?",
+    "options": [
+      "Capoeira Regional",
+      "Capoeira Contemporânea",
+      "Capoeira Angola",
+      "Capoeira de Rua"
+    ],
+    "answer": 2,
+    "explanation": "Mestre Pastinha é a principal referência da Capoeira Angola, que preserva tradições e um jogo mais cadenciado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual das opções abaixo é um golpe típico da capoeira?",
+    "options": [
+      "Jab",
+      "Gancho de boxe",
+      "Meia-lua de compasso",
+      "Direto do boxe"
+    ],
+    "answer": 2,
+    "explanation": "A meia-lua de compasso é um golpe giratório característico da capoeira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Em 2014, a capoeira foi reconhecida como Patrimônio Cultural Imaterial da Humanidade por qual organização?",
+    "options": [
+      "UNESCO",
+      "IPHAN",
+      "UNICEF",
+      "Organização Mundial da Saúde"
+    ],
+    "answer": 0,
+    "explanation": "A UNESCO reconheceu a roda de capoeira como patrimônio imaterial da humanidade em 2014.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Nas rodas de capoeira, como as músicas costumam ser organizadas?",
+    "options": [
+      "Em latim, sem participação do público",
+      "Apenas com instrumentos, sem canto",
+      "Em inglês, com letras de protesto",
+      "Em português, com refrões repetidos e resposta dos participantes"
+    ],
+    "answer": 3,
+    "explanation": "O canto de capoeira é feito em português e segue a estrutura de chamada e resposta, com refrões conhecidos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Na roda de capoeira, qual é a função do atabaque?",
+    "options": [
+      "Definir o vencedor do jogo",
+      "Marcar o ritmo e sustentar a base musical",
+      "Substituir o berimbau na liderança",
+      "Medir o tempo de cada golpe"
+    ],
+    "answer": 1,
+    "explanation": "O atabaque é um tambor que marca o ritmo e complementa o berimbau na música da roda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Na ginástica artística, quais aparelhos fazem parte da competição feminina, mas não da masculina?",
+    "options": [
+      "Barras paralelas e barra fixa",
+      "Barras assimétricas e trave",
+      "Cavalo com alças e argolas",
+      "Solo e salto"
+    ],
+    "answer": 1,
+    "explanation": "As mulheres competem nas barras assimétricas e na trave, aparelhos que não integram a ginástica artística masculina.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Quais aparelhos são utilizados na ginástica rítmica?",
+    "options": [
+      "Trave, barras paralelas e cavalo com alças",
+      "Arco, bola, maças, fita e corda",
+      "Argolas, barra fixa e plinto",
+      "Raquete, rede e bola"
+    ],
+    "answer": 1,
+    "explanation": "A ginástica rítmica combina movimentos corporais com arco, bola, maças, fita e corda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual é o principal objetivo da ginástica de condicionamento físico?",
+    "options": [
+      "Desenvolver capacidades físicas e melhorar a saúde",
+      "Competir em aparelhos oficiais",
+      "Criar coreografias para apresentações artísticas",
+      "Aprender a lutar em pé e no chão"
+    ],
+    "answer": 0,
+    "explanation": "A ginástica de condicionamento busca força, flexibilidade, resistência e outros componentes da aptidão física.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Na ginástica acrobática, quais são os papéis desempenhados pelos integrantes de uma dupla ou grupo?",
+    "options": [
+      "Goleiro e atacante",
+      "Levantador e líbero",
+      "Base e volante",
+      "Mestre e contramestre"
+    ],
+    "answer": 2,
+    "explanation": "O base sustenta e apoia, enquanto o volante realiza as acrobacias e equilíbrios sobre ele.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual é um dos benefícios do alongamento antes da atividade física?",
+    "options": [
+      "Garantir que o atleta nunca se lesione",
+      "Substituir o aquecimento cardiovascular",
+      "Aumentar imediatamente a força máxima",
+      "Aumentar a amplitude de movimento e preparar o corpo para o esforço"
+    ],
+    "answer": 3,
+    "explanation": "O alongamento contribui para a mobilidade articular e prepara a musculatura, sem substituir o aquecimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Quem é considerado o pai da ginástica moderna e criou aparelhos como as barras paralelas?",
+    "options": [
+      "Pierre de Coubertin",
+      "Mestre Bimba",
+      "Pelé",
+      "Friedrich Ludwig Jahn"
+    ],
+    "answer": 3,
+    "explanation": "Jahn, no início do século XIX, organizou a ginástica moderna e incentivou a criação de aparelhos e exercícios.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "O que é ginástica laboral?",
+    "options": [
+      "Conjunto de exercícios realizados no ambiente de trabalho para prevenir lesões e melhorar a saúde",
+      "Treinamento de atletas para competições olímpicas",
+      "Modalidade de ginástica artística com aparelhos",
+      "Dança folclórica praticada em festas juninas"
+    ],
+    "answer": 0,
+    "explanation": "A ginástica laboral é aplicada durante a jornada de trabalho, com alongamentos e exercícios compensatórios.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-02",
+    "prompt": "Qual prática reúne diferentes manifestações ginásticas em apresentações coletivas, sem ter a competição como foco principal?",
+    "options": [
+      "Ginástica artística",
+      "Ginástica rítmica",
+      "Ginástica geral",
+      "Ginástica acrobática"
+    ],
+    "answer": 2,
+    "explanation": "A ginástica geral, também chamada ginástica para todos, valoriza a participação e a criatividade em composições coletivas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "A dança é uma manifestação artística que tem como principal instrumento de expressão qual elemento?",
+    "options": [
+      "O corpo em movimento",
+      "A voz cantada",
+      "A pintura sobre tela",
+      "A escrita literária"
+    ],
+    "answer": 0,
+    "explanation": "Na dança, o corpo em movimento comunica ideias, emoções e narrativas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O balé clássico surgiu nas cortes italianas do Renascimento e foi consolidado em qual país?",
+    "options": [
+      "França",
+      "Rússia",
+      "Inglaterra",
+      "Espanha"
+    ],
+    "answer": 0,
+    "explanation": "O balé foi levado à corte francesa e se desenvolveu especialmente sob Luís XIV, criador da Academia Real de Dança.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O samba de roda é uma manifestação afro-brasileira tradicionalmente associada a qual estado?",
+    "options": [
+      "Pernambuco",
+      "Rio Grande do Sul",
+      "Amazonas",
+      "Bahia"
+    ],
+    "answer": 3,
+    "explanation": "O samba de roda tem forte presença no Recôncavo Baiano e foi reconhecido como patrimônio cultural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O frevo, dança marcada por passos rápidos e sombrinha, é típico de qual estado?",
+    "options": [
+      "Bahia",
+      "Ceará",
+      "Pará",
+      "Pernambuco"
+    ],
+    "answer": 3,
+    "explanation": "O frevo nasceu em Recife e Olinda e é uma das principais manifestações do carnaval pernambucano.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O maracatu combina cortejo, música e dança e é tradicionalmente praticado em qual estado?",
+    "options": [
+      "Minas Gerais",
+      "Pernambuco",
+      "Rio de Janeiro",
+      "Santa Catarina"
+    ],
+    "answer": 1,
+    "explanation": "O maracatu é uma manifestação pernambucana com raízes afro-brasileiras, marcada por cortejos e ritmo de nação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "Qual dança folclórica brasileira encena a morte e a ressurreição de um boi?",
+    "options": [
+      "Bumba meu boi",
+      "Frevo",
+      "Carimbó",
+      "Catira"
+    ],
+    "answer": 0,
+    "explanation": "O bumba meu boi, também chamado boi-bumbá, dramatiza a história do boi e reúne dança, música e teatro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "Qual é uma característica da dança contemporânea?",
+    "options": [
+      "A obrigatoriedade do uso de sapatilhas de ponta",
+      "A repetição exclusiva de passos do balé clássico",
+      "A ausência total de coreografia e música",
+      "A liberdade para misturar técnicas e questionar padrões clássicos"
+    ],
+    "answer": 3,
+    "explanation": "A dança contemporânea rompe com regras rígidas e dialoga com diferentes estilos e linguagens.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O breaking, dança ligada à cultura hip-hop, surgiu em qual cidade?",
+    "options": [
+      "Nova York, no bairro do Bronx",
+      "Los Angeles, na Califórnia",
+      "Londres, na Inglaterra",
+      "Paris, na França"
+    ],
+    "answer": 0,
+    "explanation": "O breaking surgiu no Bronx, em Nova York, nos anos 1970, como parte da cultura hip-hop.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O forró é uma manifestação de dança e música tradicional de qual região brasileira?",
+    "options": [
+      "Nordeste",
+      "Sudeste",
+      "Norte",
+      "Sul"
+    ],
+    "answer": 0,
+    "explanation": "O forró tem origem no Nordeste e é dançado ao som de instrumentos como sanfona, zabumba e triângulo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O carimbó, dança de roda com influências indígenas e africanas, é típico de qual estado?",
+    "options": [
+      "Bahia",
+      "Pernambuco",
+      "Rio Grande do Sul",
+      "Pará"
+    ],
+    "answer": 3,
+    "explanation": "O carimbó é uma manifestação paraense, marcada por tambores, saias rodadas e movimentos circulares.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "A catira, também conhecida como cateretê, é caracterizada por qual combinação?",
+    "options": [
+      "Passos de balé clássico e sapatilhas de ponta",
+      "Movimentos de luta e golpes de capoeira",
+      "Sapateado e palmas ao som de viola",
+      "Dança de salão com pares agarrados"
+    ],
+    "answer": 2,
+    "explanation": "A catira é uma dança caipira em que os participantes sapateiam e batem palmas, acompanhados pela viola.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O que caracteriza uma dança circular?",
+    "options": [
+      "A disputa entre dois competidores",
+      "O uso obrigatório de aparelhos de ginástica",
+      "A execução individual em palco, sem contato entre participantes",
+      "A organização em roda, com movimentos coletivos e frequente união das mãos"
+    ],
+    "answer": 3,
+    "explanation": "Nas danças circulares, os participantes formam uma roda e se movimentam coletivamente, muitas vezes de mãos dadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "Na linguagem da dança, movimento, espaço, tempo e dinâmica são chamados de quais elementos?",
+    "options": [
+      "Aparelhos da ginástica rítmica",
+      "Instrumentos da capoeira",
+      "Elementos estruturantes da dança",
+      "Regras do balé clássico"
+    ],
+    "answer": 2,
+    "explanation": "Esses quatro elementos organizam a composição da dança e orientam a criação coreográfica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "Qual é a diferença entre coreografia e improvisação?",
+    "options": [
+      "A coreografia é sempre individual; a improvisação é sempre coletiva",
+      "A coreografia dispensa música; a improvisação exige música",
+      "A coreografia é uma sequência planejada; a improvisação é criada no momento",
+      "A coreografia é exclusiva do balé; a improvisação é exclusiva do frevo"
+    ],
+    "answer": 2,
+    "explanation": "Na coreografia, os movimentos são organizados previamente; na improvisação, surgem durante a execução.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O que significa expressão corporal no contexto da dança?",
+    "options": [
+      "Treinar apenas a força muscular",
+      "Decorar regras de competição esportiva",
+      "Usar o corpo para comunicar sentimentos, ideias e intenções",
+      "Reproduzir movimentos sem qualquer intenção comunicativa"
+    ],
+    "answer": 2,
+    "explanation": "A expressão corporal valoriza a comunicação por gestos, posturas e movimentos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "Qual dança de salão surgiu na região do Rio da Prata, entre Argentina e Uruguai?",
+    "options": [
+      "Salsa",
+      "Bolero",
+      "Valsa",
+      "Tango"
+    ],
+    "answer": 3,
+    "explanation": "O tango nasceu na região do Rio da Prata, com forte presença em Buenos Aires e Montevidéu.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "Qual é o objetivo da dança inclusiva?",
+    "options": [
+      "Selecionar apenas bailarinos profissionais",
+      "Adaptar práticas e espaços para garantir a participação de pessoas com deficiência",
+      "Padronizar todos os corpos conforme o balé clássico",
+      "Eliminar a música das apresentações"
+    ],
+    "answer": 1,
+    "explanation": "A dança inclusiva busca acessibilidade e participação de todos, respeitando diferentes corpos e habilidades.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-educacao-fisica",
+    "topic_slug": "em-educacao-fisica-03",
+    "prompt": "O que é consciência corporal?",
+    "options": [
+      "A capacidade de decorar coreografias rapidamente",
+      "A percepção do próprio corpo, incluindo postura, movimento e limites",
+      "O domínio de todas as técnicas de balé",
+      "A prática exclusiva de exercícios de força"
+    ],
+    "answer": 1,
+    "explanation": "A consciência corporal envolve perceber sensações, alinhamento e possibilidades de movimento do próprio corpo.",
+    "source": "Banco SESEC 2026"
+  }
+]

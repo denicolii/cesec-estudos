@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-01",
+    "prompt": "A diferença fundamental entre uma célula procarionte e uma eucarionte está no fato de que a procarionte:",
+    "options": [
+      "possui mitocôndrias e retículo endoplasmático bem desenvolvidos",
+      "não apresenta núcleo delimitado por carioteca",
+      "realiza fotossíntese obrigatoriamente",
+      "possui DNA associado a histonas em cromossomos lineares"
+    ],
+    "answer": 1,
+    "explanation": "Nas células procariontes, o DNA fica disperso no citoplasma, sem carioteca. As demais estruturas citadas são típicas de eucariontes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-01",
+    "prompt": "Em uma célula eucarionte, a organela responsável pela respiração celular aeróbica e pela maior produção de ATP é:",
+    "options": [
+      "a mitocôndria",
+      "o lisossomo",
+      "o complexo golgiense",
+      "o ribossomo"
+    ],
+    "answer": 0,
+    "explanation": "A mitocôndria abriga o ciclo de Krebs e a cadeia respiratória, etapas que produzem a maior parte do ATP da célula.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-01",
+    "prompt": "Os ribossomos, presentes tanto em procariontes quanto em eucariontes, têm como função:",
+    "options": [
+      "armazenar substâncias de reserva",
+      "digerir partículas englobadas pela célula",
+      "sintetizar lipídios de membrana",
+      "realizar a síntese de proteínas"
+    ],
+    "answer": 3,
+    "explanation": "Os ribossomos são os locais em que os aminoácidos são unidos para formar proteínas, processo chamado de tradução.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-01",
+    "prompt": "A organela que contém enzimas digestivas e atua na digestão intracelular de materiais englobados pela célula é:",
+    "options": [
+      "o peroxissomo",
+      "a mitocôndria",
+      "o lisossomo",
+      "o vacúolo central"
+    ],
+    "answer": 2,
+    "explanation": "Os lisossomos possuem enzimas hidrolíticas que digerem partículas capturadas por fagocitose ou autofagia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-01",
+    "prompt": "A parede celular das células vegetais é formada principalmente por:",
+    "options": [
+      "quitina",
+      "celulose",
+      "peptidoglicano",
+      "queratina"
+    ],
+    "answer": 1,
+    "explanation": "A celulose é o principal componente da parede celular vegetal; quitina ocorre em fungos e artrópodes, e peptidoglicano em bactérias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-02",
+    "prompt": "Ao colocar uma hemácia em solução hipotônica, espera-se que ela:",
+    "options": [
+      "murche, perdendo água para o meio",
+      "permaneça exatamente igual",
+      "absorva água por osmose e possa se romper",
+      "produza uma parede celular para se proteger"
+    ],
+    "answer": 2,
+    "explanation": "No meio hipotônico, a água entra na célula por osmose, podendo causar hemólise.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-02",
+    "prompt": "O transporte ativo de uma substância através da membrana plasmática caracteriza-se por:",
+    "options": [
+      "gastar energia e poder ocorrer contra o gradiente de concentração",
+      "ocorrer apenas a favor do gradiente, sem gasto de ATP",
+      "depender exclusivamente da difusão de água",
+      "ser realizado apenas por proteínas que formam poros permanentes"
+    ],
+    "answer": 0,
+    "explanation": "O transporte ativo usa energia (ATP) para mover substâncias contra o gradiente, como fazem as bombas de sódio e potássio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-02",
+    "prompt": "Quando uma célula vegetal é colocada em meio hipertônico, ela perde água e a membrana plasmática se afasta da parede celular. Esse fenômeno é denominado:",
+    "options": [
+      "hemólise",
+      "turgescência",
+      "citocinese",
+      "plasmólise"
+    ],
+    "answer": 3,
+    "explanation": "A plasmólise é a retração do conteúdo celular pela perda de água em meio hipertônico; a turgescência ocorre no sentido oposto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-02",
+    "prompt": "A mitose é um processo de divisão celular que:",
+    "options": [
+      "reduz o número de cromossomos pela metade",
+      "origina duas células com o mesmo número de cromossomos da célula inicial",
+      "forma quatro células geneticamente diferentes",
+      "ocorre apenas em células reprodutivas"
+    ],
+    "answer": 1,
+    "explanation": "A mitose conserva o número de cromossomos e gera duas células geneticamente idênticas à célula original.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-02",
+    "prompt": "A permuta genética (crossing-over), que contribui para aumentar a variabilidade, acontece durante:",
+    "options": [
+      "a telófase da mitose",
+      "a metáfase II da meiose",
+      "a prófase I da meiose",
+      "a anáfase da mitose"
+    ],
+    "answer": 2,
+    "explanation": "Na prófase I da meiose, cromossomos homólogos pareados trocam segmentos, produzindo novas combinações de alelos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-03",
+    "prompt": "A equação geral simplificada da fotossíntese mostra que os reagentes desse processo são:",
+    "options": [
+      "gás carbônico e água, com liberação de glicose e oxigênio",
+      "glicose e oxigênio, com liberação de gás carbônico e água",
+      "gás carbônico e oxigênio, com liberação de água e glicose",
+      "água e glicose, com liberação de gás carbônico e oxigênio"
+    ],
+    "answer": 0,
+    "explanation": "Na fotossíntese, CO2 e água são convertidos em glicose, liberando oxigênio para o ambiente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-03",
+    "prompt": "O oxigênio liberado na fotossíntese tem origem:",
+    "options": [
+      "na quebra da glicose",
+      "na fixação do gás carbônico",
+      "na clorofila excitada pela luz",
+      "na fotólise da água, na fase clara"
+    ],
+    "answer": 3,
+    "explanation": "Na fase clara, nos tilacoides, a água é quebrada e o oxigênio é liberado como subproduto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-03",
+    "prompt": "O ciclo de Calvin, também chamado de fase escura, ocorre no estroma do cloroplasto e tem como evento central:",
+    "options": [
+      "a fotólise da água",
+      "o transporte de elétrons pela cadeia fotossintética",
+      "a fixação do gás carbônico em compostos orgânicos",
+      "a síntese de clorofila estimulada pela luz"
+    ],
+    "answer": 2,
+    "explanation": "No ciclo de Calvin, o CO2 é fixado e incorporado em moléculas orgânicas, usando ATP e NADPH produzidos na fase clara.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-03",
+    "prompt": "As clorofilas, pigmentos responsáveis pela captação de luz, refletem principalmente a luz:",
+    "options": [
+      "azul",
+      "verde",
+      "vermelha",
+      "ultravioleta"
+    ],
+    "answer": 1,
+    "explanation": "As clorofilas absorvem sobretudo as luzes azul e vermelha e refletem a verde, por isso as folhas parecem verdes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-03",
+    "prompt": "A quimiossíntese difere da fotossíntese porque, na quimiossíntese, a energia para produzir matéria orgânica vem:",
+    "options": [
+      "da oxidação de substâncias inorgânicas, sem uso de luz",
+      "da luz solar captada pela clorofila",
+      "da respiração de compostos orgânicos",
+      "da fermentação de açúcares"
+    ],
+    "answer": 0,
+    "explanation": "Bactérias quimiossintetizantes, como as nitrificantes, obtêm energia oxidando compostos inorgânicos, sem depender da luz.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-04",
+    "prompt": "A glicólise, primeira etapa da respiração celular, ocorre:",
+    "options": [
+      "na membrana interna da mitocôndria",
+      "no estroma do cloroplasto",
+      "no interior do núcleo",
+      "no citosol, fora das mitocôndrias"
+    ],
+    "answer": 3,
+    "explanation": "A glicólise degrada a glicose em piruvato no citosol e gera um pequeno saldo de ATP.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-04",
+    "prompt": "Na fermentação lática, realizada por células musculares sob esforço intenso, o produto final é:",
+    "options": [
+      "etanol e gás carbônico",
+      "ácido lático",
+      "gás oxigênio",
+      "ácido cítrico"
+    ],
+    "answer": 1,
+    "explanation": "Na fermentação lática, o piruvato é reduzido a ácido lático, permitindo a continuação da glicólise sem oxigênio.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-04",
+    "prompt": "A fermentação alcoólica, usada na produção de pães e de bebidas, é realizada por leveduras e tem como produtos:",
+    "options": [
+      "ácido lático e água",
+      "glicose e oxigênio",
+      "etanol e gás carbônico",
+      "ácido acético e metano"
+    ],
+    "answer": 2,
+    "explanation": "As leveduras convertem açúcares em etanol e CO2; o gás é responsável pelo crescimento da massa do pão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-04",
+    "prompt": "Na cadeia respiratória, localizada nas cristas da membrana interna da mitocôndria, o aceptor final dos elétrons é:",
+    "options": [
+      "o gás oxigênio, que se combina com hidrogênio formando água",
+      "o gás carbônico, que se transforma em glicose",
+      "o NAD+, que se converte em ácido lático",
+      "o piruvato, que se transforma em acetil-CoA"
+    ],
+    "answer": 0,
+    "explanation": "O oxigênio recebe os elétrons ao final da cadeia e se une ao hidrogênio, formando água.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-05",
+    "prompt": "No ciclo do carbono, o processo que retira gás carbônico da atmosfera é:",
+    "options": [
+      "a respiração dos animais",
+      "a decomposição da matéria orgânica",
+      "a fotossíntese realizada pelos produtores",
+      "a queima de combustíveis fósseis"
+    ],
+    "answer": 2,
+    "explanation": "A fotossíntese fixa o CO2 atmosférico em matéria orgânica; respiração, decomposição e queima devolvem esse gás ao ar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-05",
+    "prompt": "No ciclo do nitrogênio, as bactérias do gênero Rhizobium, que vivem em nódulos nas raízes de leguminosas, são importantes porque:",
+    "options": [
+      "decompõem a celulose presente no solo",
+      "fixam o nitrogênio atmosférico em compostos utilizáveis pela planta",
+      "transformam nitratos em gás nitrogênio, empobrecendo o solo",
+      "produzem oxigênio a partir da água"
+    ],
+    "answer": 1,
+    "explanation": "O Rhizobium fixa o N2 do ar em amônia, que a planta aproveita; em troca, recebe compostos orgânicos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-05",
+    "prompt": "A transferência de energia entre os níveis tróficos de uma cadeia alimentar é pequena: em média, cerca de 10% da energia passa de um nível para o seguinte. Isso explica por que:",
+    "options": [
+      "as cadeias alimentares têm poucos níveis tróficos",
+      "os produtores recebem menos energia que os consumidores",
+      "a quantidade de energia aumenta ao longo da cadeia",
+      "os decompositores não participam do fluxo de energia"
+    ],
+    "answer": 0,
+    "explanation": "Como a maior parte da energia é perdida como calor e usada no metabolismo, não há energia suficiente para sustentar muitos níveis.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-05",
+    "prompt": "A associação entre fungos e algas na formação dos líquens é um exemplo de:",
+    "options": [
+      "parasitismo",
+      "comensalismo",
+      "competição",
+      "mutualismo"
+    ],
+    "answer": 3,
+    "explanation": "No líquen, a alga produz matéria orgânica pela fotossíntese e o fungo oferece proteção e sais minerais: ambos se beneficiam.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-05",
+    "prompt": "A evapotranspiração, processo que devolve água da superfície terrestre para a atmosfera, envolve:",
+    "options": [
+      "apenas a condensação do vapor em nuvens",
+      "a perda de água pelas plantas e a evaporação do solo e de corpos d'água",
+      "a infiltração da água no lençol freático",
+      "a precipitação da chuva sobre as florestas"
+    ],
+    "answer": 1,
+    "explanation": "A evapotranspiração soma a transpiração das plantas e a evaporação da água do solo e de rios, lagos e mares.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-06",
+    "prompt": "Fungos e bactérias decompositores são essenciais aos ecossistemas porque:",
+    "options": [
+      "produzem matéria orgânica a partir da luz",
+      "consomem apenas organismos vivos",
+      "transformam matéria orgânica morta em nutrientes inorgânicos reaproveitáveis",
+      "impedem a reciclagem de nutrientes no solo"
+    ],
+    "answer": 2,
+    "explanation": "Os decompositores liberam nutrientes minerais dos restos de organismos, tornando-os disponíveis para os produtores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-06",
+    "prompt": "O lançamento de grande quantidade de esgoto rico em nutrientes em um lago pode provocar eutrofização e morte de peixes principalmente porque:",
+    "options": [
+      "a decomposição das algas consome o oxigênio dissolvido na água",
+      "a água se torna mais ácida e dissolve as escamas dos peixes",
+      "os nutrientes são diretamente tóxicos para os peixes",
+      "a luz solar passa a penetrar mais profundamente no lago"
+    ],
+    "answer": 0,
+    "explanation": "O excesso de nutrientes causa proliferação de algas; ao morrerem, elas são decompostas, e esse processo consome o oxigênio da água.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-06",
+    "prompt": "A concentração de metais pesados como o mercúrio aumenta ao longo de uma cadeia alimentar. Esse fenômeno é chamado de:",
+    "options": [
+      "eutrofização",
+      "sucessão ecológica",
+      "biodegradação",
+      "magnificação trófica"
+    ],
+    "answer": 3,
+    "explanation": "Na magnificação trófica, substâncias não degradáveis se acumulam nos tecidos e ficam mais concentradas nos níveis superiores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-06",
+    "prompt": "A chuva ácida é formada principalmente pela reação, na atmosfera, de óxidos de enxofre e de nitrogênio com a água. Esses óxidos são liberados sobretudo por:",
+    "options": [
+      "a fotossíntese das florestas",
+      "a queima de combustíveis fósseis por indústrias e veículos",
+      "a respiração dos animais domésticos",
+      "a evaporação das águas oceânicas"
+    ],
+    "answer": 1,
+    "explanation": "A queima de combustíveis fósseis libera SO2 e óxidos de nitrogênio, que formam ácidos ao reagir com a água da atmosfera.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-07",
+    "prompt": "De acordo com a Primeira Lei de Mendel, ao se formarem os gametas:",
+    "options": [
+      "os dois alelos de um par permanecem juntos no mesmo gameta",
+      "os alelos de um mesmo par se separam, indo um para cada gameta",
+      "todos os genes de um indivíduo vão para o mesmo gameta",
+      "apenas os alelos dominantes são transmitidos"
+    ],
+    "answer": 1,
+    "explanation": "A lei da segregação diz que os alelos de um par se separam na meiose, e cada gameta recebe apenas um deles.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-07",
+    "prompt": "No cruzamento entre dois indivíduos heterozigotos (Aa × Aa), considerando dominância completa, a proporção fenotípica esperada na descendência é:",
+    "options": [
+      "1:1",
+      "2:1",
+      "3:1",
+      "9:3:3:1"
+    ],
+    "answer": 2,
+    "explanation": "Aa × Aa gera 1 AA, 2 Aa e 1 aa; como A domina, a proporção fenotípica é 3 dominantes para 1 recessivo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-07",
+    "prompt": "No cruzamento-teste de um indivíduo Aa com um indivíduo aa, espera-se que a descendência apresente:",
+    "options": [
+      "50% Aa e 50% aa",
+      "100% Aa",
+      "75% Aa e 25% aa",
+      "somente descendentes de genótipo aa"
+    ],
+    "answer": 0,
+    "explanation": "O heterozigoto forma gametas A e a em igual proporção; com gametas a do outro genitor, metade da prole é Aa e metade é aa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-07",
+    "prompt": "A Segunda Lei de Mendel, ou lei da segregação independente, aplica-se a genes localizados:",
+    "options": [
+      "no mesmo cromossomo, sempre herdados juntos",
+      "no cromossomo X, apenas em machos",
+      "em organelas citoplasmáticas",
+      "em pares de cromossomos diferentes, que se separam de forma independente"
+    ],
+    "answer": 3,
+    "explanation": "A segregação independente ocorre entre genes de cromossomos distintos, que se combinam livremente nos gametas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-07",
+    "prompt": "Em um experimento com ervilhas, o cruzamento AaBb × AaBb, com pares de alelos em cromossomos distintos e dominância completa, produz descendência com proporção fenotípica de:",
+    "options": [
+      "1:2:1",
+      "3:1",
+      "9:3:3:1",
+      "1:1:1:1"
+    ],
+    "answer": 2,
+    "explanation": "Cada par de alelos se segrega de forma independente, resultando na proporção clássica 9:3:3:1.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-08",
+    "prompt": "A reprodução assexuada, como a estaquia em plantas, tem como característica:",
+    "options": [
+      "gerar descendentes geneticamente iguais ao progenitor, sem recombinação",
+      "aumentar a variabilidade genética a cada geração",
+      "depender sempre da fecundação entre gametas",
+      "ocorrer apenas em organismos unicelulares"
+    ],
+    "answer": 0,
+    "explanation": "Na reprodução assexuada não há fusão de gametas nem meiose, por isso os descendentes são praticamente clones do progenitor.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-08",
+    "prompt": "A meiose é fundamental para a reprodução sexuada porque:",
+    "options": [
+      "duplica o número de cromossomos nas células-filhas",
+      "produz células idênticas à célula-mãe",
+      "ocorre apenas em células somáticas",
+      "reduz o número de cromossomos pela metade, formando gametas"
+    ],
+    "answer": 3,
+    "explanation": "A meiose gera células haploides; na fecundação, dois gametas restauram o número diploide da espécie.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-08",
+    "prompt": "A variabilidade genética gerada pela reprodução sexuada é vantajosa para uma população porque:",
+    "options": [
+      "impede a ocorrência de mutações",
+      "aumenta a chance de alguns indivíduos sobreviverem a mudanças ambientais",
+      "torna todos os indivíduos praticamente idênticos",
+      "elimina a ação da seleção natural"
+    ],
+    "answer": 1,
+    "explanation": "Com maior diversidade, é mais provável que ao menos parte da população tenha características favoráveis diante de novas condições.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-08",
+    "prompt": "Na espécie humana, a fecundação restaura o número diploide de cromossomos porque:",
+    "options": [
+      "os gametas já são células diploides",
+      "a meiose ocorre depois da fecundação",
+      "o encontro de dois gametas haploides (n) origina um zigoto (2n)",
+      "o zigoto perde metade dos cromossomos após a fusão"
+    ],
+    "answer": 2,
+    "explanation": "Cada gameta humano tem 23 cromossomos; a fusão dos dois forma um zigoto com 46, restabelecendo a diploidia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-09",
+    "prompt": "A produção de organismos transgênicos consiste em:",
+    "options": [
+      "cruzar indivíduos da mesma espécie para obter híbridos",
+      "inserir genes de uma espécie no genoma de outra",
+      "induzir mutações ao acaso com radiação",
+      "clonar o núcleo de uma célula somática"
+    ],
+    "answer": 1,
+    "explanation": "Transgênico é o organismo que recebeu, por engenharia genética, um ou mais genes de outra espécie.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-09",
+    "prompt": "A técnica de PCR (reação em cadeia da polimerase) é utilizada para:",
+    "options": [
+      "cortar o DNA em pontos específicos",
+      "separar proteínas de acordo com o tamanho",
+      "transferir núcleos entre células",
+      "amplificar, in vitro, um fragmento de DNA em muitas cópias"
+    ],
+    "answer": 3,
+    "explanation": "A PCR multiplica um trecho de DNA em ciclos de aquecimento e resfriamento, gerando milhões de cópias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-09",
+    "prompt": "A clonagem reprodutiva de mamíferos, como no caso da ovelha Dolly, envolveu:",
+    "options": [
+      "a transferência do núcleo de uma célula somática para um óvulo sem núcleo",
+      "a fecundação de dois óvulos pelo mesmo espermatozoide",
+      "a inserção de genes de outra espécie no embrião",
+      "a fusão de dois embriões geneticamente diferentes"
+    ],
+    "answer": 0,
+    "explanation": "Na clonagem por transferência nuclear, o núcleo da célula doadora é colocado em um óvulo enucleado, gerando um indivíduo geneticamente semelhante ao doador.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-09",
+    "prompt": "A técnica CRISPR-Cas9 é utilizada em biotecnologia para:",
+    "options": [
+      "medir a taxa de mutação natural de uma população",
+      "produzir vacinas apenas com proteínas virais",
+      "editar o DNA, cortando ou alterando sequências específicas",
+      "contar o número de cromossomos de uma célula"
+    ],
+    "answer": 2,
+    "explanation": "O sistema CRISPR-Cas9 funciona como uma tesoura molecular guiada, capaz de cortar o DNA em sequências determinadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-10",
+    "prompt": "A ideia de que o uso e o desuso de uma estrutura a modifica e que essas modificações são transmitidas aos descendentes está associada a:",
+    "options": [
+      "Darwin",
+      "Lamarck",
+      "Mendel",
+      "Lineu"
+    ],
+    "answer": 1,
+    "explanation": "Essa é a base do lamarckismo; atualmente sabe-se que caracteres adquiridos dessa forma não são herdados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-10",
+    "prompt": "Segundo a teoria da seleção natural, a resistência de bactérias a antibióticos surge porque:",
+    "options": [
+      "o antibiótico induz deliberadamente mutações benéficas",
+      "as bactérias se esforçam para se adaptar e transmitem esse esforço",
+      "todas as bactérias são igualmente resistentes desde o início",
+      "bactérias já resistentes sobrevivem e se reproduzem mais que as sensíveis"
+    ],
+    "answer": 3,
+    "explanation": "A variabilidade existe antes do antibiótico; ele seleciona as bactérias resistentes, que deixam mais descendentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-10",
+    "prompt": "A especiação alopátrica ocorre quando:",
+    "options": [
+      "populações ficam isoladas geograficamente e acumulam diferenças até não se cruzarem mais",
+      "indivíduos da mesma população cruzam livremente",
+      "uma espécie passa a se reproduzir apenas assexuadamente",
+      "duas espécies ocupam exatamente o mesmo nicho ecológico"
+    ],
+    "answer": 0,
+    "explanation": "O isolamento geográfico interrompe o fluxo gênico, e diferenças acumuladas podem gerar isolamento reprodutivo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-10",
+    "prompt": "As asas de morcegos e as asas de insetos desempenham a mesma função, mas têm origens embrionárias diferentes. Essas estruturas são exemplo de:",
+    "options": [
+      "órgãos homólogos",
+      "órgãos vestigiais",
+      "órgãos análogos",
+      "estruturas fósseis de transição"
+    ],
+    "answer": 2,
+    "explanation": "Estruturas análogas têm a mesma função, mas origens diferentes, indicando convergência evolutiva e não parentesco próximo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-10",
+    "prompt": "A presença de estruturas homólogas, como os ossos do membro anterior de humanos, baleias e morcegos, é usada como evidência de:",
+    "options": [
+      "convergência evolutiva sem parentesco",
+      "ancestralidade comum entre esses grupos",
+      "geração espontânea",
+      "herança de caracteres adquiridos"
+    ],
+    "answer": 1,
+    "explanation": "Órgãos homólogos compartilham a mesma origem embrionária, indicando que os grupos descendem de um ancestral comum.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-11",
+    "prompt": "O reino Monera reúne organismos:",
+    "options": [
+      "eucariontes pluricelulares com parede de quitina",
+      "eucariontes unicelulares com cloroplastos",
+      "procariontes, como as bactérias",
+      "acelulares, como os vírus"
+    ],
+    "answer": 2,
+    "explanation": "Monera agrupa os procariontes; os vírus são acelulares e não pertencem a nenhum dos cinco reinos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-11",
+    "prompt": "Os fungos do reino Fungi caracterizam-se por:",
+    "options": [
+      "ser heterótrofos por absorção e ter parede celular de quitina",
+      "realizar fotossíntese graças à presença de clorofila",
+      "ser procariontes unicelulares",
+      "possuir tecidos verdadeiros e locomoção ativa"
+    ],
+    "answer": 0,
+    "explanation": "Os fungos absorvem nutrientes do ambiente e possuem parede de quitina, diferindo das plantas e dos animais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-11",
+    "prompt": "As briófitas, plantas avasculares como os musgos, dependem da água para a reprodução porque:",
+    "options": [
+      "realizam fotossíntese apenas em ambiente seco",
+      "produzem sementes que precisam secar antes de germinar",
+      "não possuem clorofila em suas células",
+      "seus gametas masculinos flagelados nadam até a estrutura feminina"
+    ],
+    "answer": 3,
+    "explanation": "Sem vasos condutores e com gametas masculinos flagelados, as briófitas precisam de água para que ocorra a fecundação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-11",
+    "prompt": "Uma característica comum a todos os animais do reino Animalia é:",
+    "options": [
+      "presença de parede celular de celulose",
+      "ser pluricelular e heterótrofo",
+      "realizar fotossíntese",
+      "ser formado por células procariontes"
+    ],
+    "answer": 1,
+    "explanation": "Os animais são pluricelulares, heterótrofos e não têm parede celular, ao contrário das plantas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-11",
+    "prompt": "O reino Protoctista (Protista) inclui organismos:",
+    "options": [
+      "apenas procariontes",
+      "apenas pluricelulares complexos",
+      "eucariontes unicelulares, como protozoários e algas unicelulares",
+      "vírus e bactérias"
+    ],
+    "answer": 2,
+    "explanation": "O reino Protoctista reúne eucariontes simples, em geral unicelulares, como protozoários e algas unicelulares.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-12",
+    "prompt": "A dengue é transmitida ao ser humano pela picada do mosquito Aedes aegypti infectado por um:",
+    "options": [
+      "bactéria",
+      "vírus",
+      "protozoário",
+      "fungo"
+    ],
+    "answer": 1,
+    "explanation": "A dengue é causada por um vírus, transmitido pela fêmea do mosquito Aedes aegypti.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-12",
+    "prompt": "A tuberculose é uma doença infectocontagiosa causada por bactéria e transmitida principalmente por:",
+    "options": [
+      "picada de mosquitos",
+      "ingestão de água contaminada",
+      "contato direto com o solo",
+      "gotículas de saliva e secreções respiratórias no ar"
+    ],
+    "answer": 3,
+    "explanation": "A transmissão da tuberculose ocorre por via respiratória, por aerossóis eliminados pela tosse e pelo espirro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-12",
+    "prompt": "Uma vacina protege o organismo porque:",
+    "options": [
+      "estimula a produção de anticorpos e de células de memória sem causar a doença",
+      "fornece antibióticos prontos contra o patógeno",
+      "destrói todos os microrganismos do corpo imediatamente",
+      "substitui as células do sistema imunológico por células doadoras"
+    ],
+    "answer": 0,
+    "explanation": "A vacina apresenta antígenos inativados ou atenuados, induzindo imunidade e memória sem provocar a enfermidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-12",
+    "prompt": "Os antibióticos são eficazes no combate a infecções causadas por bactérias, mas não contra viroses, porque:",
+    "options": [
+      "os vírus são maiores que as bactérias",
+      "as bactérias não possuem material genético",
+      "os vírus usam a maquinaria da célula hospedeira e não têm estruturas que os antibióticos ataquem",
+      "os antibióticos só funcionam em doenças transmitidas pelo ar"
+    ],
+    "answer": 2,
+    "explanation": "Antibióticos atuam em estruturas bacterianas, como a parede celular; vírus não as possuem e dependem da célula hospedeira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-biologia",
+    "topic_slug": "em-biologia-12",
+    "prompt": "A doença de Chagas é causada pelo protozoário Trypanosoma cruzi e é transmitida principalmente:",
+    "options": [
+      "pela picada do mosquito Aedes aegypti",
+      "pela deposição de fezes do inseto barbeiro infectado sobre a pele",
+      "pela inalação de gotículas respiratórias",
+      "pela ingestão de leite não pasteurizado"
+    ],
+    "answer": 1,
+    "explanation": "O barbeiro elimina fezes contendo o parasita, que penetra na pele, sobretudo no local da picada ou de ferimentos.",
+    "source": "Banco SESEC 2026"
+  }
+]

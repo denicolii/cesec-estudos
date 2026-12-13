@@ -1,0 +1,470 @@
+[
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-01",
+    "prompt": "Em uma transmissão de telejornal, o apresentador fala ao vivo para o público que o assiste em casa. Nesse processo comunicativo, o conjunto de telespectadores exerce o papel de:",
+    "options": ["emissor", "canal", "receptor", "código"],
+    "answer": 2,
+    "explanation": "Quem recebe e decodifica a mensagem é o receptor; o emissor é o apresentador e o canal é o meio pelo qual a mensagem chega.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-01",
+    "prompt": "Leia o slogan: 'Quem planta leitura colhe futuro.' A construção da frase associa a leitura ao ato de plantar porque:",
+    "options": ["sugere que o hábito de ler gera resultados positivos mais adiante", "afirma que a leitura deve ser feita apenas na infância", "indica que os livros precisam ser guardados na terra", "defende que o futuro depende exclusivamente da agricultura"],
+    "answer": 0,
+    "explanation": "A metáfora do plantio estabelece uma relação entre ler agora e colher benefícios no futuro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-01",
+    "prompt": "No trecho 'Muitas cidades investem em ciclovias não apenas para reduzir o trânsito, mas também para diminuir a poluição e melhorar a saúde da população', a ideia central é:",
+    "options": ["a comprovação de que as ciclovias eliminam todo o trânsito urbano", "a apresentação de vários benefícios proporcionados pelas ciclovias", "a afirmação de que a poluição é causada apenas pelos veículos", "a explicação de como construir uma ciclovia passo a passo"],
+    "answer": 1,
+    "explanation": "O trecho enumera benefícios ambientais, de mobilidade e de saúde ligados às ciclovias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-01",
+    "prompt": "No enunciado 'O aluno chegou atrasado; a prova já havia começado', qual informação depende de inferência, pois não está escrita literalmente?",
+    "options": ["o aluno chegou atrasado", "a prova já havia começado", "havia uma prova no local", "o aluno perdeu o início da prova"],
+    "answer": 3,
+    "explanation": "O texto informa o atraso e o início da prova; concluir que o aluno perdeu o começo exige dedução.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-02",
+    "prompt": "Um texto que apresenta personagens, um lugar, um tempo e uma sequência de acontecimentos ligados por causa e consequência pertence predominantemente ao tipo:",
+    "options": ["dissertativo", "narrativo", "descritivo", "injuntivo"],
+    "answer": 1,
+    "explanation": "A presença de personagens e de uma sequência de fatos em encadeamento é característica da narração.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-02",
+    "prompt": "Uma campanha de doação de sangue usa o enunciado 'Doe sangue. Salve vidas!'. A função da linguagem que predomina nesse texto é a:",
+    "options": ["referencial", "metalinguística", "conativa", "fática"],
+    "answer": 2,
+    "explanation": "O uso de verbos no imperativo busca convencer o interlocutor a agir, marca da função conativa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-02",
+    "prompt": "Um dicionário traz o verbete 'dicionário' e explica o significado dessa própria palavra. Nesse caso, predomina a função:",
+    "options": ["metalinguística", "emotiva", "referencial", "conativa"],
+    "answer": 0,
+    "explanation": "A linguagem explica a si mesma, pois o dicionário usa a língua para definir uma palavra da língua.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-02",
+    "prompt": "Em um poema, o eu lírico declara: 'Minha saudade é um navio que nunca chega ao porto.' A função da linguagem que se destaca é a:",
+    "options": ["referencial", "fática", "conativa", "emotiva"],
+    "answer": 3,
+    "explanation": "A expressão de sentimentos e emoções pessoais do eu lírico caracteriza a função emotiva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-03",
+    "prompt": "Todas as palavras do grupo são acentuadas por serem proparoxítonas em:",
+    "options": ["café, sofá, avó", "papel, anzol, possível", "ideia, jiboia, plateia", "lâmpada, médico, ângulo"],
+    "answer": 3,
+    "explanation": "Proparoxítonas têm a antepenúltima sílaba tônica e são todas acentuadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-03",
+    "prompt": "Recebem acento gráfico por apresentarem hiato com as vogais tônicas i ou u isoladas na sílaba as palavras:",
+    "options": ["caixa, peixe, queijo", "mãe, pão, irmã", "saúde, baú, juízes", "herói, céu, anzóis"],
+    "answer": 2,
+    "explanation": "Em 'saúde', 'baú' e 'juízes', o i ou o u tônico forma hiato e recebe acento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-03",
+    "prompt": "A separação silábica está correta apenas em:",
+    "options": ["pás-sa-ro", "con-sci-en-te", "ex-ce-ssão", "a-ssem-blei-a"],
+    "answer": 0,
+    "explanation": "Nas outras opções, encontros consonantais e dígrafos foram separados de forma incorreta; o certo seria cons-ci-en-te, ex-ces-são e as-sem-blei-a.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-03",
+    "prompt": "Assinale a palavra em que há dígrafo consonantal:",
+    "options": ["prato", "carro", "livro", "casa"],
+    "answer": 1,
+    "explanation": "Em 'carro', o 'rr' representa um único fonema, formando dígrafo consonantal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-04",
+    "prompt": "Na palavra 'deslealdade', os elementos 'des-' e '-dade' são, respectivamente:",
+    "options": ["prefixo e sufixo", "radical e desinência", "sufixo e prefixo", "vogal temática e radical"],
+    "answer": 0,
+    "explanation": "'Des-' vem antes do radical (prefixo) e '-dade' vem depois (sufixo).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-04",
+    "prompt": "A palavra formada ao mesmo tempo por prefixo e sufixo, sem que um deles possa ser retirado, resulta de parassíntese. É exemplo desse processo:",
+    "options": ["desleal", "entardecer", "felizmente", "releitura"],
+    "answer": 1,
+    "explanation": "'Entardecer' forma-se com en- + tarde + -ecer; sem um dos afixos, a palavra não existe.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-04",
+    "prompt": "Na composição por justaposição, os radicais se unem sem perda de elementos. É exemplo desse tipo de composição a palavra:",
+    "options": ["planalto", "aguardente", "embora", "passatempo"],
+    "answer": 3,
+    "explanation": "'Passatempo' une 'passa' e 'tempo' sem alteração fonética, ao contrário de 'planalto' e 'aguardente', formados por aglutinação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-04",
+    "prompt": "Em 'O jantar foi servido às oito', o verbo 'jantar' passou a funcionar como substantivo. Esse processo de formação é chamado de:",
+    "options": ["derivação regressiva", "composição por aglutinação", "derivação imprópria", "parassíntese"],
+    "answer": 2,
+    "explanation": "A derivação imprópria, ou conversão, ocorre quando a palavra muda de classe gramatical sem alteração de forma.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-05",
+    "prompt": "Em 'Ele comprou três livros novos', as palavras 'três' e 'novos' pertencem, respectivamente, às classes:",
+    "options": ["numeral e adjetivo", "artigo e substantivo", "pronome e advérbio", "numeral e substantivo"],
+    "answer": 0,
+    "explanation": "'Três' indica quantidade (numeral) e 'novos' caracteriza o substantivo (adjetivo).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-05",
+    "prompt": "O plural dos substantivos 'cidadão' e 'guarda-chuva' é, respectivamente:",
+    "options": ["cidadões e guarda-chuvas", "cidadãos e guarda-chuvas", "cidadãos e guardas-chuvas", "cidadães e guardas-chuva"],
+    "answer": 1,
+    "explanation": "'Cidadão' faz 'cidadãos' e, nos compostos de verbo mais substantivo, flexiona-se apenas o último elemento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-05",
+    "prompt": "Em 'Este livro é mais interessante que aquele', o adjetivo 'interessante' está no grau:",
+    "options": ["superlativo absoluto sintético", "superlativo relativo", "comparativo de igualdade", "comparativo de superioridade"],
+    "answer": 3,
+    "explanation": "A estrutura 'mais ... que' compara dois seres e indica superioridade de um em relação ao outro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-05",
+    "prompt": "Em 'Ninguém sabia onde ele estava', a palavra 'Ninguém' classifica-se como:",
+    "options": ["pronome pessoal", "advérbio de negação", "pronome indefinido", "substantivo próprio"],
+    "answer": 2,
+    "explanation": "'Ninguém' refere-se de modo vago e impreciso a pessoas, sendo pronome indefinido.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-06",
+    "prompt": "Em 'Quando cheguei, ele já saíra', a forma verbal 'saíra' indica um fato:",
+    "options": ["anterior a outro fato passado", "posterior a outro fato passado", "que ocorre no presente", "que ocorrerá no futuro"],
+    "answer": 0,
+    "explanation": "'Saíra' está no pretérito mais-que-perfeito, que expressa ação concluída antes de outra ação passada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-06",
+    "prompt": "Complete corretamente: 'Se eu ___ tempo, viajaria mais.'",
+    "options": ["tinha", "tivesse", "terei", "teria"],
+    "answer": 1,
+    "explanation": "A oração condicional pede o pretérito imperfeito do subjuntivo, que combina com o futuro do pretérito 'viajaria'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-06",
+    "prompt": "Na frase 'Quando você ___ o relatório, avise-me', a forma adequada do verbo 'fazer' é:",
+    "options": ["fazer", "fará", "fizesse", "fizer"],
+    "answer": 3,
+    "explanation": "Após 'quando' com ideia de futuro, usa-se o futuro do subjuntivo: 'quando você fizer'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-06",
+    "prompt": "Qual frase emprega corretamente o imperativo afirmativo na segunda pessoa do singular?",
+    "options": ["Diz a verdade.", "Dizer a verdade.", "Dize a verdade.", "Direi a verdade."],
+    "answer": 2,
+    "explanation": "O imperativo afirmativo de 'dizer' na segunda pessoa do singular é 'dize'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-07",
+    "prompt": "Em 'O professor entregou as provas aos alunos', os termos 'as provas' e 'aos alunos' são, respectivamente:",
+    "options": ["objeto direto e objeto indireto", "objeto indireto e objeto direto", "sujeito e predicativo do sujeito", "adjunto adverbial e aposto"],
+    "answer": 0,
+    "explanation": "'As provas' completa o verbo sem preposição (objeto direto); 'aos alunos' vem com preposição (objeto indireto).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-07",
+    "prompt": "Em 'Roubaram a bicicleta da garagem', o sujeito da oração é:",
+    "options": ["simples", "indeterminado", "oculto", "inexistente"],
+    "answer": 1,
+    "explanation": "O verbo na terceira pessoa do plural sem sujeito expresso indica sujeito indeterminado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-07",
+    "prompt": "Em 'Havia muitos livros na estante', a oração:",
+    "options": ["tem sujeito simples 'muitos livros'", "tem sujeito oculto", "tem sujeito indeterminado", "não possui sujeito, pois 'haver' indica existência"],
+    "answer": 3,
+    "explanation": "O verbo 'haver' no sentido de existir é impessoal e não admite sujeito.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-07",
+    "prompt": "Em 'A cidade parecia tranquila', o termo 'tranquila' exerce a função de:",
+    "options": ["objeto direto", "adjunto adnominal", "predicativo do sujeito", "aposto"],
+    "answer": 2,
+    "explanation": "'Tranquila' atribui uma qualidade ao sujeito por meio do verbo de ligação 'parecia'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-08",
+    "prompt": "Qual frase apresenta colocação pronominal de acordo com a norma-padrão?",
+    "options": ["Nunca se viu coisa igual.", "Nunca viu-se coisa igual.", "Se nunca viu coisa igual.", "Nunca coisa igual se viu."],
+    "answer": 0,
+    "explanation": "O advérbio 'nunca' atrai o pronome, exigindo próclise: 'Nunca se viu'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-08",
+    "prompt": "Com o verbo no futuro do presente e sem palavra atrativa, a colocação pronominal correta está em:",
+    "options": ["Te contarei o segredo.", "Contar-te-ei o segredo.", "Contarei-te o segredo.", "Contar-te-ei-lhe o segredo."],
+    "answer": 1,
+    "explanation": "Sem palavra atrativa, o pronome se intercala ao verbo no futuro do presente, formando mesóclise.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-08",
+    "prompt": "A colocação do pronome está correta em:",
+    "options": ["Se levante, por favor.", "Por favor, levante se.", "Levante-se, por favor.", "Levantar-se, por favor."],
+    "answer": 2,
+    "explanation": "No imperativo afirmativo, usa-se ênclise: 'Levante-se'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-09",
+    "prompt": "A concordância verbal está correta em:",
+    "options": ["Haviam muitos alunos na sala.", "Haviam muitos aluno na sala.", "Houveram muitos alunos na sala.", "Havia muitos alunos na sala."],
+    "answer": 3,
+    "explanation": "'Haver' no sentido de existir é impessoal e fica sempre na terceira pessoa do singular.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-09",
+    "prompt": "Qual frase respeita a concordância com o verbo 'fazer' indicando tempo decorrido?",
+    "options": ["Faz dois anos que ele partiu.", "Fazem dois anos que ele partiu.", "Faz dois anos que ele partiram.", "Fazem dois ano que ele partiu."],
+    "answer": 0,
+    "explanation": "O verbo 'fazer' indicando tempo decorrido é impessoal e permanece na terceira pessoa do singular.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-09",
+    "prompt": "Em 'Chegaram o professor e os alunos', a concordância verbal está:",
+    "options": ["incorreta, pois o verbo deveria ficar no singular", "correta, pois o verbo concorda com o sujeito composto", "incorreta, pois o sujeito composto não admite verbo no plural", "correta, pois o verbo concorda apenas com o núcleo mais próximo"],
+    "answer": 1,
+    "explanation": "Com sujeito composto posposto, o verbo pode ir para o plural, concordando com o conjunto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-09",
+    "prompt": "Qual frase apresenta concordância nominal correta?",
+    "options": ["Segue anexo os documentos.", "Seguem anexo os documentos.", "Seguem anexos os documentos.", "Segue anexos os documentos."],
+    "answer": 2,
+    "explanation": "O adjetivo 'anexo' concorda em número com 'documentos', e o verbo concorda com o sujeito plural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-10",
+    "prompt": "De acordo com a norma-padrão, qual frase emprega corretamente a regência do verbo 'assistir' no sentido de 'ver'?",
+    "options": ["Assistimos o filme ontem.", "Assistimos no filme ontem.", "Assistimos com o filme ontem.", "Assistimos ao filme ontem."],
+    "answer": 3,
+    "explanation": "'Assistir' no sentido de ver exige a preposição 'a': assistir ao filme.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-10",
+    "prompt": "A crase está empregada corretamente em:",
+    "options": ["Entreguei o livro à diretora.", "Entreguei o livro a diretora da turma.", "Entreguei o livro à uma diretora.", "Entreguei o livro à ela."],
+    "answer": 0,
+    "explanation": "Ocorre crase pela fusão da preposição 'a' com o artigo 'a' antes de substantivo feminino determinado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-10",
+    "prompt": "Em qual frase o uso da crase é proibido, devendo-se escrever apenas 'a'?",
+    "options": ["Voltarei à noite.", "Começaremos a partir de amanhã.", "Fui à escola ontem.", "Referiu-se à aluna nova."],
+    "answer": 1,
+    "explanation": "Não há crase antes de verbo ('partir'); nas demais frases, a crase é correta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-10",
+    "prompt": "No sentido de 'almejar', o verbo 'visar' exige preposição. Qual frase segue a norma-padrão?",
+    "options": ["Visamos uma vaga no mercado de trabalho.", "Visamos à vaga no mercado de trabalho.", "Visamos a uma vaga no mercado de trabalho.", "Visamos com uma vaga no mercado de trabalho."],
+    "answer": 2,
+    "explanation": "'Visar' no sentido de almejar é transitivo indireto e pede a preposição 'a'.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-11",
+    "prompt": "Em 'Estudou muito, mas não foi aprovado', a oração iniciada por 'mas' é coordenada sindética:",
+    "options": ["aditiva", "conclusiva", "explicativa", "adversativa"],
+    "answer": 3,
+    "explanation": "A conjunção 'mas' marca oposição entre as orações, caracterizando a coordenada adversativa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-11",
+    "prompt": "Em 'Se chover, cancelaremos o jogo', a oração 'Se chover' classifica-se como subordinada adverbial:",
+    "options": ["condicional", "causal", "temporal", "concessiva"],
+    "answer": 0,
+    "explanation": "A conjunção 'se' introduz uma condição para que o fato principal ocorra.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-11",
+    "prompt": "Em 'Os alunos que estudaram foram aprovados', a oração 'que estudaram' é subordinada adjetiva:",
+    "options": ["explicativa", "restritiva", "substantiva", "adverbial"],
+    "answer": 1,
+    "explanation": "Sem vírgulas, a oração limita o grupo de alunos, sendo adjetiva restritiva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-12",
+    "prompt": "Complete: 'O ___ da orquestra foi muito aplaudido.'",
+    "options": ["conserto", "concertto", "concerto", "conserta"],
+    "answer": 2,
+    "explanation": "'Concerto' significa apresentação musical; 'conserto' refere-se a reparo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-12",
+    "prompt": "A palavra que significa 'que está prestes a acontecer' é:",
+    "options": ["eminente", "imanente", "emergente", "iminente"],
+    "answer": 3,
+    "explanation": "'Iminente' indica algo próximo de ocorrer; 'eminente' significa ilustre, elevado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-12",
+    "prompt": "O par de palavras que mantém relação de antonímia é:",
+    "options": ["pródigo e parcimonioso", "belo e formoso", "casa e moradia", "rápido e veloz"],
+    "answer": 0,
+    "explanation": "'Pródigo' (gastador) e 'parcimonioso' (econômico) têm sentidos opostos; os demais pares são sinônimos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-13",
+    "prompt": "Em 'Seus olhos são duas estrelas', a figura de linguagem presente é a:",
+    "options": ["metonímia", "metáfora", "hipérbole", "catacrese"],
+    "answer": 1,
+    "explanation": "Há comparação implícita entre os olhos e estrelas, sem termo comparativo: metáfora.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-13",
+    "prompt": "Em 'Li Machado de Assis durante as férias', ocorre:",
+    "options": ["metáfora", "antítese", "metonímia", "pleonasmo"],
+    "answer": 2,
+    "explanation": "O autor é usado no lugar da obra, o que caracteriza a metonímia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-13",
+    "prompt": "Dizer 'Ele foi morar com Deus' em lugar de 'Ele morreu' é um exemplo de:",
+    "options": ["hipérbole", "ironia", "catacrese", "eufemismo"],
+    "answer": 3,
+    "explanation": "O eufemismo suaviza uma ideia desagradável por meio de uma expressão mais branda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-13",
+    "prompt": "Em 'A pedra do caminho era grande', a palavra 'pedra' foi usada em sentido:",
+    "options": ["denotativo", "conotativo", "figurado", "irônico"],
+    "answer": 0,
+    "explanation": "A palavra designa o objeto em seu sentido próprio e literal, portanto denotativo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-14",
+    "prompt": "Em qual frase as vírgulas isolam corretamente um aposto explicativo?",
+    "options": ["Meu vizinho dedica-se, à jardinagem, com entusiasmo.", "Meu vizinho, um médico aposentado, dedica-se à jardinagem.", "Meu vizinho, que é médico aposentado, dedica-se à jardinagem.", "Meu vizinho dedica-se à jardinagem, um médico aposentado."],
+    "answer": 1,
+    "explanation": "O aposto explicativo 'um médico aposentado' esclarece quem é o vizinho e deve ficar entre vírgulas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-14",
+    "prompt": "Em 'Meu irmão, que mora em Recife, é médico', as vírgulas isolam uma oração:",
+    "options": ["subordinada adjetiva restritiva", "subordinada substantiva", "subordinada adjetiva explicativa", "coordenada assindética"],
+    "answer": 2,
+    "explanation": "Entre vírgulas, a oração apenas acrescenta informação sobre o antecedente, sem restringi-lo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-portugues",
+    "topic_slug": "em-portugues-14",
+    "prompt": "Em uma redação dissertativo-argumentativa, o parágrafo final que retoma a tese e apresenta uma proposta de intervenção corresponde à:",
+    "options": ["introdução", "desenvolvimento", "citação inicial", "conclusão"],
+    "answer": 3,
+    "explanation": "A conclusão retoma a tese e encerra o texto, podendo apresentar uma proposta de solução.",
+    "source": "Banco SESEC 2026"
+  }
+]

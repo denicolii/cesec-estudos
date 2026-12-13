@@ -1,0 +1,86 @@
+{
+  "subject_slug": "em-biologia",
+  "subject_name": "Biologia",
+  "track_slug": "em",
+  "track_name": "Ensino Médio",
+  "area_name": "Ciências da Natureza",
+  "level": "Ensino Médio",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "em-biologia-01",
+      "name": "Citologia: organização celular"
+    },
+    {
+      "slug": "em-biologia-02",
+      "name": "Trocas com o meio e divisão celular"
+    },
+    {
+      "slug": "em-biologia-03",
+      "name": "Fotossíntese e bioenergética"
+    },
+    {
+      "slug": "em-biologia-04",
+      "name": "Obtenção de energia e calorias"
+    },
+    {
+      "slug": "em-biologia-05",
+      "name": "Ecologia e ciclos biogeoquímicos"
+    },
+    {
+      "slug": "em-biologia-06",
+      "name": "Decompositores e degradação ambiental"
+    },
+    {
+      "slug": "em-biologia-07",
+      "name": "Genética: Leis de Mendel"
+    },
+    {
+      "slug": "em-biologia-08",
+      "name": "Reprodução e variabilidade"
+    },
+    {
+      "slug": "em-biologia-09",
+      "name": "Tecnologias genéticas"
+    },
+    {
+      "slug": "em-biologia-10",
+      "name": "Evolução"
+    },
+    {
+      "slug": "em-biologia-11",
+      "name": "Reinos dos seres vivos"
+    },
+    {
+      "slug": "em-biologia-12",
+      "name": "Saúde e doenças infectocontagiosas"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/em-biologia.json"
+}

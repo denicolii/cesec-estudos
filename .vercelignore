@@ -3,7 +3,10 @@ __pycache__/
 *.pyc
 cesec.db
 .env
+.env.*
 *.log
 .git/
 data/*.tmp
+data/bank/
 scripts/__pycache__/
+_deploy.py

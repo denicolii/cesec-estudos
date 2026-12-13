@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Revisão · {{ app_name }}{% endblock %}
+{% block content %}
+
+<section class="welcome-row">
+  <div>
+    <span class="eyebrow">Revisão inteligente</span>
+    <h1 class="page-title">Questões para revisar</h1>
+    <p class="muted">Aqui ficam as questões que você marcou e as que errou na última tentativa. Responda de novo para fixar o conteúdo.</p>
+  </div>
+  <div class="track-switch track-switch-dark" role="group" aria-label="Escolher trilha">
+    {% for t in tracks %}
+    <a href="/revisar?track={{ t.slug }}" class="track-pill {{ 'is-active' if t.slug == track_slug else '' }}">{{ t.short }}</a>
+    {% endfor %}
+  </div>
+</section>
+
+{% if questions %}
+<section class="lesson-card review-page">
+  <header class="step-head">
+    <span class="step-num">★</span>
+    <div>
+      <span class="eyebrow">Fila de revisão</span>
+      <h2>{{ questions|length }} questão{{ 's' if questions|length != 1 else '' }} esperando por você</h2>
+    </div>
+  </header>
+  <div class="quiz-note">
+    <span class="quiz-note-icon">💡</span>
+    <p>Responda e receba o gabarito comentado na hora. Ao acertar, a questão continua na lista até você clicar em <strong>Na revisão</strong> para removê-la.</p>
+  </div>
+
+  <div class="quiz-list">
+    {% for q in questions %}
+    <article class="quiz-card" data-question data-question-id="{{ q.id }}">
+      <div class="quiz-head">
+        <span class="quiz-num">{{ '%02d'|format(loop.index) }}</span>
+        <span class="quiz-subject">{{ q.subject_slug.split('-', 1)[1]|replace('-', ' ')|title }}</span>
+        <span class="quiz-saved">Revisão</span>
+      </div>
+      <h3 class="quiz-prompt">{{ q.prompt }}</h3>
+      <div class="quiz-options">
+        {% for option in q.options %}
+        <button class="quiz-option" type="button" data-index="{{ loop.index0 }}">
+          <span class="option-letter">{{ 'ABCDE'[loop.index0] }}</span>
+          <span class="option-text">{{ option }}</span>
+        </button>
+        {% endfor %}
+      </div>
+      <div class="quiz-toolbar">
+        <button class="review-toggle {{ 'is-marked' if q.id in reviewed_ids else '' }}"
+                type="button"
+                data-review-toggle
+                data-question-id="{{ q.id }}"
+                data-marked="{{ 'true' if q.id in reviewed_ids else 'false' }}">
+          <span data-review-label>{{ '★ Na revisão' if q.id in reviewed_ids else '☆ Revisar depois' }}</span>
+        </button>
+      </div>
+      <div class="quiz-feedback" data-feedback hidden>
+        <div class="feedback-head" data-feedback-head></div>
+        <p data-explanation></p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% else %}
+<div class="empty-state">
+  <span>🌱</span>
+  <h3>Nenhuma questão pendente de revisão</h3>
+  <p>Quando você errar uma questão ou clicar em “Revisar depois”, ela aparece aqui automaticamente.</p>
+  <a class="btn btn-primary" href="/simulado?track={{ track_slug }}">Fazer um simulado</a>
+</div>
+{% endif %}
+
+{% endblock %}

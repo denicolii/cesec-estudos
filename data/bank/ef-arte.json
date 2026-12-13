@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "Nas artes visuais, qual elemento da linguagem visual é definido como o rastro deixado pelo deslocamento de um ponto sobre uma superfície?",
+    "options": [
+      "A linha",
+      "O ponto",
+      "A cor",
+      "O volume"
+    ],
+    "answer": 0,
+    "explanation": "A linha resulta do deslocamento de um ponto no espaço, enquanto o ponto é a menor unidade visual e a cor depende da luz percebida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "Ao misturar, em partes iguais, tinta amarela e tinta azul, obtém-se qual cor?",
+    "options": [
+      "Laranja",
+      "Verde",
+      "Violeta",
+      "Marrom"
+    ],
+    "answer": 1,
+    "explanation": "Amarelo e azul são cores primárias de pigmento e, misturados, geram o verde, que é uma cor secundária.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "No círculo cromático tradicional das cores-pigmento, qual cor é complementar ao verde?",
+    "options": [
+      "Azul",
+      "Amarelo",
+      "Vermelho",
+      "Violeta"
+    ],
+    "answer": 2,
+    "explanation": "As cores complementares ficam opostas no círculo cromático; o oposto do verde é o vermelho.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "Uma composição em que os elementos se distribuem de modo equilibrado em relação a um eixo central é classificada como:",
+    "options": [
+      "Assimétrica",
+      "Abstrata",
+      "Figurativa",
+      "Simétrica"
+    ],
+    "answer": 3,
+    "explanation": "Na simetria, as partes da composição se correspondem em relação a um eixo, criando equilíbrio e espelhamento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "Na pintura renascentista, a técnica que cria a ilusão de profundidade fazendo linhas paralelas convergirem para um ponto de fuga é chamada de:",
+    "options": [
+      "Claro-escuro",
+      "Perspectiva",
+      "Pontilhismo",
+      "Colagem"
+    ],
+    "answer": 1,
+    "explanation": "A perspectiva linear organiza o espaço da imagem por meio de linhas que convergem para um ou mais pontos de fuga.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "Em uma pintura, a textura sugerida pela variação de pinceladas, sem relevo real na tela, é classificada como textura:",
+    "options": [
+      "Tátil, percebida pelo tato",
+      "Sonora, percebida pela audição",
+      "Visual, percebida pela visão",
+      "Térmica, percebida pelo calor"
+    ],
+    "answer": 2,
+    "explanation": "A textura visual é apenas sugerida aos olhos, ao contrário da textura tátil, que pode ser sentida com as mãos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "Na leitura de uma obra de artes visuais, a distinção entre figura e fundo ajuda o observador a:",
+    "options": [
+      "Calcular o valor de mercado da obra",
+      "Identificar o autor pelo tipo de moldura",
+      "Decidir se a obra é antiga ou moderna",
+      "Reconhecer o elemento de destaque e o plano de apoio da composição"
+    ],
+    "answer": 3,
+    "explanation": "A relação figura-fundo organiza a leitura da imagem, separando o elemento principal do plano que o sustenta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "As formas irregulares e livres, inspiradas em elementos da natureza, como nuvens e folhas, são chamadas de formas:",
+    "options": [
+      "Orgânicas",
+      "Geométricas",
+      "Simétricas",
+      "Modulares"
+    ],
+    "answer": 0,
+    "explanation": "Formas orgânicas têm contornos livres e irregulares, enquanto as geométricas seguem padrões matemáticos como círculos e quadrados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-01",
+    "prompt": "A repetição alternada de cores e formas em uma composição visual produz um efeito conhecido como:",
+    "options": [
+      "Perspectiva",
+      "Textura tátil",
+      "Ritmo visual",
+      "Claro-escuro"
+    ],
+    "answer": 2,
+    "explanation": "A repetição e a alternância de elementos criam ritmo visual, guiando o olhar pelo espaço da obra.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-02",
+    "prompt": "O princípio óptico que deu origem à fotografia, no qual a luz atravessa um pequeno orifício e forma uma imagem invertida dentro de uma caixa fechada, é conhecido como:",
+    "options": [
+      "Perspectiva aérea",
+      "Persistência retiniana",
+      "Teoria das cores",
+      "Câmera escura"
+    ],
+    "answer": 3,
+    "explanation": "A câmera escura projeta uma imagem invertida no interior da caixa e foi a base técnica para o desenvolvimento da fotografia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-02",
+    "prompt": "A técnica de animação em que bonecos ou objetos são fotografados quadro a quadro, sendo movidos levemente entre cada foto, chama-se:",
+    "options": [
+      "Stop motion",
+      "Desfoque de movimento",
+      "Time-lapse",
+      "Fotografia documental"
+    ],
+    "answer": 0,
+    "explanation": "No stop motion, a ilusão de movimento nasce da sequência de fotografias estáticas com pequenas alterações de posição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-02",
+    "prompt": "A sensação de movimento no cinema é produzida porque o cérebro mantém por uma fração de segundo a imagem vista anteriormente, fenômeno chamado de:",
+    "options": [
+      "Refração luminosa",
+      "Persistência retiniana",
+      "Reflexão difusa",
+      "Acomodação visual"
+    ],
+    "answer": 1,
+    "explanation": "A persistência retiniana faz o cérebro unir imagens sucessivas, criando a impressão de movimento contínuo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-02",
+    "prompt": "Uma das características que distingue a escultura da pintura é que a escultura:",
+    "options": [
+      "Usa apenas tinta sobre tela",
+      "É sempre plana e sem profundidade",
+      "Dispensa a luz para ser vista",
+      "Ocupa espaço e pode ser observada de vários ângulos"
+    ],
+    "answer": 3,
+    "explanation": "A escultura é tridimensional: tem altura, largura e profundidade, podendo ser vista de diferentes pontos de observação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-02",
+    "prompt": "A produção artística que utiliza o vídeo como suporte e linguagem, muitas vezes exibida em instalações, é chamada de:",
+    "options": [
+      "Videoarte",
+      "Gravura",
+      "Mosaico",
+      "Aquarela"
+    ],
+    "answer": 0,
+    "explanation": "A videoarte usa o vídeo como meio de expressão artística, explorando imagem e som para além do cinema comercial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-02",
+    "prompt": "No cinema e na animação, o roteiro visual formado por uma sequência de desenhos que planejam cada cena é chamado de:",
+    "options": [
+      "Trilha sonora",
+      "Storyboard",
+      "Sinopse",
+      "Montagem"
+    ],
+    "answer": 1,
+    "explanation": "O storyboard organiza visualmente os planos e as ações de cada cena antes das filmagens.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "Rudolf Laban descreveu o movimento a partir de fatores como peso, espaço, tempo e fluência. Na dança, esses fatores servem para:",
+    "options": [
+      "Definir o figurino dos bailarinos",
+      "Medir a altura do palco",
+      "Qualificar e variar a qualidade do movimento",
+      "Escolher o gênero musical da apresentação"
+    ],
+    "answer": 2,
+    "explanation": "Os fatores de Laban permitem analisar e diversificar a qualidade do movimento, tornando a dança mais expressiva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "Na dança, movimentos realizados com o corpo próximo ao chão, como rolar e rastejar, ocorrem no nível:",
+    "options": [
+      "Baixo",
+      "Médio",
+      "Alto",
+      "Diagonal"
+    ],
+    "answer": 0,
+    "explanation": "O nível baixo corresponde aos movimentos próximos ao solo; o médio fica na altura da cintura e o alto, acima da cabeça.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "Quando um dançarino salta e cai com firmeza, imprimindo força e impacto ao movimento, ele está explorando principalmente o fator:",
+    "options": [
+      "Tempo",
+      "Espaço",
+      "Peso",
+      "Fluência"
+    ],
+    "answer": 2,
+    "explanation": "O fator peso trata da força empregada no movimento, do mais firme e pesado ao mais leve e suspenso.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "Um dançarino que alterna movimentos acelerados e desacelerados está trabalhando com qual elemento do movimento?",
+    "options": [
+      "O peso",
+      "O tempo",
+      "O espaço",
+      "A forma"
+    ],
+    "answer": 1,
+    "explanation": "O tempo diz respeito à velocidade e à duração do movimento, podendo ser rápido, lento ou variado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "As danças circulares, em que os participantes se organizam em roda de mãos dadas, são comuns em diversas culturas e têm como característica:",
+    "options": [
+      "O uso obrigatório de sapatos de ponta",
+      "A competição entre duplas",
+      "A presença de um único dançarino no centro",
+      "O sentido coletivo e a integração dos participantes"
+    ],
+    "answer": 3,
+    "explanation": "A roda favorece a participação de todos e reforça o caráter coletivo e comunitário da dança.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "O frevo, dança de passos rápidos e acrobáticos acompanhada por orquestra de metais, é uma manifestação cultural típica de qual estado brasileiro?",
+    "options": [
+      "Bahia",
+      "Pernambuco",
+      "Rio Grande do Sul",
+      "Amazonas"
+    ],
+    "answer": 1,
+    "explanation": "O frevo nasceu em Pernambuco e é uma das marcas do carnaval de Recife e Olinda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-03",
+    "prompt": "Na dança, o espaço imaginário que envolve o corpo do dançarino, delimitado pelo alcance máximo de seus movimentos, é chamado de:",
+    "options": [
+      "Palco italiano",
+      "Eixo vertical",
+      "Coreografia",
+      "Cinesfera"
+    ],
+    "answer": 3,
+    "explanation": "A cinesfera é a esfera pessoal de movimento que acompanha o corpo do dançarino no espaço.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "Na classificação das vozes masculinas, a mais aguda é chamada de:",
+    "options": [
+      "Baixo",
+      "Barítono",
+      "Tenor",
+      "Contralto"
+    ],
+    "answer": 2,
+    "explanation": "Entre as vozes masculinas, o tenor é a mais aguda; o barítono fica no meio e o baixo é a mais grave.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "O violino é classificado, quanto à forma de produção do som, como instrumento de:",
+    "options": [
+      "Corda friccionada",
+      "Sopro de madeira",
+      "Percussão",
+      "Sopro de metal"
+    ],
+    "answer": 0,
+    "explanation": "O som do violino é produzido pela fricção do arco sobre as cordas, por isso ele é um instrumento de corda friccionada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "A qualidade que permite distinguir o som de um piano do som de uma flauta, mesmo quando tocam a mesma nota na mesma altura, é chamada de:",
+    "options": [
+      "Intensidade",
+      "Duração",
+      "Timbre",
+      "Altura"
+    ],
+    "answer": 2,
+    "explanation": "O timbre é a identidade sonora de cada fonte, resultado da combinação de frequências que a caracteriza.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "Nas ondas sonoras, a altura de um som, que o torna mais grave ou mais agudo, está relacionada à:",
+    "options": [
+      "Frequência da vibração",
+      "Amplitude da vibração",
+      "Duração da emissão",
+      "Velocidade do vento"
+    ],
+    "answer": 0,
+    "explanation": "Quanto maior a frequência da vibração, mais agudo é o som; frequências menores produzem sons graves.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "A intensidade de um som, que o torna mais forte ou mais fraco, depende da:",
+    "options": [
+      "Frequência da onda",
+      "Forma da onda",
+      "Duração da nota",
+      "Amplitude da vibração"
+    ],
+    "answer": 3,
+    "explanation": "A amplitude da onda sonora determina a intensidade, ou seja, o volume com que o som é percebido.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "O berimbau, instrumento de origem africana usado na capoeira, produz som pela vibração de:",
+    "options": [
+      "Uma palheta de metal soprada",
+      "Um arame percutido por uma baqueta",
+      "Uma membrana esticada",
+      "Tubos de madeira percutidos"
+    ],
+    "answer": 1,
+    "explanation": "No berimbau, a baqueta percute o arame esticado no arco de madeira, e a cabaça amplifica o som.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-04",
+    "prompt": "Em música, um som com vibrações regulares e altura bem definida é chamado de som musical, enquanto um som com vibrações irregulares é chamado de:",
+    "options": [
+      "Harmônico",
+      "Melódico",
+      "Afinado",
+      "Ruído"
+    ],
+    "answer": 3,
+    "explanation": "O ruído tem vibrações irregulares e sem altura definida, ao contrário do som musical organizado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "Em uma música, a sequência de notas que o ouvinte costuma cantarolar, organizada sucessivamente no tempo, corresponde à:",
+    "options": [
+      "Harmonia",
+      "Melodia",
+      "Timbre",
+      "Andamento"
+    ],
+    "answer": 1,
+    "explanation": "A melodia é a linha de notas tocadas em sequência, que geralmente se sobressai e pode ser cantada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "Quando várias notas soam simultaneamente, formando acordes que sustentam a música, temos o elemento chamado de:",
+    "options": [
+      "Harmonia",
+      "Melodia",
+      "Pulso",
+      "Andamento"
+    ],
+    "answer": 0,
+    "explanation": "A harmonia resulta da combinação de notas simultâneas, que formam acordes e dão sustentação à melodia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "Em um compasso quaternário simples, indicado pela fórmula 4/4, cada compasso contém:",
+    "options": [
+      "Duas pulsações",
+      "Três pulsações",
+      "Quatro pulsações",
+      "Seis pulsações"
+    ],
+    "answer": 2,
+    "explanation": "Na fórmula 4/4, o numerador indica quatro pulsações por compasso e o denominador indica a semínima como unidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "Duas notas separadas por uma oitava têm entre si uma relação em que a frequência da mais aguda é:",
+    "options": [
+      "O dobro da frequência da mais grave",
+      "A metade da frequência da mais grave",
+      "Igual à da mais grave",
+      "O triplo da frequência da mais grave"
+    ],
+    "answer": 0,
+    "explanation": "Uma oitava corresponde à duplicação da frequência, por isso as duas notas soam tão parecidas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "O canto gregoriano, desenvolvido na Idade Média e executado em latim pela Igreja Católica, caracteriza-se por ser:",
+    "options": [
+      "Polifônico e acompanhado por orquestra",
+      "Instrumental e sem voz",
+      "Cantado em língua vernacular com percussão",
+      "Monofônico, com todas as vozes em uma única linha melódica"
+    ],
+    "answer": 3,
+    "explanation": "O canto gregoriano é monofônico: todos cantam a mesma linha melódica, sem acompanhamento instrumental.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "No Renascimento, a música vocal passou a explorar com frequência a polifonia, que é a:",
+    "options": [
+      "Execução de uma só nota por vez",
+      "Ausência de texto cantado",
+      "Combinação de várias linhas melódicas simultâneas",
+      "Repetição de um único acorde"
+    ],
+    "answer": 2,
+    "explanation": "Na polifonia, várias vozes independentes soam ao mesmo tempo, formando um tecido musical mais complexo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "Johann Sebastian Bach, autor de obras como as Suítes para violoncelo, é um dos principais compositores do período:",
+    "options": [
+      "Romântico",
+      "Barroco",
+      "Clássico",
+      "Moderno"
+    ],
+    "answer": 1,
+    "explanation": "Bach é um dos grandes nomes do Barroco, período marcado pelo contraponto e pela ornamentação musical.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "Wolfgang Amadeus Mozart compôs no período Clássico. Uma forma musical muito cultivada nesse período, baseada na apresentação, no desenvolvimento e na reexposição de temas, é a:",
+    "options": [
+      "Fuga",
+      "Forma sonata",
+      "Canção trovadoresca",
+      "Moteto medieval"
+    ],
+    "answer": 1,
+    "explanation": "A forma sonata organiza a música em exposição, desenvolvimento e reexposição, sendo típica do Classicismo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-05",
+    "prompt": "A bossa nova, surgida no Brasil no fim da década de 1950, tem como um de seus principais representantes:",
+    "options": [
+      "Tom Jobim",
+      "Heitor Villa-Lobos",
+      "Luiz Gonzaga",
+      "Carlos Gomes"
+    ],
+    "answer": 0,
+    "explanation": "Tom Jobim foi um dos criadores da bossa nova, ao lado de nomes como João Gilberto e Vinicius de Moraes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "O teatro ocidental tem origem na Grécia antiga, ligado a festas religiosas em honra ao deus:",
+    "options": [
+      "Zeus",
+      "Apolo",
+      "Posêidon",
+      "Dionísio"
+    ],
+    "answer": 3,
+    "explanation": "As celebrações em honra a Dionísio deram origem às representações teatrais gregas, com coro e atores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "Nos teatros gregos ao ar livre, o espaço circular onde o coro atuava e dançava, situado entre a plateia e o edifício da cena, era chamado de:",
+    "options": [
+      "Proscênio",
+      "Camarim",
+      "Orquestra",
+      "Urdimento"
+    ],
+    "answer": 2,
+    "explanation": "Na arquitetura teatral grega, a orquestra era a área circular destinada ao coro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "O modelo de palco fechado por uma moldura, com cortinas e bastidores, em que o público observa a cena de frente, é conhecido como:",
+    "options": [
+      "Palco de arena",
+      "Palco elisabetano",
+      "Palco italiano",
+      "Teatro de rua"
+    ],
+    "answer": 2,
+    "explanation": "O palco italiano separa público e cena por uma abertura frontal, criando a ilusão de um mundo à parte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "No teatro de arena, a principal característica do espaço cênico é que:",
+    "options": [
+      "O público assiste de costas para o palco",
+      "A plateia rodeia a área de atuação",
+      "Os atores atuam atrás de uma tela",
+      "Não existe iluminação"
+    ],
+    "answer": 1,
+    "explanation": "No teatro de arena, o público fica ao redor da cena, criando uma relação próxima e circular com os atores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "O teatro de sombras, em que figuras recortadas projetam silhuetas em uma tela iluminada, é uma tradição originária principalmente da:",
+    "options": [
+      "Ásia",
+      "Escandinávia",
+      "América do Norte",
+      "Oceania"
+    ],
+    "answer": 0,
+    "explanation": "O teatro de sombras tem raízes antigas na Ásia, especialmente na China, na Índia e na Indonésia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "No Brasil colonial, o padre José de Anchieta utilizou o teatro com finalidade catequética, escrevendo peças que:",
+    "options": [
+      "Criticavam a Igreja Católica",
+      "Eram encenadas apenas por atores europeus",
+      "Seguiam o modelo do teatro grego clássico",
+      "Misturavam elementos da cultura indígena e da doutrina cristã"
+    ],
+    "answer": 3,
+    "explanation": "Anchieta combinava trechos em tupi, música e costumes locais com ensinamentos cristãos para catequizar os indígenas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-06",
+    "prompt": "A commedia dell'arte, surgida na Itália no século XVI, é reconhecida pelo uso de:",
+    "options": [
+      "Textos escritos decorados palavra por palavra",
+      "Cenários realistas e efeitos tecnológicos",
+      "Coros gregos e máscaras trágicas",
+      "Personagens tipos e máscaras, com grande liberdade de improvisação"
+    ],
+    "answer": 3,
+    "explanation": "Na commedia dell'arte, atores interpretavam tipos fixos, como Arlequim, usando máscaras e criando as cenas no momento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "No teatro, a improvisação consiste em:",
+    "options": [
+      "Decorar o texto antes da apresentação",
+      "Repetir exatamente os movimentos do diretor",
+      "Criar a cena no momento, sem texto previamente memorizado",
+      "Substituir os atores por bonecos"
+    ],
+    "answer": 2,
+    "explanation": "Improvisar é inventar a ação e as falas durante a cena, a partir de estímulos e propostas do grupo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "Nos jogos de improvisação, a regra de aceitar a proposta do parceiro e acrescentar uma nova informação é conhecida como princípio do:",
+    "options": [
+      "Conflito",
+      "Sim, e",
+      "Corte",
+      "Subtexto"
+    ],
+    "answer": 1,
+    "explanation": "O princípio do sim, e mantém a cena viva: o ator aceita o que foi proposto e acrescenta algo novo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "O Teatro do Oprimido, criado pelo brasileiro Augusto Boal, propõe que o público:",
+    "options": [
+      "Intervenha na cena e proponha soluções para os conflitos apresentados",
+      "Permaneça em silêncio absoluto",
+      "Assista apenas a peças clássicas",
+      "Avalie os atores com notas"
+    ],
+    "answer": 0,
+    "explanation": "No Teatro do Oprimido, o espectador se torna espect-ator, podendo entrar em cena e transformar a situação apresentada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "Na construção de uma cena teatral, o conflito dramático é importante porque:",
+    "options": [
+      "Impulsiona a ação e mantém o interesse do público",
+      "Elimina a necessidade de personagens",
+      "Define apenas o figurino",
+      "Substitui o texto por música"
+    ],
+    "answer": 0,
+    "explanation": "O conflito, seja entre personagens ou entre desejo e obstáculo, move a ação dramática e prende a atenção da plateia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "A educadora Viola Spolin desenvolveu uma abordagem de ensino do teatro baseada em:",
+    "options": [
+      "Leitura de textos teóricos sem prática",
+      "Jogos teatrais que estimulam a improvisação e a criação coletiva",
+      "Concursos de decoração de falas",
+      "Aulas expositivas sobre história do teatro"
+    ],
+    "answer": 1,
+    "explanation": "Viola Spolin criou os jogos teatrais, que usam o foco e a improvisação para desenvolver a expressão do aluno.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "Para construir um personagem no teatro, o ator pode recorrer à caracterização, que envolve:",
+    "options": [
+      "Apenas a memorização das falas",
+      "Somente o estudo da biografia do autor",
+      "Figurino, maquiagem, voz e gestos que compõem a identidade do personagem",
+      "A escolha do local da apresentação"
+    ],
+    "answer": 2,
+    "explanation": "A caracterização reúne recursos visuais e corporais que tornam o personagem reconhecível e coerente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-arte",
+    "topic_slug": "ef-arte-07",
+    "prompt": "Dizer que a ação dramática deve ser mostrada e não apenas narrada significa que, em cena, o ator precisa:",
+    "options": [
+      "Explicar ao público o que acontece",
+      "Ler o roteiro em voz alta",
+      "Resumir a história no início da peça",
+      "Realizar ações concretas que revelem os fatos e as emoções"
+    ],
+    "answer": 3,
+    "explanation": "Mostrar em cena significa transformar a informação em ação visível, em vez de apenas contá-la ao público.",
+    "source": "Banco SESEC 2026"
+  }
+]

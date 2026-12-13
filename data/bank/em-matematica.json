@@ -1,0 +1,511 @@
+[
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-01",
+    "prompt": "Qual dos números a seguir é irracional?",
+    "options": ["√2", "√9", "0,333...", "−7/2"],
+    "answer": 0,
+    "explanation": "√2 tem representação decimal infinita e não periódica; já √9 = 3, 0,333... = 1/3 e −7/2 são racionais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-01",
+    "prompt": "O conjunto {x ∈ ℝ | 2 < x ≤ 5} pode ser representado pelo intervalo:",
+    "options": ["Fechado em 2 e fechado em 5", "Fechado em 2 e aberto em 5", "Aberto em 2 e fechado em 5", "Aberto em 2 e aberto em 5"],
+    "answer": 2,
+    "explanation": "O intervalo é aberto em 2, pois 2 não pertence ao conjunto, e fechado em 5, pois 5 pertence: ]2, 5].",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-02",
+    "prompt": "O número 0,000045 escrito em notação científica é:",
+    "options": ["4,5 × 10⁻⁴", "4,5 × 10⁻⁵", "45 × 10⁻⁴", "0,45 × 10⁻³"],
+    "answer": 1,
+    "explanation": "Deslocando a vírgula cinco casas para a direita, obtém-se 4,5; portanto 0,000045 = 4,5 × 10⁻⁵.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-02",
+    "prompt": "O resultado de (3 × 10⁵) × (2 × 10⁻⁸), em notação científica, é:",
+    "options": ["6 × 10¹³", "6 × 10⁻⁴⁰", "5 × 10⁻³", "6 × 10⁻³"],
+    "answer": 3,
+    "explanation": "Multiplicam-se os coeficientes (3 × 2 = 6) e somam-se os expoentes (5 − 8 = −3), obtendo 6 × 10⁻³.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-03",
+    "prompt": "Uma receita para 4 pessoas usa 300 g de farinha. Mantendo a mesma proporção, quantos gramas serão necessários para 10 pessoas?",
+    "options": ["700 g", "750 g", "800 g", "900 g"],
+    "answer": 1,
+    "explanation": "Cada pessoa consome 300 ÷ 4 = 75 g; para 10 pessoas, são necessários 10 × 75 = 750 g.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-03",
+    "prompt": "Um carro percorre 120 km em 1,5 hora. Qual é a sua velocidade média, em km/h?",
+    "options": ["80 km/h", "60 km/h", "72 km/h", "90 km/h"],
+    "answer": 0,
+    "explanation": "A velocidade média é a razão entre a distância e o tempo: 120 ÷ 1,5 = 80 km/h.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-04",
+    "prompt": "Uma blusa custa R$ 250,00 e está sendo vendida com 12% de desconto. Qual é o preço final?",
+    "options": ["R$ 200,00", "R$ 210,00", "R$ 230,00", "R$ 220,00"],
+    "answer": 3,
+    "explanation": "O desconto é 12% de 250 = 30 reais; assim, o preço final é 250 − 30 = 220 reais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-04",
+    "prompt": "Um capital de R$ 2.000,00 é aplicado a juros simples de 3% ao mês durante 5 meses. Qual é o montante ao final do período?",
+    "options": ["R$ 2.150,00", "R$ 2.200,00", "R$ 2.300,00", "R$ 2.400,00"],
+    "answer": 2,
+    "explanation": "Juros: J = 2.000 × 0,03 × 5 = 300 reais. O montante é 2.000 + 300 = 2.300 reais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-05",
+    "prompt": "Se A = {1, 2} e B = {a, b, c}, quantos elementos tem o produto cartesiano A × B?",
+    "options": ["5", "8", "6", "9"],
+    "answer": 2,
+    "explanation": "O número de pares ordenados é o produto das quantidades de elementos: 2 × 3 = 6.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-05",
+    "prompt": "Qual dos conjuntos de pares ordenados representa uma função de A = {1, 2, 3} em B = {2, 3, 4}?",
+    "options": [
+      "{(1, 2), (1, 3), (2, 4)}",
+      "{(1, 2), (2, 2), (2, 3)}",
+      "{(1, 2), (3, 4)}",
+      "{(1, 2), (2, 3), (3, 4)}"
+    ],
+    "answer": 3,
+    "explanation": "Apenas nesse conjunto cada elemento de A aparece uma única vez, associado a uma única imagem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-06",
+    "prompt": "Dada a função f(x) = 3x − 4, qual é o valor de f(5)?",
+    "options": ["11", "15", "19", "7"],
+    "answer": 0,
+    "explanation": "Substituindo x por 5: f(5) = 3 × 5 − 4 = 15 − 4 = 11.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-06",
+    "prompt": "Qual é o zero (raiz) da função f(x) = −2x + 8?",
+    "options": ["Quatro negativo", "Quatro", "Dois", "Oito"],
+    "answer": 1,
+    "explanation": "Fazendo −2x + 8 = 0, vem 2x = 8 e, portanto, x = 4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-07",
+    "prompt": "As raízes da equação x² − 5x + 6 = 0 são:",
+    "options": ["1 e 6", "Menos 2 e menos 3", "0 e 5", "2 e 3"],
+    "answer": 3,
+    "explanation": "A soma das raízes é 5 e o produto é 6, o que corresponde às raízes 2 e 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-07",
+    "prompt": "O valor mínimo da função f(x) = x² − 4x + 1 é:",
+    "options": ["Menos 3", "1", "2", "3"],
+    "answer": 0,
+    "explanation": "O vértice tem yv = 2² − 4·2 + 1 = −3; como a concavidade é para cima, esse é o valor mínimo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-08",
+    "prompt": "Se 2^(x + 1) = 32, então x é igual a:",
+    "options": ["3", "5", "4", "6"],
+    "answer": 2,
+    "explanation": "Como 32 = 2⁵, tem-se x + 1 = 5, portanto x = 4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-08",
+    "prompt": "Uma cultura de bactérias dobra a cada hora. Iniciando com 500 bactérias, quantas haverá após 4 horas?",
+    "options": ["8.000", "4.000", "2.000", "16.000"],
+    "answer": 0,
+    "explanation": "Após 4 horas, o número é 500 × 2⁴ = 500 × 16 = 8.000 bactérias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-09",
+    "prompt": "O valor de log₃ 81 é:",
+    "options": ["3", "9", "4", "27"],
+    "answer": 2,
+    "explanation": "Como 3⁴ = 81, o logaritmo de 81 na base 3 é igual a 4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-09",
+    "prompt": "O valor de log 1000, no logaritmo decimal, é:",
+    "options": ["3", "2", "4", "10"],
+    "answer": 0,
+    "explanation": "Como 10³ = 1000, tem-se log 1000 = 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-10",
+    "prompt": "Em uma progressão aritmética com a₁ = 3 e razão 4, qual é o décimo termo?",
+    "options": ["35", "36", "40", "39"],
+    "answer": 3,
+    "explanation": "Pela fórmula do termo geral: a₁₀ = a₁ + 9d = 3 + 9 × 4 = 39.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-10",
+    "prompt": "Qual é a soma dos 20 primeiros termos da progressão aritmética (1, 3, 5, 7, ...)?",
+    "options": ["380", "400", "420", "441"],
+    "answer": 1,
+    "explanation": "O vigésimo termo é 39; a soma é (1 + 39) × 20 ÷ 2 = 400.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-11",
+    "prompt": "Em uma progressão geométrica com a₁ = 2 e razão 3, qual é o quinto termo?",
+    "options": ["162", "54", "108", "486"],
+    "answer": 0,
+    "explanation": "a₅ = a₁ · q⁴ = 2 × 3⁴ = 2 × 81 = 162.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-11",
+    "prompt": "A soma infinita 1 + 1/2 + 1/4 + 1/8 + ... é igual a:",
+    "options": ["1,5", "2,5", "3", "2"],
+    "answer": 3,
+    "explanation": "É uma PG infinita com a₁ = 1 e q = 1/2; sua soma é 1/(1 − 1/2) = 2.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-12",
+    "prompt": "Se a matriz A é de ordem 2 × 3 e a matriz B é de ordem 3 × 4, a matriz produto AB tem ordem:",
+    "options": ["3 × 3", "3 × 4", "2 × 4", "2 × 3"],
+    "answer": 2,
+    "explanation": "O produto é possível porque as colunas de A (3) igualam as linhas de B (3), e a ordem resultante é 2 × 4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-12",
+    "prompt": "Sendo A = [[1, 2], [3, 4]] e B = [[5, 6], [7, 8]], o elemento da segunda linha e primeira coluna de A + B é:",
+    "options": ["8", "10", "12", "14"],
+    "answer": 1,
+    "explanation": "Na soma de matrizes somam-se os elementos correspondentes: 3 + 7 = 10.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-13",
+    "prompt": "O determinante da matriz [[3, 2], [1, 4]] é:",
+    "options": ["8", "10", "12", "14"],
+    "answer": 1,
+    "explanation": "Para uma matriz de ordem 2, det = 3 × 4 − 2 × 1 = 12 − 2 = 10.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-13",
+    "prompt": "O determinante da matriz triangular [[2, 5, 1], [0, 3, 4], [0, 0, 5]] é:",
+    "options": ["15", "12", "30", "60"],
+    "answer": 2,
+    "explanation": "Em uma matriz triangular, o determinante é o produto dos elementos da diagonal principal: 2 × 3 × 5 = 30.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-14",
+    "prompt": "Quantos anagramas tem a palavra LIVRO, formada por cinco letras distintas?",
+    "options": ["120", "24", "60", "720"],
+    "answer": 0,
+    "explanation": "São permutações de 5 letras distintas: 5! = 5 × 4 × 3 × 2 × 1 = 120.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-14",
+    "prompt": "De quantas maneiras diferentes podem ser escolhidos 2 alunos entre 5 para formar uma dupla?",
+    "options": ["20", "25", "32", "10"],
+    "answer": 3,
+    "explanation": "Como a ordem não importa, usa-se combinação: C(5, 2) = 5!/(2! · 3!) = 10.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-15",
+    "prompt": "Ao lançar um dado comum de seis faces, qual é a probabilidade de sair um número par?",
+    "options": ["1/6", "1/3", "2/3", "1/2"],
+    "answer": 3,
+    "explanation": "Há 3 resultados pares (2, 4 e 6) entre 6 possíveis, então a probabilidade é 3/6 = 1/2.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-15",
+    "prompt": "Ao lançar duas moedas honestas, qual é a probabilidade de sair cara nas duas?",
+    "options": ["1/4", "1/2", "1/3", "3/4"],
+    "answer": 0,
+    "explanation": "Os casos possíveis são CC, CK, KC e KK; apenas um favorece, logo a probabilidade é 1/4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-16",
+    "prompt": "Em um triângulo retângulo, os catetos medem 3 cm e 4 cm. Qual é o seno do ângulo oposto ao cateto de 3 cm?",
+    "options": ["3/4", "3/5", "4/5", "5/3"],
+    "answer": 1,
+    "explanation": "A hipotenusa mede 5 cm; o seno é a razão entre o cateto oposto e a hipotenusa: 3/5.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-16",
+    "prompt": "Em um triângulo retângulo, a hipotenusa mede 10 cm e um dos ângulos agudos mede 30°. Qual é a medida do cateto oposto a esse ângulo?",
+    "options": ["5√3 cm", "10√3 cm", "5 cm", "10 cm"],
+    "answer": 2,
+    "explanation": "O cateto oposto ao ângulo de 30° é metade da hipotenusa: 10 ÷ 2 = 5 cm.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-17",
+    "prompt": "O valor de sen 30° é:",
+    "options": ["√3/2", "1/2", "√2/2", "1"],
+    "answer": 1,
+    "explanation": "O seno de 30° é 1/2, valor notável do círculo trigonométrico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-17",
+    "prompt": "O valor de cos 180° é:",
+    "options": ["0", "1", "1/2", "Menos 1"],
+    "answer": 3,
+    "explanation": "No círculo trigonométrico, 180° corresponde ao ponto (−1, 0), portanto cos 180° = −1.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-18",
+    "prompt": "Para todo arco x, a expressão sen²x + cos²x é igual a:",
+    "options": ["1", "0", "2", "sen 2x"],
+    "answer": 0,
+    "explanation": "Essa é a relação fundamental da trigonometria: sen²x + cos²x = 1.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-18",
+    "prompt": "O período da função f(x) = sen x é:",
+    "options": ["0,5π rad", "π rad", "2π rad", "4π rad"],
+    "answer": 2,
+    "explanation": "A função seno completa um ciclo a cada 2π radianos, portanto seu período é 2π.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-19",
+    "prompt": "Em um triângulo retângulo, a altura relativa à hipotenusa determina sobre ela projeções de 4 cm e 9 cm. Qual é a medida dessa altura?",
+    "options": ["6 cm", "5 cm", "4 cm", "7 cm"],
+    "answer": 0,
+    "explanation": "Pela relação h² = m · n, tem-se h² = 4 × 9 = 36, logo h = 6 cm.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-19",
+    "prompt": "Duas cordas de uma circunferência se cruzam. Os segmentos de uma delas medem 3 cm e 4 cm, e um segmento da outra mede 2 cm. Quanto mede o outro segmento?",
+    "options": ["5 cm", "8 cm", "6 cm", "12 cm"],
+    "answer": 2,
+    "explanation": "Pela relação entre segmentos de cordas: 3 × 4 = 2 × x, então x = 12 ÷ 2 = 6 cm.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-20",
+    "prompt": "Um triângulo tem base de 10 cm e altura de 6 cm. Qual é a sua área?",
+    "options": ["15 cm²", "60 cm²", "16 cm²", "30 cm²"],
+    "answer": 3,
+    "explanation": "A área do triângulo é base × altura ÷ 2 = 10 × 6 ÷ 2 = 30 cm².",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-20",
+    "prompt": "Qual é a área de um círculo de raio 5 cm?",
+    "options": ["10π cm²", "25π cm²", "50π cm²", "5π cm²"],
+    "answer": 1,
+    "explanation": "A área do círculo é πr² = π × 5² = 25π cm².",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-21",
+    "prompt": "Qual é o volume de um cilindro com raio da base 3 cm e altura 5 cm?",
+    "options": ["15π cm³", "30π cm³", "90π cm³", "45π cm³"],
+    "answer": 3,
+    "explanation": "O volume do cilindro é V = πr²h = π × 3² × 5 = 45π cm³.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-21",
+    "prompt": "Uma pirâmide tem base de área 36 cm² e altura 5 cm. Qual é o seu volume?",
+    "options": ["30 cm³", "60 cm³", "120 cm³", "180 cm³"],
+    "answer": 1,
+    "explanation": "O volume da pirâmide é um terço do produto da área da base pela altura: (36 × 5) ÷ 3 = 60 cm³.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-22",
+    "prompt": "Qual é a distância entre os pontos (1, 2) e (4, 6)?",
+    "options": ["5", "3", "4", "7"],
+    "answer": 0,
+    "explanation": "d = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-22",
+    "prompt": "Qual é a distância do ponto (5, 12) à origem (0, 0)?",
+    "options": ["12", "17", "13", "25"],
+    "answer": 2,
+    "explanation": "d = √(5² + 12²) = √(25 + 144) = √169 = 13.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-23",
+    "prompt": "O ponto médio do segmento que une (2, 4) e (6, 10) é:",
+    "options": ["(8, 14)", "(3, 5)", "(4, 7)", "(4, 6)"],
+    "answer": 2,
+    "explanation": "O ponto médio é ((2 + 6)/2, (4 + 10)/2) = (4, 7).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-23",
+    "prompt": "A equação da reta que passa por (0, 3) e tem coeficiente angular 2 é:",
+    "options": ["y = 2x mais 3", "y = 3x mais 2", "y = 2x menos 3", "y = menos 2x mais 3"],
+    "answer": 0,
+    "explanation": "Na forma y = ax + b, tem-se a = 2 e b = 3, que é a ordenada do ponto em que x = 0: y = 2x + 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-24",
+    "prompt": "Uma reta paralela à reta de equação y = 3x + 1 tem coeficiente angular igual a:",
+    "options": ["Menos 3", "3", "1/3", "Menos 1/3"],
+    "answer": 1,
+    "explanation": "Retas paralelas têm o mesmo coeficiente angular; como o da reta dada é 3, a paralela também tem 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-24",
+    "prompt": "O coeficiente angular de uma reta perpendicular à reta de coeficiente angular 2 é:",
+    "options": ["2", "Menos 2", "1/2", "Menos 1/2"],
+    "answer": 3,
+    "explanation": "O produto dos coeficientes angulares de retas perpendiculares é −1; logo o coeficiente procurado é −1/2.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-25",
+    "prompt": "Em uma turma, as notas 5, 6, 7, 8 e 9 aparecem, respectivamente, 2, 5, 8, 3 e 2 vezes. Quantos alunos há na turma?",
+    "options": ["20", "18", "22", "25"],
+    "answer": 0,
+    "explanation": "Somando as frequências de cada nota: 2 + 5 + 8 + 3 + 2 = 20 alunos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-25",
+    "prompt": "Um gráfico de barras registra as vendas mensais de uma loja: janeiro 120, fevereiro 150, março 90 e abril 140 unidades. Em qual mês as vendas foram maiores?",
+    "options": ["Janeiro", "Fevereiro", "Março", "Abril"],
+    "answer": 1,
+    "explanation": "Comparando os valores apresentados, fevereiro teve a maior venda: 150 unidades.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-26",
+    "prompt": "Qual é a média aritmética dos números 4, 6, 8, 10 e 12?",
+    "options": ["7", "9", "10", "8"],
+    "answer": 3,
+    "explanation": "A soma é 40 e há 5 números; a média é 40 ÷ 5 = 8.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-26",
+    "prompt": "Qual é a mediana do conjunto de dados 3, 7, 2, 9, 5?",
+    "options": ["3", "7", "5", "9"],
+    "answer": 2,
+    "explanation": "Ordenando os dados: 2, 3, 5, 7, 9; o valor central é 5.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-26",
+    "prompt": "Qual é a moda do conjunto de dados 2, 3, 3, 5, 7, 3?",
+    "options": ["2", "5", "3", "7"],
+    "answer": 2,
+    "explanation": "O valor 3 aparece três vezes, mais do que qualquer outro, e por isso é a moda.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-04",
+    "prompt": "Um produto passou de R$ 80,00 para R$ 100,00. Qual foi o percentual de aumento?",
+    "options": ["20%", "80%", "30%", "25%"],
+    "answer": 3,
+    "explanation": "O aumento foi de 20 reais sobre o preço inicial de 80: 20 ÷ 80 = 0,25 = 25%.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-06",
+    "prompt": "Uma função do 1º grau satisfaz f(1) = 5 e f(3) = 11. Qual é o valor de f(4)?",
+    "options": ["12", "14", "13", "15"],
+    "answer": 1,
+    "explanation": "O coeficiente angular é (11 − 5)/(3 − 1) = 3; com f(x) = 3x + 2, tem-se f(4) = 14.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-matematica",
+    "topic_slug": "em-matematica-15",
+    "prompt": "Uma urna contém 3 bolas vermelhas e 2 bolas azuis. Retirando uma bola ao acaso, qual é a probabilidade de ela ser vermelha?",
+    "options": ["3/5", "2/5", "1/2", "3/2"],
+    "answer": 0,
+    "explanation": "São 5 bolas no total, das quais 3 são vermelhas; logo a probabilidade é 3/5.",
+    "source": "Banco SESEC 2026"
+  }
+]

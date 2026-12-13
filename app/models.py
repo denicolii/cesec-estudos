@@ -31,6 +31,7 @@ class User(Base):
     progress = relationship("TopicProgress", back_populates="user", cascade="all, delete-orphan")
     attempts = relationship("QuestionAttempt", back_populates="user", cascade="all, delete-orphan")
     days = relationship("StudyDay", back_populates="user", cascade="all, delete-orphan")
+    reviews = relationship("QuestionReview", back_populates="user", cascade="all, delete-orphan")
 
 
 class TopicProgress(Base):
@@ -64,6 +65,7 @@ class Question(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
 
     attempts = relationship("QuestionAttempt", back_populates="question")
+    reviews = relationship("QuestionReview", back_populates="question", cascade="all, delete-orphan")
 
 
 class QuestionAttempt(Base):
@@ -79,6 +81,19 @@ class QuestionAttempt(Base):
 
     user = relationship("User", back_populates="attempts")
     question = relationship("Question", back_populates="attempts")
+
+
+class QuestionReview(Base):
+    __tablename__ = "question_reviews"
+    __table_args__ = (UniqueConstraint("user_id", "question_id", name="uq_user_question_review"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True, nullable=False)
+    question_id: Mapped[int] = mapped_column(ForeignKey("questions.id"), index=True, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+
+    user = relationship("User", back_populates="reviews")
+    question = relationship("Question", back_populates="reviews")
 
 
 class StudyDay(Base):

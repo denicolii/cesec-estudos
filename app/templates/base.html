@@ -21,6 +21,7 @@
       <nav class="desktop-nav" aria-label="Navegação principal">
         <a href="/dashboard" class="{{ 'is-active' if page == 'dashboard' else '' }}">Estudar</a>
         <a href="/simulado" class="{{ 'is-active' if page == 'simulado' else '' }}">Simulados</a>
+        <a href="/revisar" class="{{ 'is-active' if page == 'revisar' else '' }}">Revisão</a>
         <a href="/perfil" class="{{ 'is-active' if page == 'perfil' else '' }}">Meu perfil</a>
       </nav>
       <div class="topbar-user">
@@ -47,6 +48,10 @@
     <a href="/simulado" class="{{ 'is-active' if page == 'simulado' else '' }}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
       <span>Simulados</span>
+    </a>
+    <a href="/revisar" class="{{ 'is-active' if page == 'revisar' else '' }}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+      <span>Revisão</span>
     </a>
     <a href="/perfil" class="{{ 'is-active' if page == 'perfil' else '' }}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>

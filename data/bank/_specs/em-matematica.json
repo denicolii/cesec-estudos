@@ -1,0 +1,142 @@
+{
+  "subject_slug": "em-matematica",
+  "subject_name": "Matemática",
+  "track_slug": "em",
+  "track_name": "Ensino Médio",
+  "area_name": "Matemática",
+  "level": "Ensino Médio",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "em-matematica-01",
+      "name": "Conjuntos numéricos: N, Z, Q, I e R; intervalos"
+    },
+    {
+      "slug": "em-matematica-02",
+      "name": "Potências de dez e notação científica"
+    },
+    {
+      "slug": "em-matematica-03",
+      "name": "Razão, proporção e regra de três"
+    },
+    {
+      "slug": "em-matematica-04",
+      "name": "Porcentagem e juros simples"
+    },
+    {
+      "slug": "em-matematica-05",
+      "name": "Produto cartesiano e noção de função"
+    },
+    {
+      "slug": "em-matematica-06",
+      "name": "Função do 1º grau"
+    },
+    {
+      "slug": "em-matematica-07",
+      "name": "Função do 2º grau"
+    },
+    {
+      "slug": "em-matematica-08",
+      "name": "Função exponencial"
+    },
+    {
+      "slug": "em-matematica-09",
+      "name": "Logaritmos"
+    },
+    {
+      "slug": "em-matematica-10",
+      "name": "Progressão aritmética (PA)"
+    },
+    {
+      "slug": "em-matematica-11",
+      "name": "Progressão geométrica (PG)"
+    },
+    {
+      "slug": "em-matematica-12",
+      "name": "Matrizes"
+    },
+    {
+      "slug": "em-matematica-13",
+      "name": "Determinantes de 1ª, 2ª e 3ª ordem"
+    },
+    {
+      "slug": "em-matematica-14",
+      "name": "Análise combinatória"
+    },
+    {
+      "slug": "em-matematica-15",
+      "name": "Probabilidade"
+    },
+    {
+      "slug": "em-matematica-16",
+      "name": "Trigonometria no triângulo retângulo"
+    },
+    {
+      "slug": "em-matematica-17",
+      "name": "Círculo trigonométrico"
+    },
+    {
+      "slug": "em-matematica-18",
+      "name": "Funções e relações trigonométricas"
+    },
+    {
+      "slug": "em-matematica-19",
+      "name": "Relações métricas no triângulo e na circunferência"
+    },
+    {
+      "slug": "em-matematica-20",
+      "name": "Áreas de figuras planas"
+    },
+    {
+      "slug": "em-matematica-21",
+      "name": "Volumes: prisma, pirâmide, cilindro e cone"
+    },
+    {
+      "slug": "em-matematica-22",
+      "name": "Plano cartesiano e distância entre pontos"
+    },
+    {
+      "slug": "em-matematica-23",
+      "name": "Ponto médio e equação da reta"
+    },
+    {
+      "slug": "em-matematica-24",
+      "name": "Paralelismo, perpendicularismo e distância ponto-reta"
+    },
+    {
+      "slug": "em-matematica-25",
+      "name": "Estatística: tabelas e gráficos"
+    },
+    {
+      "slug": "em-matematica-26",
+      "name": "Médias, mediana e moda"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/em-matematica.json"
+}

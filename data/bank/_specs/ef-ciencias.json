@@ -1,0 +1,114 @@
+{
+  "subject_slug": "ef-ciencias",
+  "subject_name": "Ciências",
+  "track_slug": "ef",
+  "track_name": "Ensino Fundamental",
+  "area_name": "Ciências da Natureza",
+  "level": "Ensino Fundamental",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "ef-ciencias-01",
+      "name": "Ar: composição, estados físicos e poluição"
+    },
+    {
+      "slug": "ef-ciencias-02",
+      "name": "Água: propriedades, estados e preservação"
+    },
+    {
+      "slug": "ef-ciencias-03",
+      "name": "Solo: composição, poluição e conservação"
+    },
+    {
+      "slug": "ef-ciencias-04",
+      "name": "Classificação dos seres vivos"
+    },
+    {
+      "slug": "ef-ciencias-05",
+      "name": "Botânica básica: raiz, caule, folha e flor"
+    },
+    {
+      "slug": "ef-ciencias-06",
+      "name": "Invertebrados e verminoses / Aedes aegypti"
+    },
+    {
+      "slug": "ef-ciencias-07",
+      "name": "Vertebrados"
+    },
+    {
+      "slug": "ef-ciencias-08",
+      "name": "Ecologia: fatores bióticos e abióticos"
+    },
+    {
+      "slug": "ef-ciencias-09",
+      "name": "Cadeia alimentar e relações ecológicas"
+    },
+    {
+      "slug": "ef-ciencias-10",
+      "name": "Corpo humano: células e tecidos"
+    },
+    {
+      "slug": "ef-ciencias-11",
+      "name": "Sistemas digestório e respiratório"
+    },
+    {
+      "slug": "ef-ciencias-12",
+      "name": "Sistema circulatório e urinário"
+    },
+    {
+      "slug": "ef-ciencias-13",
+      "name": "Sistema endócrino e sensorial"
+    },
+    {
+      "slug": "ef-ciencias-14",
+      "name": "Sistema reprodutor e locomotor"
+    },
+    {
+      "slug": "ef-ciencias-15",
+      "name": "Higiene, saúde e doenças"
+    },
+    {
+      "slug": "ef-ciencias-16",
+      "name": "Matéria e energia: átomo e tabela periódica"
+    },
+    {
+      "slug": "ef-ciencias-17",
+      "name": "Substâncias simples e compostas"
+    },
+    {
+      "slug": "ef-ciencias-18",
+      "name": "Meio ambiente: queimadas, desmatamento e reciclagem"
+    },
+    {
+      "slug": "ef-ciencias-19",
+      "name": "Camada de ozônio e efeito estufa"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/ef-ciencias.json"
+}

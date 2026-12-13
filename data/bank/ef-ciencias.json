@@ -1,0 +1,470 @@
+[
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-01",
+    "prompt": "Qual gás está presente em cerca de 21% do ar atmosférico e é essencial para a respiração da maioria dos seres vivos?",
+    "options": ["Gás carbônico", "Nitrogênio", "Hidrogênio", "Oxigênio"],
+    "answer": 3,
+    "explanation": "O oxigênio ocupa cerca de 21% do ar e é utilizado na respiração da maioria dos seres vivos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-01",
+    "prompt": "Cerca de 78% do ar atmosférico é formado por qual gás?",
+    "options": ["Nitrogênio", "Oxigênio", "Gás carbônico", "Ozônio"],
+    "answer": 0,
+    "explanation": "O nitrogênio é o gás mais abundante na atmosfera, correspondendo a cerca de 78% do ar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-01",
+    "prompt": "Nas grandes cidades, a queima de combustíveis por veículos e indústrias lança no ar poluentes como o monóxido de carbono. Esse processo é uma causa de:",
+    "options": ["purificação do ar", "aumento do oxigênio", "poluição atmosférica", "formação de chuvas"],
+    "answer": 2,
+    "explanation": "A queima de combustíveis fósseis libera monóxido de carbono e outros gases que poluem o ar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-02",
+    "prompt": "Ao nível do mar, a água líquida entra em ebulição a qual temperatura?",
+    "options": ["0 °C", "50 °C", "100 °C", "150 °C"],
+    "answer": 2,
+    "explanation": "Ao nível do mar, a água ferve a 100 °C; em altitudes maiores essa temperatura diminui.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-02",
+    "prompt": "Quando o vapor de água do ar esfria e se transforma em pequenas gotículas, formando a neblina, ocorre a:",
+    "options": ["fusão", "sublimação", "solidificação", "condensação"],
+    "answer": 3,
+    "explanation": "Na condensação, o vapor de água esfria e passa para o estado líquido, formando gotículas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-02",
+    "prompt": "Qual atitude do dia a dia ajuda a evitar o desperdício de água potável?",
+    "options": ["Fechar a torneira ao escovar os dentes", "Lavar a calçada com mangueira aberta", "Tomar banhos muito longos", "Deixar vazamentos sem conserto"],
+    "answer": 0,
+    "explanation": "Fechar a torneira evita gasto desnecessário; as outras atitudes aumentam o desperdício de água.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-03",
+    "prompt": "A parte do solo formada pela decomposição de restos de plantas e animais, rica em nutrientes, é chamada de:",
+    "options": ["areia", "argila", "húmus", "cascalho"],
+    "answer": 2,
+    "explanation": "O húmus resulta da decomposição de restos de seres vivos e deixa o solo fértil.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-03",
+    "prompt": "Em terrenos inclinados, qual prática agrícola reduz a perda de solo pela água da chuva?",
+    "options": ["Plantio em curvas de nível", "Queimada da vegetação", "Retirada de toda a cobertura vegetal", "Revolvimento do solo sem proteção"],
+    "answer": 0,
+    "explanation": "As curvas de nível diminuem a velocidade da enxurrada e reduzem a perda de solo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-03",
+    "prompt": "Qual partícula do solo é muito fina e tem grande capacidade de reter água e nutrientes?",
+    "options": ["Cascalho", "Argila", "Areia grossa", "Seixos"],
+    "answer": 1,
+    "explanation": "A argila é formada por partículas muito finas, que retêm mais água e nutrientes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-04",
+    "prompt": "Na classificação biológica proposta por Lineu, qual é o nível mais abrangente, que reúne o maior número de seres vivos?",
+    "options": ["Filo", "Classe", "Espécie", "Reino"],
+    "answer": 3,
+    "explanation": "O reino é o nível taxonômico mais amplo e a espécie é o mais restrito.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-04",
+    "prompt": "O nome científico Homo sapiens é escrito em latim e é composto por duas palavras que indicam, respectivamente:",
+    "options": ["reino e filo", "gênero e espécie", "classe e ordem", "família e gênero"],
+    "answer": 1,
+    "explanation": "O primeiro termo indica o gênero e o segundo, a espécie; por isso Homo sapiens é o nome do ser humano.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-05",
+    "prompt": "Qual estrutura da planta absorve água e sais minerais do solo?",
+    "options": ["Folha", "Flor", "Raiz", "Semente"],
+    "answer": 2,
+    "explanation": "A raiz fixa a planta ao solo e absorve a água e os sais minerais de que ela precisa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-05",
+    "prompt": "A fotossíntese, processo que produz açúcar a partir de luz, água e gás carbônico, ocorre principalmente:",
+    "options": ["nas raízes", "nas flores", "nas folhas", "nas sementes"],
+    "answer": 2,
+    "explanation": "As folhas concentram clorofila e realizam a maior parte da fotossíntese.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-05",
+    "prompt": "Qual é a principal função da flor em uma planta com flores?",
+    "options": ["Reprodução", "Absorção de água", "Transporte de seiva", "Fixação ao solo"],
+    "answer": 0,
+    "explanation": "A flor contém os órgãos reprodutores e origina os frutos e as sementes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-06",
+    "prompt": "O mosquito Aedes aegypti é o principal transmissor de quais doenças?",
+    "options": ["Dengue, zika e chikungunya", "Sarampo, caxumba e rubéola", "Cólera, tifo e leptospirose", "Tuberculose, gripe e pneumonia"],
+    "answer": 0,
+    "explanation": "O Aedes aegypti transmite dengue, zika, chikungunya e febre amarela urbana.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-06",
+    "prompt": "Qual medida é a mais eficaz para combater a reprodução do Aedes aegypti?",
+    "options": ["Eliminar recipientes com água parada", "Borrifar perfume nos ambientes", "Fechar as janelas durante o dia", "Regar as plantas ao meio-dia"],
+    "answer": 0,
+    "explanation": "Sem água parada, o mosquito não encontra local para depositar os ovos e se reproduzir.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-06",
+    "prompt": "A esquistossomose é uma verminose contraída principalmente pelo:",
+    "options": ["consumo de carne malcozida", "contato da pele com água doce contaminada por larvas", "contato com o ar poluído", "consumo de frutas lavadas"],
+    "answer": 1,
+    "explanation": "As larvas do verme causador penetram na pele durante o contato com água doce contaminada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-07",
+    "prompt": "Qual característica é típica dos mamíferos?",
+    "options": ["Pele coberta por escamas", "Respiração por brânquias", "Corpo coberto por penas", "Presença de glândulas mamárias"],
+    "answer": 3,
+    "explanation": "As glândulas mamárias são exclusivas dos mamíferos, que amamentam seus filhotes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-07",
+    "prompt": "Rãs, sapos e pererecas pertencem a qual grupo de vertebrados?",
+    "options": ["Répteis", "Peixes", "Anfíbios", "Aves"],
+    "answer": 2,
+    "explanation": "Rãs, sapos e pererecas são anfíbios: vivem parte da vida na água e parte na terra.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-07",
+    "prompt": "Os peixes retiram o oxigênio dissolvido na água por meio de qual estrutura?",
+    "options": ["Pulmões", "Brânquias", "Pele seca", "Bexiga natatória"],
+    "answer": 1,
+    "explanation": "As brânquias retiram o oxigênio dissolvido na água e eliminam o gás carbônico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-08",
+    "prompt": "A luz, a temperatura e a umidade de um ambiente são exemplos de fatores:",
+    "options": ["bióticos", "abióticos", "sociais", "artificiais"],
+    "answer": 1,
+    "explanation": "Fatores abióticos são os componentes não vivos do ambiente, como luz, temperatura e umidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-08",
+    "prompt": "O conjunto formado pelos seres vivos de uma região e pelo ambiente físico em que vivem é chamado de:",
+    "options": ["população", "espécie", "ecossistema", "habitat"],
+    "answer": 2,
+    "explanation": "O ecossistema reúne a comunidade de seres vivos e o ambiente físico em que ela vive.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-09",
+    "prompt": "Em uma cadeia alimentar, as plantas verdes ocupam qual posição?",
+    "options": ["Consumidores primários", "Consumidores secundários", "Decompositores", "Produtores"],
+    "answer": 3,
+    "explanation": "As plantas produzem seu próprio alimento pela fotossíntese e iniciam a cadeia alimentar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-09",
+    "prompt": "Na cadeia alimentar planta → gafanhoto → sapo → cobra, o sapo é classificado como:",
+    "options": ["produtor", "consumidor primário", "consumidor secundário", "decompositor"],
+    "answer": 2,
+    "explanation": "O sapo come o gafanhoto, que é consumidor primário, e por isso é consumidor secundário.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-09",
+    "prompt": "A associação entre abelhas e flores, em que ambos se beneficiam, é um exemplo de:",
+    "options": ["parasitismo", "mutualismo", "competição", "predatismo"],
+    "answer": 1,
+    "explanation": "No mutualismo, as duas espécies envolvidas obtêm benefícios, como as abelhas e as flores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-10",
+    "prompt": "Qual é a menor unidade estrutural e funcional dos seres vivos?",
+    "options": ["Célula", "Tecido", "Órgão", "Sistema"],
+    "answer": 0,
+    "explanation": "A célula é a menor unidade capaz de realizar as funções vitais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-10",
+    "prompt": "Qual estrutura da célula contém o material genético e controla suas atividades?",
+    "options": ["Membrana plasmática", "Núcleo", "Citoplasma", "Vacúolo"],
+    "answer": 1,
+    "explanation": "O núcleo guarda o material genético e coordena as atividades da célula.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-10",
+    "prompt": "O tecido que reveste e protege o corpo, como a pele, é chamado de tecido:",
+    "options": ["muscular", "nervoso", "epitelial", "ósseo"],
+    "answer": 2,
+    "explanation": "O tecido epitelial reveste e protege as superfícies do corpo, como a pele.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-11",
+    "prompt": "Em qual órgão do sistema digestório ocorre a maior parte da absorção de nutrientes?",
+    "options": ["Estômago", "Esôfago", "Intestino grosso", "Intestino delgado"],
+    "answer": 3,
+    "explanation": "A maior parte dos nutrientes é absorvida no intestino delgado, depois da digestão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-11",
+    "prompt": "As vilosidades existentes na parede do intestino delgado têm a função de:",
+    "options": ["aumentar a superfície de absorção de nutrientes", "produzir a bile", "triturar os alimentos", "armazenar a urina"],
+    "answer": 0,
+    "explanation": "As vilosidades aumentam a superfície interna do intestino e melhoram a absorção.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-11",
+    "prompt": "As trocas gasosas entre o ar e o sangue ocorrem principalmente em qual estrutura do sistema respiratório?",
+    "options": ["Traqueia", "Brônquios", "Alvéolos pulmonares", "Laringe"],
+    "answer": 2,
+    "explanation": "Nos alvéolos pulmonares ocorrem as trocas gasosas entre o ar e o sangue.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-12",
+    "prompt": "Qual é a função principal das hemácias no sangue?",
+    "options": ["Produzir anticorpos", "Coagular o sangue", "Digerir gorduras", "Transportar oxigênio"],
+    "answer": 3,
+    "explanation": "As hemácias possuem hemoglobina, que transporta o oxigênio pelo corpo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-12",
+    "prompt": "Qual órgão filtra o sangue e produz a urina?",
+    "options": ["Fígado", "Bexiga", "Baço", "Rim"],
+    "answer": 3,
+    "explanation": "Os rins filtram o sangue e eliminam as substâncias tóxicas na forma de urina.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-12",
+    "prompt": "Qual tipo de vaso sanguíneo transporta o sangue do coração para os demais órgãos?",
+    "options": ["Veia", "Artéria", "Capilar linfático", "Ureter"],
+    "answer": 1,
+    "explanation": "As artérias levam o sangue do coração para os tecidos; as veias trazem o sangue de volta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-13",
+    "prompt": "A insulina, hormônio produzido pelo pâncreas, tem como função principal:",
+    "options": ["controlar a quantidade de glicose no sangue", "acelerar os batimentos cardíacos", "aumentar a produção de urina", "regular a temperatura do corpo"],
+    "answer": 0,
+    "explanation": "A insulina facilita a entrada de glicose nas células e reduz sua quantidade no sangue.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-13",
+    "prompt": "Qual parte do olho capta a luz e forma as imagens que o cérebro interpreta?",
+    "options": ["Córnea", "Íris", "Retina", "Pálpebra"],
+    "answer": 2,
+    "explanation": "A retina capta a luz e forma a imagem, que é enviada ao cérebro pelo nervo óptico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-14",
+    "prompt": "Qual é a função principal do sistema reprodutor humano?",
+    "options": ["Produzir gametas e permitir a reprodução", "Transportar oxigênio pelo corpo", "Digerir os alimentos", "Filtrar o sangue"],
+    "answer": 0,
+    "explanation": "O sistema reprodutor produz gametas e permite a formação de novos indivíduos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-14",
+    "prompt": "Qual tecido é responsável pela contração que permite os movimentos do corpo?",
+    "options": ["Tecido epitelial", "Tecido muscular", "Tecido nervoso", "Tecido ósseo"],
+    "answer": 1,
+    "explanation": "A contração das células do tecido muscular é responsável pelos movimentos do corpo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-15",
+    "prompt": "Qual hábito ajuda a prevenir cáries dentárias?",
+    "options": ["Escovar os dentes e usar flúor regularmente", "Consumir doces entre as refeições", "Dormir sem escovar os dentes", "Trocar a escova uma vez por ano"],
+    "answer": 0,
+    "explanation": "A escovação frequente com flúor remove a placa e fortalece o esmalte dos dentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-15",
+    "prompt": "As vacinas protegem o organismo porque:",
+    "options": ["matam todos os vírus do corpo para sempre", "substituem os antibióticos", "aumentam a temperatura do corpo de forma permanente", "estimulam a produção de defesas (anticorpos)"],
+    "answer": 3,
+    "explanation": "As vacinas estimulam o sistema imunológico a produzir anticorpos contra o agente causador.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-15",
+    "prompt": "A leptospirose é transmitida principalmente pelo contato com:",
+    "options": ["urina de ratos em água ou lama contaminada", "picada de mosquitos", "ar condicionado", "alimentos enlatados"],
+    "answer": 0,
+    "explanation": "A bactéria da leptospirose é eliminada na urina de ratos e penetra no corpo pelo contato com água contaminada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-16",
+    "prompt": "Qual partícula do átomo possui carga elétrica negativa?",
+    "options": ["Próton", "Nêutron", "Elétron", "Núcleo"],
+    "answer": 2,
+    "explanation": "O elétron tem carga negativa; o próton tem carga positiva e o nêutron é neutro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-16",
+    "prompt": "O número atômico de um elemento químico corresponde à quantidade de:",
+    "options": ["nêutrons", "prótons", "elétrons na camada externa", "moléculas"],
+    "answer": 1,
+    "explanation": "O número atômico é a quantidade de prótons no núcleo e identifica o elemento químico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-16",
+    "prompt": "Na tabela periódica atual, os elementos químicos estão organizados em ordem crescente de:",
+    "options": ["massa atômica", "número atômico", "ponto de fusão", "densidade"],
+    "answer": 1,
+    "explanation": "A tabela periódica atual organiza os elementos em ordem crescente de número atômico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-17",
+    "prompt": "Uma substância formada por apenas um tipo de elemento químico é chamada de:",
+    "options": ["substância composta", "mistura heterogênea", "solução", "substância simples"],
+    "answer": 3,
+    "explanation": "Substância simples é formada por átomos do mesmo elemento, como o gás oxigênio (O2).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-17",
+    "prompt": "O gás carbônico (CO2) é classificado como:",
+    "options": ["substância simples", "substância composta", "mistura", "elemento químico"],
+    "answer": 1,
+    "explanation": "O CO2 é formado por carbono e oxigênio, dois elementos diferentes, sendo uma substância composta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-18",
+    "prompt": "As queimadas contribuem para o aquecimento global porque liberam grande quantidade de:",
+    "options": ["oxigênio", "nitrogênio", "vapor de água puro", "gás carbônico"],
+    "answer": 3,
+    "explanation": "A queima da vegetação libera gás carbônico, um dos principais gases do efeito estufa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-18",
+    "prompt": "Qual consequência o desmatamento pode provocar ao solo de uma encosta?",
+    "options": ["Aumento da fertilidade", "Diminuição da erosão", "Aumento da erosão e deslizamentos", "Crescimento imediato da vegetação"],
+    "answer": 2,
+    "explanation": "Sem a vegetação que protege e fixa o solo, a água da chuva provoca erosão e deslizamentos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-18",
+    "prompt": "A reciclagem do papel traz qual benefício ambiental?",
+    "options": ["Aumenta o desmatamento", "Diminui a coleta seletiva", "Aumenta o lixo nos rios", "Reduz a quantidade de árvores cortadas"],
+    "answer": 3,
+    "explanation": "Reciclar papel reduz o corte de árvores e a quantidade de resíduos acumulados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-19",
+    "prompt": "A camada de ozônio protege os seres vivos principalmente contra:",
+    "options": ["raios ultravioleta do Sol", "raios infravermelhos", "chuvas ácidas", "ventos fortes"],
+    "answer": 0,
+    "explanation": "A camada de ozônio absorve boa parte dos raios ultravioleta, que são prejudiciais aos seres vivos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-19",
+    "prompt": "O efeito estufa é um fenômeno natural que:",
+    "options": ["impede a entrada de luz solar", "retém parte do calor na atmosfera", "resfria totalmente o planeta", "destrói a camada de ozônio"],
+    "answer": 1,
+    "explanation": "O efeito estufa natural mantém a Terra aquecida ao reter parte do calor na atmosfera.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-ciencias",
+    "topic_slug": "ef-ciencias-19",
+    "prompt": "Qual gás, usado em aerossóis e geladeiras antigas, é responsável pela destruição da camada de ozônio?",
+    "options": ["Oxigênio", "Nitrogênio", "Criptônio", "Clorofluorcarbono (CFC)"],
+    "answer": 3,
+    "explanation": "O CFC libera cloro na estratosfera, e esse cloro destrói as moléculas de ozônio.",
+    "source": "Banco SESEC 2026"
+  }
+]

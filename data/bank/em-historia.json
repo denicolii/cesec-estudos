@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-01",
+    "prompt": "No Egito Antigo, a economia e o calendário giravam em torno das cheias do rio Nilo. Esse fato explica por que a sociedade egípcia desenvolveu:",
+    "options": [
+      "conhecimentos de astronomia e obras de irrigação para aproveitar as cheias",
+      "um sistema de governo baseado em eleições anuais",
+      "a proibição de qualquer atividade agrícola",
+      "o abandono das margens do rio em busca de desertos"
+    ],
+    "answer": 0,
+    "explanation": "As cheias do Nilo fertilizavam o solo e exigiam controle das águas; por isso os egípcios desenvolveram calendário, astronomia e canais de irrigação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-01",
+    "prompt": "O Código de Hamurabi, elaborado na Mesopotâmia por volta do século XVIII a.C., é relevante porque:",
+    "options": [
+      "aboliu a escravidão em toda a região",
+      "criou a primeira democracia da Antiguidade",
+      "reuniu leis escritas que aplicavam penas como a retaliação, conhecida como 'olho por olho'",
+      "proibiu a propriedade privada da terra"
+    ],
+    "answer": 2,
+    "explanation": "O código registrou por escrito normas e punições, incluindo a Lei de Talião, que determinava penas equivalentes ao dano causado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-01",
+    "prompt": "Qual característica religiosa distinguiu os hebreus de outros povos da Antiguidade Oriental?",
+    "options": [
+      "O politeísmo com culto a vários deuses",
+      "O monoteísmo, com a crença em um único Deus e uma aliança com ele",
+      "A adoração do faraó como divindade viva",
+      "O culto exclusivo às forças da natureza"
+    ],
+    "answer": 1,
+    "explanation": "Os hebreus desenvolveram uma religião monoteísta, baseada na crença em um único Deus e na aliança firmada com ele, o que os diferenciou dos povos politeístas da região.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-01",
+    "prompt": "A principal contribuição cultural dos fenícios para a história da humanidade foi:",
+    "options": [
+      "a invenção da escrita cuneiforme",
+      "a construção das grandes pirâmides",
+      "a elaboração do primeiro código de leis",
+      "o desenvolvimento de um alfabeto fonético difundido pelo comércio marítimo"
+    ],
+    "answer": 3,
+    "explanation": "Os fenícios criaram um alfabeto de consoantes que serviu de base para outros sistemas de escrita e foi espalhado por suas rotas comerciais no Mediterrâneo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-01",
+    "prompt": "Para administrar o vasto Império Persa, o rei Dario I adotou a seguinte medida:",
+    "options": [
+      "a divisão do território em satrapias, governadas por sátrapas",
+      "a realização de eleições anuais para escolher o rei",
+      "a abolição de todos os impostos",
+      "a proibição da construção de estradas"
+    ],
+    "answer": 0,
+    "explanation": "Dario I dividiu o império em satrapias, unidades administrativas governadas por sátrapas, e construiu estradas para integrar e controlar o território.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-02",
+    "prompt": "A democracia ateniense é considerada limitada porque:",
+    "options": [
+      "permitia a participação de todos os habitantes da cidade",
+      "era controlada por um rei com poder absoluto",
+      "excluía da vida política mulheres, escravizados e estrangeiros",
+      "impedia a existência de assembleias"
+    ],
+    "answer": 2,
+    "explanation": "Apenas uma parcela dos habitantes, os cidadãos adultos do sexo masculino, podia participar das decisões; mulheres, escravizados e estrangeiros ficavam excluídos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-02",
+    "prompt": "A sociedade espartana organizava-se principalmente em torno:",
+    "options": [
+      "do comércio marítimo e da filosofia",
+      "da preparação militar e da disciplina",
+      "do teatro e da democracia direta",
+      "da navegação e da fundação de colônias"
+    ],
+    "answer": 1,
+    "explanation": "Esparta era uma cidade-Estado militarizada, na qual a educação e a vida social eram voltadas para a formação de soldados e para a manutenção da ordem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-02",
+    "prompt": "Heródoto, considerado o 'pai da História', destacou-se por:",
+    "options": [
+      "registrar apenas mitos sobre os deuses gregos",
+      "criar a filosofia socrática",
+      "comandar os exércitos persas",
+      "narrar as Guerras Médicas investigando as causas dos acontecimentos"
+    ],
+    "answer": 3,
+    "explanation": "Heródoto escreveu sobre as Guerras Médicas buscando explicar as causas dos conflitos por meio da investigação, o que lhe valeu o título de pai da História.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-02",
+    "prompt": "O período helenístico, iniciado após as conquistas de Alexandre, caracterizou-se pela:",
+    "options": [
+      "fusão de elementos culturais gregos e orientais",
+      "volta ao isolamento das poleis",
+      "extinção do comércio no Mediterrâneo",
+      "criação do Império Romano"
+    ],
+    "answer": 0,
+    "explanation": "As conquistas de Alexandre espalharam a cultura grega pelo Oriente e favoreceram o contato com tradições locais, gerando uma cultura helenística marcada pela mistura.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-03",
+    "prompt": "Na República Romana, a luta dos plebeus por direitos resultou na criação do cargo de:",
+    "options": [
+      "senador, escolhido exclusivamente pelos plebeus",
+      "tribuno da plebe, com poder de veto contra decisões que os prejudicassem",
+      "cônsul, cargo reservado apenas aos plebeus",
+      "ditador, eleito anualmente pelo povo"
+    ],
+    "answer": 1,
+    "explanation": "Os plebeus conquistaram o Tribuno da Plebe, magistrado com poder de veto para proteger seus interesses contra as decisões dos patrícios.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-03",
+    "prompt": "A Lei das Doze Tábuas, criada em Roma no século V a.C., representou:",
+    "options": [
+      "a abolição da escravidão por dívidas",
+      "a divisão definitiva do império em duas partes",
+      "a primeira codificação escrita do direito romano",
+      "a adoção oficial do cristianismo"
+    ],
+    "answer": 2,
+    "explanation": "A Lei das Doze Tábuas foi a primeira compilação escrita das normas romanas, tornando o direito conhecido e reduzindo o poder dos patrícios de interpretá-lo livremente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-03",
+    "prompt": "Entre os fatores que contribuíram para a queda do Império Romano do Ocidente está:",
+    "options": [
+      "a descoberta da América pelos europeus",
+      "a invenção da imprensa",
+      "a unificação política com o Império Bizantino",
+      "as invasões de povos germânicos e a crise econômica interna"
+    ],
+    "answer": 3,
+    "explanation": "A pressão de invasões germânicas somou-se a problemas internos, como crises econômicas, instabilidade política e dificuldades militares, levando ao fim do Império do Ocidente em 476.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-04",
+    "prompt": "No Império Bizantino, o imperador Justiniano ficou conhecido pela:",
+    "options": [
+      "compilação do direito romano no Corpus Juris Civilis",
+      "conquista de Roma seguida da destruição de Constantinopla",
+      "criação da religião islâmica",
+      "abolição do cristianismo em todo o império"
+    ],
+    "answer": 0,
+    "explanation": "Justiniano ordenou a reunião e organização das leis romanas no Corpus Juris Civilis, que influenciou profundamente o direito de diversos países.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-04",
+    "prompt": "A rápida expansão do Islã a partir do século VII explica-se, entre outros fatores, pela:",
+    "options": [
+      "proibição do comércio pelas autoridades muçulmanas",
+      "aliança militar com o Império Carolíngio",
+      "unificação religiosa e política promovida por Maomé e seus sucessores",
+      "recusa dos povos conquistados em aceitar novas crenças"
+    ],
+    "answer": 2,
+    "explanation": "Maomé unificou tribos árabes em torno da nova religião, e seus sucessores ampliaram o domínio muçulmano por meio de conquistas e da organização política do califado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-04",
+    "prompt": "O Império Carolíngio, governado por Carlos Magno, caracterizou-se pela:",
+    "options": [
+      "adoção do islamismo como religião oficial",
+      "aliança com a Igreja e reorganização administrativa do território",
+      "criação de colônias na América",
+      "separação completa entre Igreja e Estado"
+    ],
+    "answer": 1,
+    "explanation": "Carlos Magno apoiou a Igreja Católica, foi coroado imperador pelo papa e promoveu uma reorganização administrativa e cultural do território, com destaque para as escolas e a escrita.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-05",
+    "prompt": "No sistema feudal, a relação entre suserano e vassalo baseava-se:",
+    "options": [
+      "em contratos comerciais firmados entre cidades",
+      "na eleição democrática dos senhores",
+      "no pagamento de salários em moeda",
+      "na concessão de terras (feudos) em troca de fidelidade e serviço militar"
+    ],
+    "answer": 3,
+    "explanation": "O suserano entregava um feudo ao vassalo, que em troca jurava fidelidade e prestava auxílio militar, formando uma rede de obrigações pessoais típica do feudalismo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-05",
+    "prompt": "A principal obrigação dos servos nos feudos era:",
+    "options": [
+      "trabalhar nas terras senhoriais em troca de proteção e do uso de parte da terra",
+      "servir no exército real em campanhas distantes",
+      "pagar impostos somente à Igreja",
+      "participar das Cruzadas no Oriente"
+    ],
+    "answer": 0,
+    "explanation": "Os servos estavam presos à terra e deviam trabalho e obrigações ao senhor, recebendo em contrapartida proteção e o direito de cultivar uma parcela para si.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-05",
+    "prompt": "As Cruzadas, iniciadas no século XI, tiveram como consequência:",
+    "options": [
+      "o fim do comércio no Mediterrâneo",
+      "a unificação política de toda a Europa",
+      "a reabertura do comércio com o Oriente e o fortalecimento das cidades",
+      "a extinção da Igreja Católica"
+    ],
+    "answer": 2,
+    "explanation": "As Cruzadas ampliaram os contatos entre Europa e Oriente, reativaram rotas comerciais e contribuíram para o crescimento das cidades e da burguesia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-06",
+    "prompt": "O Estado Absolutista, consolidado na Europa Moderna, caracterizava-se pela:",
+    "options": [
+      "divisão do poder entre o rei e o parlamento",
+      "concentração do poder nas mãos do rei, justificada pelo direito divino",
+      "abolição dos exércitos permanentes",
+      "submissão total do rei ao papa"
+    ],
+    "answer": 1,
+    "explanation": "No absolutismo, o rei concentrava os poderes e se apresentava como escolhido por Deus, o que legitimava sua autoridade sobre o Estado e a sociedade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-06",
+    "prompt": "O Tratado de Tordesilhas, assinado em 1494 por Portugal e Espanha, estabeleceu:",
+    "options": [
+      "a independência de Portugal",
+      "o fim do comércio com a Índia",
+      "a criação da Companhia das Índias",
+      "a divisão das terras do Novo Mundo entre portugueses e espanhóis"
+    ],
+    "answer": 3,
+    "explanation": "O tratado definiu um meridiano que separava as áreas de exploração de Portugal e Espanha nas terras recém-descobertas, evitando conflitos entre as duas coroas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-06",
+    "prompt": "Uma prática típica do mercantilismo adotada pelas monarquias europeias foi:",
+    "options": [
+      "o protecionismo e a busca de uma balança comercial favorável",
+      "o livre-comércio sem tarifas alfandegárias",
+      "a abolição das colônias ultramarinas",
+      "a proibição da navegação oceânica"
+    ],
+    "answer": 0,
+    "explanation": "O mercantilismo defendia a intervenção do Estado na economia, com protecionismo, controle colonial e estímulo às exportações para acumular riquezas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-07",
+    "prompt": "O Renascimento cultural dos séculos XIV a XVI valorizava:",
+    "options": [
+      "exclusivamente a tradição medieval",
+      "a fé como única fonte de conhecimento",
+      "o humanismo e a retomada de elementos da Antiguidade clássica",
+      "o fim da pintura e da escultura"
+    ],
+    "answer": 2,
+    "explanation": "O Renascimento colocou o ser humano no centro das preocupações e retomou autores, formas e temas da Antiguidade greco-romana, difundindo o humanismo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-07",
+    "prompt": "A Reforma Protestante iniciada por Martinho Lutero teve como ponto de partida:",
+    "options": [
+      "a fundação da Companhia de Jesus",
+      "a crítica à venda de indulgências e a publicação das 95 teses",
+      "a convocação do Concílio de Trento",
+      "a criação do Tribunal da Inquisição"
+    ],
+    "answer": 1,
+    "explanation": "Lutero criticou a venda de indulgências e divulgou as 95 teses, dando início a um movimento que contestava práticas e dogmas da Igreja Católica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-07",
+    "prompt": "Como reação à Reforma Protestante, a Igreja Católica promoveu a Contrarreforma, que incluiu:",
+    "options": [
+      "a abolição do papado",
+      "a adoção das ideias de Calvino",
+      "o fim das missões religiosas",
+      "o Concílio de Trento e a fundação da Companhia de Jesus"
+    ],
+    "answer": 3,
+    "explanation": "A Contrarreforma reafirmou dogmas no Concílio de Trento, reforçou a disciplina do clero e criou a Companhia de Jesus para atuar na educação e nas missões.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-08",
+    "prompt": "A Revolução Industrial teve início na Inglaterra do século XVIII graças, entre outros fatores, à:",
+    "options": [
+      "acumulação de capital, mão de obra disponível e recursos como carvão e ferro",
+      "ausência de colônias e de mercados consumidores",
+      "proibição do comércio externo",
+      "inexistência de bancos e de crédito"
+    ],
+    "answer": 0,
+    "explanation": "A Inglaterra reunia capitais acumulados, trabalhadores disponíveis, recursos minerais e mercados consumidores, condições que favoreceram a industrialização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-08",
+    "prompt": "A teoria da separação dos três poderes, presente em muitas constituições, foi defendida por:",
+    "options": [
+      "Nicolau Maquiavel",
+      "Martinho Lutero",
+      "Montesquieu",
+      "Adam Smith"
+    ],
+    "answer": 2,
+    "explanation": "Montesquieu defendeu a divisão dos poderes em Legislativo, Executivo e Judiciário como forma de evitar a concentração de poder e garantir a liberdade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-08",
+    "prompt": "Entre as consequências sociais da Revolução Industrial, destaca-se:",
+    "options": [
+      "o fim do processo de urbanização",
+      "a formação do proletariado urbano e a exploração do trabalho nas fábricas",
+      "a extinção do comércio internacional",
+      "o retorno exclusivo ao trabalho rural"
+    ],
+    "answer": 1,
+    "explanation": "A industrialização atraiu trabalhadores para as cidades e formou o proletariado, submetido a longas jornadas, baixos salários e condições precárias nas fábricas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-09",
+    "prompt": "O lema 'nenhuma taxação sem representação' expressava a insatisfação das Treze Colônias com:",
+    "options": [
+      "a abolição da escravidão nas colônias do Sul",
+      "a criação dos Atos de Navegação portugueses",
+      "a guerra contra a França",
+      "os impostos criados pela Inglaterra sem participação dos colonos no Parlamento"
+    ],
+    "answer": 3,
+    "explanation": "Os colonos contestavam impostos e leis aprovados pelo Parlamento inglês no qual não tinham representantes, o que se tornou um dos motivos da independência.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-09",
+    "prompt": "A Declaração de Independência dos Estados Unidos, de 1776, foi influenciada pelas ideias:",
+    "options": [
+      "iluministas de liberdade e direitos naturais",
+      "do absolutismo monárquico",
+      "do mercantilismo colonial",
+      "da Contrarreforma católica"
+    ],
+    "answer": 0,
+    "explanation": "O documento incorporou princípios iluministas, como a igualdade natural entre os homens e o direito à vida, à liberdade e à busca da felicidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-10",
+    "prompt": "Na França do Antigo Regime, o Terceiro Estado era formado por:",
+    "options": [
+      "membros do clero",
+      "burgueses, camponeses e trabalhadores urbanos",
+      "nobres e altos funcionários",
+      "apenas o rei e sua corte"
+    ],
+    "answer": 1,
+    "explanation": "O Terceiro Estado reunia a grande maioria da população, incluindo burgueses, camponeses e trabalhadores, sem os privilégios do clero e da nobreza.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-10",
+    "prompt": "A queda da Bastilha, em 14 de julho de 1789, é considerada o marco inicial da Revolução Francesa porque:",
+    "options": [
+      "representou a vitória da nobreza sobre a burguesia",
+      "encerrou definitivamente o Antigo Regime naquele dia",
+      "simbolizou o ataque popular a uma fortaleza que representava o poder absolutista",
+      "marcou a coroação de Napoleão Bonaparte"
+    ],
+    "answer": 2,
+    "explanation": "A Bastilha era símbolo da repressão real; sua tomada pela população indicou o rompimento com o poder absolutista e deu início à revolução.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-10",
+    "prompt": "O Código Civil Napoleônico, de 1804, teve importância por:",
+    "options": [
+      "restaurar os privilégios feudais",
+      "abolir a propriedade privada",
+      "reinstaurar os direitos de nascimento da nobreza",
+      "consolidar princípios como igualdade jurídica e direito de propriedade"
+    ],
+    "answer": 3,
+    "explanation": "O código unificou as leis civis francesas e assegurou a igualdade perante a lei e a propriedade privada, servindo de modelo para outros países.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-11",
+    "prompt": "A independência do Haiti, em 1804, teve como característica marcante:",
+    "options": [
+      "a liderança de escravizados e ex-escravizados na revolta contra o domínio francês",
+      "a manutenção da monarquia absolutista francesa",
+      "a aliança com a Espanha para manter o sistema colonial",
+      "a ausência de conflitos armados no processo"
+    ],
+    "answer": 0,
+    "explanation": "O Haiti tornou-se independente após uma revolta liderada por escravizados e ex-escravizados, sendo um caso singular de revolução social e abolição da escravidão na América.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-11",
+    "prompt": "Na América Espanhola, líderes como Simón Bolívar e José de San Martín tinham como objetivo:",
+    "options": [
+      "manter os laços coloniais com a Espanha",
+      "restaurar o domínio português sobre a região",
+      "libertar os territórios do domínio espanhol",
+      "criar colônias europeias na África"
+    ],
+    "answer": 2,
+    "explanation": "Bolívar e San Martín comandaram campanhas militares que levaram à independência de vários territórios da América Espanhola no início do século XIX.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-11",
+    "prompt": "A Independência do Brasil, proclamada em 1822, ocorreu em um contexto de:",
+    "options": [
+      "união política com a Espanha",
+      "crise do sistema colonial e pressão de elites e de revoltas",
+      "vitória das Cortes portuguesas sobre D. Pedro",
+      "abolição imediata da escravidão"
+    ],
+    "answer": 1,
+    "explanation": "A independência resultou do desgaste do pacto colonial, das exigências das Cortes de Lisboa e das pressões de grupos da elite brasileira, sem abolir a escravidão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-12",
+    "prompt": "A Conferência de Berlim, realizada entre 1884 e 1885, tratou da:",
+    "options": [
+      "independência das colônias africanas",
+      "criação da Organização das Nações Unidas",
+      "aliança militar entre Alemanha e Rússia",
+      "partilha da África entre as potências europeias"
+    ],
+    "answer": 3,
+    "explanation": "A conferência estabeleceu regras para a ocupação e a divisão do território africano entre as potências europeias, sem considerar as populações locais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-12",
+    "prompt": "O estopim da Primeira Guerra Mundial foi:",
+    "options": [
+      "o assassinato do arquiduque Francisco Ferdinando em Sarajevo",
+      "a Revolução Russa de 1917",
+      "a invasão da Polônia pela Alemanha",
+      "o ataque japonês a Pearl Harbor"
+    ],
+    "answer": 0,
+    "explanation": "O assassinato do herdeiro do trono austro-húngaro em 1914 desencadeou a crise diplomática que levou à deflagração da Primeira Guerra Mundial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-12",
+    "prompt": "O Tratado de Versalhes, que encerrou a Primeira Guerra Mundial, impôs à Alemanha:",
+    "options": [
+      "ganhos territoriais e isenção de reparações",
+      "o direito de manter um exército numeroso",
+      "pesadas reparações financeiras e perdas territoriais",
+      "a liderança da Liga das Nações"
+    ],
+    "answer": 2,
+    "explanation": "O tratado responsabilizou a Alemanha pela guerra, impondo-lhe perdas territoriais, redução do exército e pagamento de elevadas reparações.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-13",
+    "prompt": "A crise de 1929, iniciada com a quebra da Bolsa de Nova York, provocou:",
+    "options": [
+      "crescimento imediato do comércio mundial",
+      "desemprego em massa e recessão econômica em escala mundial",
+      "o fim do sistema capitalista",
+      "estabilidade política e econômica na Europa"
+    ],
+    "answer": 1,
+    "explanation": "A queda das ações arruinou investidores e empresas, gerando falências, desemprego e a propagação da recessão para a economia mundial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-13",
+    "prompt": "Entre as características dos regimes totalitários do entreguerras, como o nazismo e o fascismo, está:",
+    "options": [
+      "o culto ao líder, o nacionalismo exaltado e a repressão política",
+      "a defesa da democracia liberal e do pluralismo",
+      "o respeito aos direitos das minorias",
+      "a recusa de qualquer propaganda política"
+    ],
+    "answer": 0,
+    "explanation": "Os regimes totalitários concentraram o poder em um líder carismático, exaltaram a nação e usaram propaganda, censura e violência para eliminar a oposição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-13",
+    "prompt": "A Segunda Guerra Mundial chegou ao fim na Europa em 1945 após:",
+    "options": [
+      "a rendição da Inglaterra",
+      "o armistício assinado com a Itália",
+      "a invasão da União Soviética pela Alemanha",
+      "a tomada de Berlim pelas forças aliadas e o suicídio de Hitler"
+    ],
+    "answer": 3,
+    "explanation": "Com a ofensiva soviética e aliada, Berlim foi tomada, Hitler suicidou-se e a Alemanha assinou a rendição, encerrando a guerra na Europa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-14",
+    "prompt": "A Organização das Nações Unidas (ONU), criada em 1945, tem como objetivo principal:",
+    "options": [
+      "formar um bloco militar contra os Estados Unidos",
+      "substituir a Sociedade das Nações por um império mundial",
+      "preservar a paz e promover a cooperação internacional",
+      "controlar diretamente a economia de todos os países"
+    ],
+    "answer": 2,
+    "explanation": "A ONU foi criada para manter a paz e a segurança internacionais, promover os direitos humanos e estimular a cooperação entre os países.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-14",
+    "prompt": "O Plano Marshall, lançado pelos Estados Unidos após a Segunda Guerra, consistiu em:",
+    "options": [
+      "um acordo militar com a União Soviética",
+      "ajuda econômica para a reconstrução da Europa Ocidental",
+      "a criação do Pacto de Varsóvia",
+      "um embargo comercial contra a Europa"
+    ],
+    "answer": 1,
+    "explanation": "O plano ofereceu recursos para reconstruir a Europa Ocidental, ao mesmo tempo que ampliava a influência econômica e política dos Estados Unidos na Guerra Fria.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-14",
+    "prompt": "A queda do Muro de Berlim, em 1989, simbolizou:",
+    "options": [
+      "o início da Guerra Fria",
+      "a vitória definitiva do Pacto de Varsóvia",
+      "a reunificação da Alemanha sob regime comunista",
+      "o fim da divisão da Europa no contexto do declínio do bloco soviético"
+    ],
+    "answer": 3,
+    "explanation": "A queda do muro marcou o fim da separação entre as duas Alemanhas e expressou o enfraquecimento do bloco soviético, que levaria ao fim da Guerra Fria.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-15",
+    "prompt": "A primeira atividade econômica explorada pelos portugueses no Brasil foi:",
+    "options": [
+      "a extração do pau-brasil",
+      "o cultivo do café",
+      "a mineração de ouro",
+      "a criação de gado"
+    ],
+    "answer": 0,
+    "explanation": "Nos primeiros anos da colonização, os portugueses exploraram o pau-brasil, madeira usada para extração de corante e muito valorizada na Europa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-15",
+    "prompt": "A economia açucareira no Brasil Colonial organizou-se em torno:",
+    "options": [
+      "de pequenas propriedades familiares",
+      "do trabalho livre assalariado",
+      "do engenho, com grandes propriedades e trabalho escravizado",
+      "da indústria têxtil"
+    ],
+    "answer": 2,
+    "explanation": "O engenho combinava a grande propriedade (latifúndio), a monocultura da cana e o trabalho escravizado, formando a base da economia açucareira colonial.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-15",
+    "prompt": "Os quilombos, como o de Palmares, representaram:",
+    "options": [
+      "acordos pacíficos entre senhores e escravizados",
+      "locais de culto restritos à elite colonial",
+      "aldeias formadas apenas por indígenas",
+      "formas de resistência à escravidão, com comunidades de escravizados fugidos"
+    ],
+    "answer": 3,
+    "explanation": "Os quilombos eram comunidades formadas por escravizados fugidos e seus descendentes, funcionando como espaços de resistência à escravidão e de preservação cultural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-15",
+    "prompt": "No século XVIII, a mineração de ouro em Minas Gerais trouxe como consequência:",
+    "options": [
+      "o fim da escravidão na colônia",
+      "o crescimento urbano e o aumento da fiscalização e dos impostos",
+      "a independência imediata do Brasil",
+      "o declínio do comércio interno"
+    ],
+    "answer": 1,
+    "explanation": "A mineração atraiu população, estimulou o surgimento de cidades e o comércio interno, além de levar a Coroa a criar impostos e órgãos de fiscalização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-16",
+    "prompt": "A Constituição brasileira de 1824 caracterizou-se por:",
+    "options": [
+      "estabelecer o voto censitário e criar o Poder Moderador",
+      "instaurar uma república federativa",
+      "abolir imediatamente a escravidão",
+      "suprimir o poder do imperador"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição de 1824 instituiu uma monarquia constitucional com voto censitário e criou o Poder Moderador, exercido pelo imperador, que concentrava ampla autoridade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-16",
+    "prompt": "O Período Regencial, entre 1831 e 1840, foi marcado por:",
+    "options": [
+      "grande estabilidade política",
+      "ausência de revoltas provinciais",
+      "revoltas provinciais e disputas entre grupos políticos",
+      "fim do tráfico transatlântico de escravizados"
+    ],
+    "answer": 2,
+    "explanation": "Sem um imperador no trono, o período teve disputas entre liberais e conservadores e várias revoltas provinciais, como a Cabanagem e a Farroupilha.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-16",
+    "prompt": "A Lei Áurea, assinada em 1888, determinou:",
+    "options": [
+      "a abolição do tráfico de escravizados",
+      "a abolição da escravidão no Brasil",
+      "a proclamação da República",
+      "a independência do Brasil"
+    ],
+    "answer": 1,
+    "explanation": "A Lei Áurea extinguiu oficialmente a escravidão no Brasil, sem prever políticas de indenização ou de inserção social para os libertos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-16",
+    "prompt": "A Proclamação da República, em 1889, resultou, entre outros fatores, do:",
+    "options": [
+      "apoio popular maciço nas grandes cidades",
+      "fortalecimento da monarquia após a Guerra do Paraguai",
+      "apoio militar inglês ao movimento republicano",
+      "desgaste da monarquia e da insatisfação de militares e setores das elites"
+    ],
+    "answer": 3,
+    "explanation": "A monarquia perdeu apoio de cafeicultores, militares e setores urbanos, e a insatisfação do Exército foi decisiva para o golpe que proclamou a República.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-17",
+    "prompt": "O Estado Novo, instaurado por Getúlio Vargas em 1937, caracterizou-se por:",
+    "options": [
+      "ampla liberdade de imprensa e de organização partidária",
+      "centralização do poder, censura e intervenção do Estado na economia",
+      "restauração da monarquia",
+      "extinção das leis trabalhistas"
+    ],
+    "answer": 1,
+    "explanation": "O Estado Novo foi um regime autoritário, com poderes concentrados no Executivo, censura (DIP), repressão política e forte intervenção econômica e social.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-17",
+    "prompt": "O governo de Juscelino Kubitschek (1956-1961) ficou conhecido pelo:",
+    "options": [
+      "slogan 'cinquenta anos em cinco' e pela construção de Brasília",
+      "fim do processo de industrialização",
+      "fechamento do Congresso Nacional",
+      "retorno ao sistema monárquico"
+    ],
+    "answer": 0,
+    "explanation": "JK adotou o desenvolvimentismo, com o slogan 'cinquenta anos em cinco', atraiu indústrias e capitais estrangeiros e transferiu a capital para Brasília.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-17",
+    "prompt": "A ditadura militar iniciada em 1964 no Brasil foi marcada por:",
+    "options": [
+      "eleições diretas para a Presidência durante todo o período",
+      "ampla liberdade partidária e sindical",
+      "atos institucionais, censura e suspensão de direitos políticos",
+      "ausência de intervenção do Estado na economia"
+    ],
+    "answer": 2,
+    "explanation": "O regime militar governou por meio de atos institucionais, cassou mandatos e direitos políticos, censurou a imprensa e reprimiu a oposição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-historia",
+    "topic_slug": "em-historia-17",
+    "prompt": "A Constituição de 1988, conhecida como 'Constituição Cidadã', destacou-se por:",
+    "options": [
+      "restringir os direitos sociais conquistados",
+      "manter o voto censitário",
+      "legalizar os atos institucionais do regime militar",
+      "ampliar direitos sociais e garantir eleições diretas e liberdades democráticas"
+    ],
+    "answer": 3,
+    "explanation": "A Constituição de 1988 consolidou a redemocratização, ampliou direitos sociais e trabalhistas e garantiu eleições diretas e liberdades fundamentais.",
+    "source": "Banco SESEC 2026"
+  }
+]

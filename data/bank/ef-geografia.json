@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "Em Geografia, a paisagem pode ser definida como",
+    "options": [
+      "apenas as formas de relevo existentes em um território",
+      "o conjunto de elementos naturais e humanos que percebemos em um lugar",
+      "o clima predominante de uma grande região",
+      "a divisão política oficial entre países e estados"
+    ],
+    "answer": 1,
+    "explanation": "Paisagem é tudo o que se percebe em um lugar, reunindo tanto elementos da natureza quanto construções e marcas da ação humana.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "Qual das opções apresenta somente elementos típicos de uma paisagem natural?",
+    "options": [
+      "Avenidas, prédios e redes de energia",
+      "Plantações, estradas e cercas",
+      "Portos, fábricas e casas",
+      "Montanhas, rios e vegetação nativa sem construções"
+    ],
+    "answer": 3,
+    "explanation": "A paisagem natural é formada por elementos que ainda não sofreram alteração direta da ação humana, como relevo, rios e vegetação nativa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "Uma área de floresta transformada em pastagem passa a apresentar",
+    "options": [
+      "apenas elementos naturais preservados",
+      "uma paisagem sem qualquer alteração",
+      "a mesma composição da paisagem original",
+      "elementos culturais resultantes da ação humana"
+    ],
+    "answer": 3,
+    "explanation": "A retirada da vegetação e a introdução do pasto criam uma paisagem cultural, marcada pelo trabalho humano sobre o espaço.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "A construção de uma ponte sobre um rio modifica a paisagem porque",
+    "options": [
+      "acrescenta um elemento cultural ao ambiente natural",
+      "elimina todos os elementos naturais do local",
+      "impede a circulação de pessoas na região",
+      "altera apenas o clima do município"
+    ],
+    "answer": 0,
+    "explanation": "A ponte é uma obra humana e, ao ser construída, passa a fazer parte da paisagem, somando-se aos elementos naturais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "Qual elemento abaixo é um exemplo de elemento cultural da paisagem?",
+    "options": [
+      "Uma cachoeira",
+      "Uma árvore nativa",
+      "Uma rodovia asfaltada",
+      "Uma formação rochosa"
+    ],
+    "answer": 2,
+    "explanation": "Rodovias são construídas pelo ser humano e, por isso, são elementos culturais da paisagem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "O crescimento de uma cidade sobre áreas de vegetação mostra que",
+    "options": [
+      "a paisagem permanece igual ao longo do tempo",
+      "a ação humana transforma continuamente a paisagem",
+      "os elementos naturais deixam de existir no planeta",
+      "a natureza impede qualquer ocupação do espaço"
+    ],
+    "answer": 1,
+    "explanation": "O avanço da cidade substitui a vegetação por casas, ruas e serviços, evidenciando a transformação da paisagem pela ação humana.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-01",
+    "prompt": "Ao estudar uma paisagem, o geógrafo procura",
+    "options": [
+      "compreender como elementos naturais e sociais se relacionam",
+      "descrever apenas as cores visíveis no local",
+      "listar somente os nomes das ruas existentes",
+      "medir exclusivamente a altura das construções"
+    ],
+    "answer": 0,
+    "explanation": "A Geografia analisa a paisagem de forma integrada, buscando as relações entre natureza, sociedade e as marcas deixadas no espaço.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "Qual astro ocupa a posição central do Sistema Solar?",
+    "options": [
+      "O Sol",
+      "A Terra",
+      "A Lua",
+      "Júpiter"
+    ],
+    "answer": 0,
+    "explanation": "O Sol é a estrela central do Sistema Solar e concentra a maior parte de sua massa, mantendo os planetas em órbita.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "Qual planeta está mais próximo do Sol?",
+    "options": [
+      "Vênus",
+      "Mercúrio",
+      "Terra",
+      "Marte"
+    ],
+    "answer": 1,
+    "explanation": "Mercúrio é o primeiro planeta na ordem de distância a partir do Sol, ficando à frente de Vênus e da Terra.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "Os planetas classificados como gasosos são",
+    "options": [
+      "Júpiter, Saturno, Urano e Netuno",
+      "Mercúrio, Vênus, Terra e Marte",
+      "Terra, Marte, Júpiter e Saturno",
+      "Vênus, Terra, Urano e Netuno"
+    ],
+    "answer": 0,
+    "explanation": "Os quatro planetas gasosos ou gigantes são Júpiter, Saturno, Urano e Netuno; os demais são rochosos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "O movimento que a Terra realiza ao redor do Sol, com duração de aproximadamente 365 dias, chama-se",
+    "options": [
+      "translação",
+      "rotação",
+      "revolução lunar",
+      "precessão"
+    ],
+    "answer": 0,
+    "explanation": "A translação é o giro da Terra em torno do Sol e dura cerca de um ano, enquanto a rotação ocorre em torno do próprio eixo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "A rotação da Terra, que dura cerca de 24 horas, é responsável por",
+    "options": [
+      "sucessão das estações do ano",
+      "formação das marés altas",
+      "mudança na inclinação do eixo terrestre",
+      "alternância entre dias e noites"
+    ],
+    "answer": 3,
+    "explanation": "Ao girar sobre o próprio eixo, a Terra expõe faces diferentes ao Sol, produzindo a sucessão entre dia e noite.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "A sequência correta dos planetas, partindo do Sol, é",
+    "options": [
+      "Vênus, Mercúrio, Terra, Marte, Saturno, Júpiter, Netuno e Urano",
+      "Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno",
+      "Mercúrio, Terra, Vênus, Marte, Júpiter, Urano, Saturno e Netuno",
+      "Terra, Mercúrio, Vênus, Júpiter, Marte, Saturno, Netuno e Urano"
+    ],
+    "answer": 1,
+    "explanation": "A ordem a partir do Sol é Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-02",
+    "prompt": "A Lua é considerada",
+    "options": [
+      "um planeta anão do Sistema Solar",
+      "o satélite natural da Terra",
+      "uma estrela de pequeno porte",
+      "um cometa que orbita o Sol"
+    ],
+    "answer": 1,
+    "explanation": "A Lua é o corpo celeste que orbita a Terra e não produz luz própria, sendo classificada como satélite natural.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "No ensino brasileiro, o planeta é geralmente dividido em quantos continentes?",
+    "options": [
+      "Quatro",
+      "Seis",
+      "Cinco",
+      "Sete"
+    ],
+    "answer": 1,
+    "explanation": "A divisão mais usada no Brasil reconhece seis continentes: América, Europa, Ásia, África, Oceania e Antártida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "Qual é o continente de maior extensão territorial?",
+    "options": [
+      "África",
+      "América",
+      "Ásia",
+      "Europa"
+    ],
+    "answer": 2,
+    "explanation": "A Ásia é o maior continente em área, ocupando cerca de um terço das terras emersas do planeta.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "O oceano que banha o litoral brasileiro é o",
+    "options": [
+      "Pacífico",
+      "Índico",
+      "Atlântico",
+      "Glacial Ártico"
+    ],
+    "answer": 2,
+    "explanation": "Toda a costa do Brasil é banhada pelo oceano Atlântico, que separa a América da Europa e da África.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "Qual é o maior oceano da Terra?",
+    "options": [
+      "Pacífico",
+      "Atlântico",
+      "Índico",
+      "Glacial Antártico"
+    ],
+    "answer": 0,
+    "explanation": "O Pacífico é o maior e mais profundo oceano, situando-se entre a Ásia, a Oceania e a América.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "O deserto do Saara está situado no continente",
+    "options": [
+      "asiático",
+      "europeu",
+      "australiano",
+      "africano"
+    ],
+    "answer": 3,
+    "explanation": "O Saara ocupa o norte da África e é um dos maiores desertos quentes do mundo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "A Antártida caracteriza-se por",
+    "options": [
+      "estar coberta por gelo e não possuir população permanente",
+      "ser o continente mais populoso do mundo",
+      "possuir florestas tropicais extensas",
+      "localizar-se no hemisfério norte"
+    ],
+    "answer": 0,
+    "explanation": "A Antártida está no extremo sul do planeta, é coberta por gelo e abriga apenas bases científicas, sem população permanente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-03",
+    "prompt": "Entre os continentes, a Oceania ocupa a posição de",
+    "options": [
+      "menor extensão territorial",
+      "maior população absoluta",
+      "maior área de terras emersas",
+      "continente mais industrializado"
+    ],
+    "answer": 0,
+    "explanation": "A Oceania é o menor continente em área, reunindo países como Austrália, Nova Zelândia e ilhas do Pacífico.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-04",
+    "prompt": "As linhas imaginárias horizontais usadas para medir a latitude são chamadas de",
+    "options": [
+      "meridianos",
+      "fusos horários",
+      "paralelos",
+      "trópicos"
+    ],
+    "answer": 2,
+    "explanation": "Os paralelos são linhas paralelas à linha do Equador e permitem medir a latitude de qualquer ponto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-04",
+    "prompt": "A linha do Equador divide a Terra em",
+    "options": [
+      "hemisfério leste e hemisfério oeste",
+      "zona tropical e zona polar",
+      "hemisfério norte e hemisfério sul",
+      "continentes e oceanos"
+    ],
+    "answer": 2,
+    "explanation": "O Equador é o paralelo de 0° e separa o planeta nos hemisférios norte e sul.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-04",
+    "prompt": "A longitude é medida a partir do meridiano de",
+    "options": [
+      "Equador",
+      "Greenwich",
+      "Capricórnio",
+      "Câncer"
+    ],
+    "answer": 1,
+    "explanation": "O meridiano de Greenwich, de 0°, é a referência para a medição das longitudes, para leste ou para oeste.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-04",
+    "prompt": "Os meridianos são linhas imaginárias que",
+    "options": [
+      "cortam a Terra paralelamente ao Equador",
+      "indicam apenas a altitude de uma cidade",
+      "determinam as estações do ano",
+      "ligam os polos e servem para medir a longitude"
+    ],
+    "answer": 3,
+    "explanation": "Os meridianos vão de um polo ao outro e são usados para medir a longitude, com referência em Greenwich.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-04",
+    "prompt": "Um ponto situado sobre a linha do Equador apresenta latitude igual a",
+    "options": [
+      "90°",
+      "0°",
+      "23,5°",
+      "180°"
+    ],
+    "answer": 1,
+    "explanation": "A linha do Equador é o paralelo de latitude 0°; os polos ficam a 90° e Greenwich é referência de longitude.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-04",
+    "prompt": "Um lugar localizado a 40° de latitude sul está",
+    "options": [
+      "no hemisfério norte, próximo ao Círculo Polar Ártico",
+      "sobre a linha do Equador",
+      "no hemisfério sul, ao sul do Trópico de Capricórnio",
+      "no hemisfério leste, a oeste de Greenwich"
+    ],
+    "answer": 2,
+    "explanation": "Latitudes ao sul do Equador indicam o hemisfério sul, e 40°S fica abaixo do Trópico de Capricórnio, situado a 23,5°S.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-05",
+    "prompt": "O desmatamento de encostas íngremes aumenta o risco de",
+    "options": [
+      "terremotos",
+      "erupções vulcânicas",
+      "deslizamentos de terra",
+      "tsunamis"
+    ],
+    "answer": 2,
+    "explanation": "Sem a vegetação que segura o solo, a água das chuvas provoca erosão e deslizamentos em encostas íngremes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-05",
+    "prompt": "A grande impermeabilização do solo urbano favorece",
+    "options": [
+      "a recarga imediata do lençol freático",
+      "enchentes nos períodos de chuva",
+      "a redução das temperaturas médias",
+      "o aumento da infiltração de água"
+    ],
+    "answer": 1,
+    "explanation": "Asfalto e concreto impedem a infiltração da água, que escoa rapidamente para as galerias e transborda, causando enchentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-05",
+    "prompt": "O uso excessivo de agrotóxicos nas lavouras pode provocar",
+    "options": [
+      "aumento da fertilidade natural do solo",
+      "eliminação de todos os poluentes da água",
+      "redução do consumo de água na agricultura",
+      "contaminação do solo e dos recursos hídricos"
+    ],
+    "answer": 3,
+    "explanation": "Os agrotóxicos podem se acumular no solo e ser levados pela chuva aos rios, contaminando o ambiente e afetando a saúde.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-05",
+    "prompt": "A emissão de gases do efeito estufa pela atividade humana está associada",
+    "options": [
+      "à diminuição do nível dos oceanos",
+      "ao resfriamento global acelerado",
+      "à redução da poluição atmosférica",
+      "ao aumento da temperatura média do planeta"
+    ],
+    "answer": 3,
+    "explanation": "Gases como o gás carbônico retêm mais calor na atmosfera, contribuindo para o aquecimento global.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-05",
+    "prompt": "A instalação de uma grande barragem em um rio pode causar",
+    "options": [
+      "fim de qualquer impacto ambiental na região",
+      "aumento imediato da biodiversidade local",
+      "alterações na fauna aquática e deslocamento de comunidades",
+      "eliminação total da necessidade de energia elétrica"
+    ],
+    "answer": 2,
+    "explanation": "A barragem modifica o fluxo do rio, afeta a migração de peixes e pode exigir a retirada de famílias das áreas alagadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-05",
+    "prompt": "A rotação de culturas é uma prática agrícola que",
+    "options": [
+      "aumenta a erosão das encostas",
+      "elimina a necessidade de chuvas",
+      "impede o plantio de espécies diferentes",
+      "ajuda a conservar a fertilidade do solo"
+    ],
+    "answer": 3,
+    "explanation": "Alternar espécies vegetais em uma mesma área reduz o desgaste do solo e a proliferação de pragas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "A diferença entre tempo e clima é que",
+    "options": [
+      "o clima muda a cada hora e o tempo permanece estável",
+      "o tempo se refere às condições momentâneas e o clima ao comportamento médio de vários anos",
+      "ambos os termos indicam exatamente a mesma coisa",
+      "o tempo é medido em anos e o clima em dias"
+    ],
+    "answer": 1,
+    "explanation": "O tempo atmosférico é o estado momentâneo da atmosfera, enquanto o clima é o padrão médio observado ao longo de muitos anos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "Em geral, ao subir uma montanha, a temperatura do ar tende a",
+    "options": [
+      "diminuir",
+      "aumentar",
+      "permanecer exatamente igual",
+      "variar sem relação com a altitude"
+    ],
+    "answer": 0,
+    "explanation": "O ar é mais rarefeito em altitudes maiores e retém menos calor, por isso a temperatura normalmente cai com a subida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "O ar aquecido tende a subir porque",
+    "options": [
+      "fica mais denso e forma áreas de alta pressão",
+      "perde toda a umidade ao ser resfriado",
+      "é atraído pela força das marés",
+      "fica menos denso e forma áreas de baixa pressão"
+    ],
+    "answer": 3,
+    "explanation": "O aquecimento expande o ar, que fica menos denso e sobe, criando zonas de baixa pressão atmosférica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "A umidade relativa do ar expressa",
+    "options": [
+      "a quantidade de vapor de água presente no ar em relação ao máximo possível",
+      "a velocidade dos ventos em uma região",
+      "a pressão atmosférica ao nível do mar",
+      "a temperatura máxima registrada no dia"
+    ],
+    "answer": 0,
+    "explanation": "A umidade relativa compara o vapor de água existente no ar com a quantidade máxima que ele poderia conter naquela temperatura.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "A chuva orográfica ocorre quando",
+    "options": [
+      "o ar seco desce rapidamente sobre o oceano",
+      "uma massa de ar úmida é forçada a subir ao encontrar uma montanha",
+      "duas massas de ar frio se encontram sem umidade",
+      "o solo aquecido libera vapor em grande quantidade"
+    ],
+    "answer": 1,
+    "explanation": "Ao subir a encosta, o ar úmido se resfria, o vapor condensa e forma nuvens que provocam chuva na vertente da montanha.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "As regiões próximas à linha do Equador apresentam temperaturas elevadas porque",
+    "options": [
+      "estão mais distantes do Sol que os polos",
+      "possuem maior altitude média que os trópicos",
+      "são banhadas por correntes marítimas frias",
+      "recebem raios solares mais perpendiculares ao longo do ano"
+    ],
+    "answer": 3,
+    "explanation": "Na faixa equatorial, os raios solares incidem mais diretamente, concentrando energia e elevando as temperaturas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-06",
+    "prompt": "Qual instrumento é utilizado para medir a velocidade dos ventos?",
+    "options": [
+      "Termômetro",
+      "Barômetro",
+      "Anemômetro",
+      "Pluviômetro"
+    ],
+    "answer": 2,
+    "explanation": "O anemômetro mede a velocidade e a direção dos ventos; o termômetro mede temperatura e o pluviômetro mede chuva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-07",
+    "prompt": "Uma bacia hidrográfica corresponde",
+    "options": [
+      "à área drenada por um rio principal e seus afluentes",
+      "ao conjunto de lagos existentes em um país",
+      "à parte do oceano próxima ao litoral",
+      "ao volume de água evaporado em uma região"
+    ],
+    "answer": 0,
+    "explanation": "A bacia hidrográfica reúne todo o terreno cujas águas escoam para um rio principal e seus tributários.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-07",
+    "prompt": "O local onde um rio deságua é chamado de",
+    "options": [
+      "nascente",
+      "leito",
+      "foz",
+      "afluente"
+    ],
+    "answer": 2,
+    "explanation": "A foz é o ponto final do rio, onde suas águas chegam a outro rio, a um lago ou ao mar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-07",
+    "prompt": "Um curso de água que desemboca em outro rio é denominado",
+    "options": [
+      "foz",
+      "delta",
+      "nascente",
+      "afluente"
+    ],
+    "answer": 3,
+    "explanation": "O afluente é um rio menor que deságua em outro rio, contribuindo para o aumento de sua vazão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-07",
+    "prompt": "A maior bacia hidrográfica do Brasil é a",
+    "options": [
+      "Bacia do Paraná",
+      "Bacia do São Francisco",
+      "Bacia do Tocantins-Araguaia",
+      "Bacia Amazônica"
+    ],
+    "answer": 3,
+    "explanation": "A Bacia Amazônica é a maior do Brasil e também a maior do mundo, ocupando grande parte da região Norte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-07",
+    "prompt": "Os oceanos cobrem aproximadamente que proporção da superfície terrestre?",
+    "options": [
+      "Cerca de 30%",
+      "Cerca de 50%",
+      "Cerca de 71%",
+      "Cerca de 90%"
+    ],
+    "answer": 2,
+    "explanation": "Cerca de 71% da superfície da Terra é coberta por água dos oceanos, restando aproximadamente 29% de terras emersas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-07",
+    "prompt": "O rio Amazonas deságua no oceano",
+    "options": [
+      "Pacífico",
+      "Índico",
+      "Atlântico",
+      "Glacial Ártico"
+    ],
+    "answer": 2,
+    "explanation": "O Amazonas corre de oeste para leste e deságua no oceano Atlântico, no litoral do estado do Pará.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-08",
+    "prompt": "A plataforma continental é",
+    "options": [
+      "a região mais profunda dos oceanos",
+      "uma cadeia de montanhas no fundo do mar",
+      "a porção submersa do continente, relativamente rasa, próxima à costa",
+      "a faixa de terra firme acima do nível do mar"
+    ],
+    "answer": 2,
+    "explanation": "A plataforma continental prolonga o continente sob o mar, com profundidades pequenas e grande importância econômica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-08",
+    "prompt": "A exploração econômica da plataforma continental brasileira destaca-se pela",
+    "options": [
+      "produção de carvão mineral em minas subterrâneas",
+      "extração de petróleo e pela pesca",
+      "plantação de café em áreas submersas",
+      "extração de minério de ferro no assoalho oceânico profundo"
+    ],
+    "answer": 1,
+    "explanation": "Na plataforma continental são encontrados importantes reservatórios de petróleo e áreas ricas em pescado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-08",
+    "prompt": "Um lago é definido como",
+    "options": [
+      "um rio de grande extensão que corre para o mar",
+      "uma depressão do terreno preenchida por água doce ou salgada",
+      "uma área de terra alagada apenas na época das chuvas",
+      "uma porção do oceano separada por uma ilha"
+    ],
+    "answer": 1,
+    "explanation": "O lago é uma massa de água acumulada em uma depressão natural ou artificial, sem ligação direta com o mar.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-08",
+    "prompt": "O Mar Cáspio é considerado um lago porque",
+    "options": [
+      "é uma grande massa de água cercada por terra, sem ligação direta com o oceano",
+      "possui água doce e correntes marítimas intensas",
+      "está ligado diretamente ao oceano Atlântico",
+      "é formado apenas por água das chuvas"
+    ],
+    "answer": 0,
+    "explanation": "Apesar do nome, o Cáspio não se comunica com os oceanos e é cercado por terras, sendo classificado como lago.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-08",
+    "prompt": "Lagos artificiais são geralmente criados por meio de",
+    "options": [
+      "represamento de rios para geração de energia ou abastecimento",
+      "movimentos tectônicos que abrem falhas no solo",
+      "erupções vulcânicas que bloqueiam vales",
+      "derretimento de geleiras em regiões polares"
+    ],
+    "answer": 0,
+    "explanation": "As represas construídas para usinas hidrelétricas ou para abastecimento formam grandes lagos artificiais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-geografia",
+    "topic_slug": "ef-geografia-08",
+    "prompt": "Qual lago é reconhecido como o mais profundo do mundo?",
+    "options": [
+      "Lago Vitória",
+      "Lago Titicaca",
+      "Lago Superior",
+      "Lago Baikal"
+    ],
+    "answer": 3,
+    "explanation": "O lago Baikal, na Rússia, é o mais profundo do planeta, com mais de 1.600 metros de profundidade.",
+    "source": "Banco SESEC 2026"
+  }
+]

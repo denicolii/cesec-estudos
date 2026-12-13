@@ -74,6 +74,18 @@
   </article>
 </section>
 
+{% if stats.review_count %}
+<section class="review-banner">
+  <div class="review-banner-icon">★</div>
+  <div class="review-banner-body">
+    <span class="eyebrow">Revisão inteligente</span>
+    <h3>{{ stats.review_count }} {{ 'questão' if stats.review_count == 1 else 'questões' }} na sua fila de revisão</h3>
+    <p>Questões erradas e marcadas aparecem primeiro nos próximos treinos e simulados.</p>
+  </div>
+  <a class="btn btn-primary" href="/revisar">Revisar agora</a>
+</section>
+{% endif %}
+
 {% if continue_topic %}
 <section class="continue-card">
   <div class="continue-icon">

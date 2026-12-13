@@ -1,0 +1,470 @@
+[
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-01",
+    "prompt": "No número 4.805.217, qual algarismo ocupa a ordem das centenas?",
+    "options": ["5", "0", "2", "1"],
+    "answer": 2,
+    "explanation": "O algarismo 2 está na casa das centenas, pois o número termina com 217.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-01",
+    "prompt": "No número 26.431.908, o algarismo 6 ocupa qual ordem?",
+    "options": ["Unidades de milhão", "Centenas de milhar", "Dezenas de milhar", "Unidades de milhar"],
+    "answer": 0,
+    "explanation": "O 6 vale 6.000.000, portanto ocupa a ordem das unidades de milhão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-01",
+    "prompt": "A decomposição 5 × 10.000 + 8 × 1.000 + 3 × 100 + 4 corresponde a qual número?",
+    "options": ["5.834", "58.340", "58.034", "58.304"],
+    "answer": 3,
+    "explanation": "Somando as parcelas, obtém-se 50.000 + 8.000 + 300 + 4 = 58.304.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-02",
+    "prompt": "Uma livraria recebeu 12 caixas com 35 livros cada uma e já vendeu 148 livros. Quantos livros ainda restam?",
+    "options": ["258", "272", "282", "292"],
+    "answer": 1,
+    "explanation": "As caixas totalizam 12 × 35 = 420 livros; retirando 148, restam 272.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-02",
+    "prompt": "Qual é o resultado da expressão 240 ÷ 6 + 7 × 8?",
+    "options": ["96", "104", "112", "88"],
+    "answer": 0,
+    "explanation": "Primeiro se resolve a divisão e a multiplicação: 40 + 56 = 96.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-02",
+    "prompt": "Em uma subtração, o minuendo é 1.000 e o subtraendo é 468. Qual é a diferença?",
+    "options": ["432", "512", "542", "532"],
+    "answer": 3,
+    "explanation": "A diferença é 1.000 - 468 = 532.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-03",
+    "prompt": "Qual dos números abaixo é divisível por 3 e por 5 ao mesmo tempo?",
+    "options": ["125", "230", "315", "412"],
+    "answer": 2,
+    "explanation": "315 termina em 5, logo é divisível por 5, e a soma de seus algarismos é 9, logo é divisível por 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-03",
+    "prompt": "O número 84 possui quantos divisores naturais?",
+    "options": ["10", "12", "8", "14"],
+    "answer": 1,
+    "explanation": "Como 84 = 2² × 3 × 7, o total de divisores é (2+1)(1+1)(1+1) = 12.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-03",
+    "prompt": "Qual é o menor múltiplo de 7 maior que 100?",
+    "options": ["98", "105", "112", "101"],
+    "answer": 1,
+    "explanation": "Os múltiplos de 7 próximos de 100 são 98 e 105; o primeiro maior que 100 é 105.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-04",
+    "prompt": "Qual é o MDC entre 48 e 72?",
+    "options": ["8", "12", "36", "24"],
+    "answer": 3,
+    "explanation": "48 = 2⁴ × 3 e 72 = 2³ × 3²; o máximo divisor comum é 2³ × 3 = 24.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-04",
+    "prompt": "Duas máquinas apitam em intervalos de 12 e 18 minutos. Se apitaram juntas às 8 horas, em quanto tempo apitarão juntas novamente?",
+    "options": ["36 minutos", "30 minutos", "48 minutos", "72 minutos"],
+    "answer": 0,
+    "explanation": "O menor intervalo comum é o MMC de 12 e 18, que é 36 minutos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-04",
+    "prompt": "Qual dos números a seguir é primo?",
+    "options": ["51", "57", "59", "63"],
+    "answer": 2,
+    "explanation": "59 tem apenas os divisores 1 e 59; os demais números são divisíveis por 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-05",
+    "prompt": "Qual é o valor de |-15| + |+7|?",
+    "options": ["22", "8", "15", "7"],
+    "answer": 3,
+    "explanation": "O módulo torna ambos os números positivos: 15 + 7 = 22.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-05",
+    "prompt": "Qual é o resultado de (-8) × (-3)?",
+    "options": ["-11", "24", "32", "5"],
+    "answer": 1,
+    "explanation": "O produto de dois números negativos é positivo, então (-8) × (-3) = 24.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-05",
+    "prompt": "A temperatura era de -4 °C e subiu 9 °C. Qual é a nova temperatura?",
+    "options": ["13 °C", "9 °C", "5 °C", "4 °C"],
+    "answer": 2,
+    "explanation": "Partindo de -4 e avançando 9 unidades na reta numérica, chega-se a 5 °C.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-06",
+    "prompt": "Quanto é 3/4 + 1/6?",
+    "options": ["11/12", "4/10", "7/12", "5/6"],
+    "answer": 0,
+    "explanation": "Com denominador comum 12, tem-se 9/12 + 2/12 = 11/12.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-06",
+    "prompt": "Qual fração é equivalente ao número decimal 0,25?",
+    "options": ["1/2", "1/4", "2/5", "1/25"],
+    "answer": 1,
+    "explanation": "0,25 corresponde a 25/100, que simplificado por 25 resulta em 1/4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-06",
+    "prompt": "Uma pessoa leu 2/5 de um livro de 180 páginas. Quantas páginas ela leu?",
+    "options": ["45", "60", "90", "72"],
+    "answer": 3,
+    "explanation": "Calcula-se 180 ÷ 5 = 36 e depois 36 × 2 = 72 páginas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-07",
+    "prompt": "Quanto é 1,25 + 0,8?",
+    "options": ["1,33", "2,5", "2,05", "1,05"],
+    "answer": 2,
+    "explanation": "Alinhando as casas decimais, 1,25 + 0,80 = 2,05.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-07",
+    "prompt": "Qual é o resultado de 0,6 × 0,4?",
+    "options": ["0,24", "0,10", "2,4", "0,024"],
+    "answer": 0,
+    "explanation": "6 × 4 = 24 e há duas casas decimais no total, logo o resultado é 0,24.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-07",
+    "prompt": "Entre os números 2,7; 2,07; 2,77 e 2,17, qual é o maior?",
+    "options": ["2,77", "2,7", "2,17", "2,07"],
+    "answer": 0,
+    "explanation": "Comparando as partes decimais, 2,77 é o maior valor da lista.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-08",
+    "prompt": "Em uma receita, 3 ovos fazem 12 panquecas. Quantos ovos são necessários para fazer 20 panquecas?",
+    "options": ["4", "6", "5", "8"],
+    "answer": 2,
+    "explanation": "Cada ovo rende 4 panquecas; para 20 panquecas são necessários 20 ÷ 4 = 5 ovos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-08",
+    "prompt": "Se 5 kg de arroz custam R$ 30,00, quanto custam 8 kg do mesmo arroz?",
+    "options": ["R$ 42,00", "R$ 48,00", "R$ 54,00", "R$ 36,00"],
+    "answer": 1,
+    "explanation": "O preço por quilo é R$ 6,00; assim, 8 kg custam 8 × 6 = R$ 48,00.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-08",
+    "prompt": "A razão entre meninos e meninas em uma turma é de 3 para 5. Se há 15 meninos, quantas meninas há?",
+    "options": ["9", "20", "40", "25"],
+    "answer": 3,
+    "explanation": "Como 15 ÷ 3 = 5, cada parte da razão vale 5; logo há 5 × 5 = 25 meninas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-09",
+    "prompt": "Quanto é 15% de 240?",
+    "options": ["24", "30", "32", "36"],
+    "answer": 3,
+    "explanation": "15% de 240 é 0,15 × 240 = 36.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-09",
+    "prompt": "Um produto de R$ 80,00 recebeu um desconto de 25%. Qual é o preço final?",
+    "options": ["R$ 60,00", "R$ 55,00", "R$ 65,00", "R$ 20,00"],
+    "answer": 0,
+    "explanation": "O desconto é 25% de 80 = R$ 20,00; portanto, o preço final é 80 - 20 = R$ 60,00.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-09",
+    "prompt": "Um capital de R$ 1.000,00 é aplicado a juros simples de 2% ao mês durante 5 meses. Qual é o total de juros?",
+    "options": ["R$ 50,00", "R$ 200,00", "R$ 100,00", "R$ 120,00"],
+    "answer": 2,
+    "explanation": "J = 1.000 × 0,02 × 5 = R$ 100,00 de juros.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-10",
+    "prompt": "Quantos metros há em 2,5 quilômetros?",
+    "options": ["250", "2.500", "25.000", "250.000"],
+    "answer": 1,
+    "explanation": "Cada quilômetro tem 1.000 metros; assim, 2,5 × 1.000 = 2.500 metros.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-10",
+    "prompt": "Três horas e vinte minutos correspondem a quantos minutos?",
+    "options": ["180", "200", "320", "240"],
+    "answer": 1,
+    "explanation": "Três horas são 180 minutos; somando 20, obtém-se 200 minutos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-11",
+    "prompt": "Um retângulo tem 12 cm de comprimento e 7 cm de largura. Qual é a sua área?",
+    "options": ["84 cm²", "38 cm²", "42 cm²", "96 cm²"],
+    "answer": 0,
+    "explanation": "A área do retângulo é comprimento × largura: 12 × 7 = 84 cm².",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-11",
+    "prompt": "Qual é o perímetro de um quadrado cujo lado mede 9 cm?",
+    "options": ["18 cm", "27 cm", "81 cm", "36 cm"],
+    "answer": 3,
+    "explanation": "O perímetro do quadrado é 4 × 9 = 36 cm.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-11",
+    "prompt": "Um triângulo tem base de 10 cm e altura de 6 cm. Qual é a sua área?",
+    "options": ["60 cm²", "16 cm²", "30 cm²", "36 cm²"],
+    "answer": 2,
+    "explanation": "A área do triângulo é base × altura ÷ 2: 10 × 6 ÷ 2 = 30 cm².",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-12",
+    "prompt": "Em um triângulo retângulo, o cateto oposto a um ângulo mede 6 cm e a hipotenusa mede 10 cm. Qual é o seno desse ângulo?",
+    "options": ["0,6", "0,8", "0,75", "1,6"],
+    "answer": 0,
+    "explanation": "O seno é a razão entre o cateto oposto e a hipotenusa: 6/10 = 0,6.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-12",
+    "prompt": "Um triângulo retângulo tem catetos de 3 cm e 4 cm. Qual é a medida da hipotenusa?",
+    "options": ["6 cm", "5 cm", "7 cm", "12 cm"],
+    "answer": 1,
+    "explanation": "Pelo teorema de Pitágoras, a hipotenusa ao quadrado é 9 + 16 = 25, logo mede 5 cm.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-13",
+    "prompt": "Quantos lados possui um dodecágono?",
+    "options": ["8", "10", "20", "12"],
+    "answer": 3,
+    "explanation": "O prefixo dodeca indica doze, portanto o dodecágono tem 12 lados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-13",
+    "prompt": "A soma dos ângulos internos de um quadrilátero é igual a:",
+    "options": ["180°", "270°", "360°", "540°"],
+    "answer": 2,
+    "explanation": "A soma dos ângulos internos de um polígono de 4 lados é (4 - 2) × 180° = 360°.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-14",
+    "prompt": "Qual dos sólidos abaixo é um poliedro?",
+    "options": ["Cilindro", "Cone", "Cubo", "Esfera"],
+    "answer": 2,
+    "explanation": "O cubo é formado apenas por faces planas, enquanto cilindro, cone e esfera têm superfícies curvas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-14",
+    "prompt": "Quantas faces tem um cubo?",
+    "options": ["4", "8", "12", "6"],
+    "answer": 3,
+    "explanation": "O cubo possui 6 faces quadradas, 12 arestas e 8 vértices.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-15",
+    "prompt": "Qual é o desenvolvimento do produto notável (x + 5)²?",
+    "options": ["x² + 10x + 25", "x² + 25", "x² + 5x + 25", "x² + 10x + 5"],
+    "answer": 0,
+    "explanation": "O quadrado da soma é x² + 2 × 5x + 5², ou seja, x² + 10x + 25.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-15",
+    "prompt": "Simplificando a expressão 3x + 5x - 2x, obtém-se:",
+    "options": ["10x", "6x", "8x", "4x"],
+    "answer": 1,
+    "explanation": "Somando e subtraindo os coeficientes, 3 + 5 - 2 = 6, resultando em 6x.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-16",
+    "prompt": "Fatorando a expressão x² - 9, obtém-se:",
+    "options": ["(x - 9)(x + 1)", "(x - 3)(x + 3)", "(x - 3)²", "(x + 9)(x - 2)"],
+    "answer": 1,
+    "explanation": "Trata-se de uma diferença de quadrados: x² - 3² = (x - 3)(x + 3).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-16",
+    "prompt": "Colocando o fator comum em evidência, a expressão 6x² + 9x é igual a:",
+    "options": ["3x(2x + 9)", "6x(x + 3)", "3x(2x + 3)", "9x(x + 1)"],
+    "answer": 2,
+    "explanation": "O fator comum é 3x; dividindo cada termo por 3x, obtém-se 3x(2x + 3).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-17",
+    "prompt": "Resolvendo a equação 2x + 7 = 19, qual é o valor de x?",
+    "options": ["5", "13", "12", "6"],
+    "answer": 3,
+    "explanation": "Subtraindo 7 de ambos os lados, 2x = 12; dividindo por 2, x = 6.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-17",
+    "prompt": "A soma de um número com o seu dobro é 27. Qual é esse número?",
+    "options": ["9", "13", "18", "6"],
+    "answer": 0,
+    "explanation": "Chamando o número de x, tem-se x + 2x = 27, logo 3x = 27 e x = 9.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-18",
+    "prompt": "Quais são as raízes da equação x² - 5x + 6 = 0?",
+    "options": ["1 e 6", "1 e 5", "2 e 3", "6 e 7"],
+    "answer": 2,
+    "explanation": "A soma das raízes é 5 e o produto é 6, portanto as raízes são 2 e 3.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-18",
+    "prompt": "Qual é o discriminante da equação x² + 4x + 3 = 0?",
+    "options": ["28", "4", "16", "12"],
+    "answer": 1,
+    "explanation": "O discriminante é b² - 4ac = 4² - 4 × 1 × 3 = 16 - 12 = 4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-18",
+    "prompt": "A equação x² - 16 = 0 tem como soluções:",
+    "options": ["Apenas 4", "Apenas 16", "8 e -8", "4 e -4"],
+    "answer": 3,
+    "explanation": "Isolando x², obtém-se x² = 16; logo x = 4 ou x = -4.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-19",
+    "prompt": "Em uma turma, as notas 5, 6, 7 e 8 foram obtidas, respectivamente, por 4, 6, 8 e 2 alunos. Qual nota foi a mais frequente?",
+    "options": ["7", "6", "8", "5"],
+    "answer": 0,
+    "explanation": "A nota 7 foi obtida por 8 alunos, o maior número de ocorrências.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-19",
+    "prompt": "Em um gráfico de setores, 25% dos entrevistados preferem a cor azul. Em um círculo de 360°, qual é o ângulo do setor correspondente ao azul?",
+    "options": ["90°", "25°", "180°", "75°"],
+    "answer": 0,
+    "explanation": "O setor de 25% corresponde a 0,25 × 360° = 90°.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-20",
+    "prompt": "As notas de um aluno em quatro provas foram 6, 7, 8 e 9. Qual é a média aritmética?",
+    "options": ["7", "7,5", "8", "6,5"],
+    "answer": 1,
+    "explanation": "A soma das notas é 30; dividindo por 4, a média é 7,5.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-20",
+    "prompt": "A média aritmética de três números é 12. Se dois deles são 10 e 14, qual é o terceiro número?",
+    "options": ["10", "14", "12", "8"],
+    "answer": 2,
+    "explanation": "A soma dos três números é 3 × 12 = 36; subtraindo 10 e 14, resta 12.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "ef-matematica",
+    "topic_slug": "ef-matematica-21",
+    "prompt": "Ao lançar um dado comum de seis faces, qual é a probabilidade de sair um número par?",
+    "options": ["1/6", "2/3", "1/3", "1/2"],
+    "answer": 3,
+    "explanation": "Há 3 números pares entre as 6 faces possíveis, então a probabilidade é 3/6 = 1/2.",
+    "source": "Banco SESEC 2026"
+  }
+]

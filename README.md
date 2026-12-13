@@ -5,10 +5,11 @@ Plataforma web local de estudos para o conteúdo programático do **CESEC**, com
 - **2 trilhas:** Ensino Fundamental (98 tópicos) e Ensino Médio (155 tópicos)
 - **253 tópicos** organizados por área, disciplina e assunto
 - **Vídeo-aula real do YouTube** para cada tópico (verificada via oEmbed) ou link de busca otimizada quando não há vídeo validado
-- **193 questões comentadas** no banco inicial, com feedback imediato (o arquivo de exemplo adiciona mais 2)
-- **Simulado misto** por área de conhecimento
+- **1.181 questões comentadas**, com pelo menos 50 questões diferentes por disciplina
+- **Simulado misto** por área de conhecimento, sem repetir questão na mesma prova
+- **Revisão inteligente**: questões erradas e marcadas voltam a aparecer primeiro
 - **Dashboard** com progresso geral, por disciplina, contadores, taxa de acerto, sequência de dias e “continuar de onde parei”
-- **Login simples** com progresso salvo no computador
+- **Login simples** com progresso salvo no servidor (Postgres), acessível de qualquer aparelho
 - Interface **responsiva** para computador e celular
 
 ---
@@ -37,7 +38,7 @@ E-mail: aluna@cesec.local
 Senha:  estudar123
 ```
 
-Você também pode criar a sua própria conta em **/registrar**. O progresso fica salvo no arquivo `cesec.db`.
+Você também pode criar a sua própria conta em **/registrar**. Localmente o progresso fica no arquivo `cesec.db`; no site publicado, fica no Postgres do servidor.
 
 ---
 
@@ -50,8 +51,9 @@ Você também pode criar a sua própria conta em **/registrar**. O progresso fic
 5. **Passo 3:** responda as questões. Cada resposta mostra na hora se acertou, qual era a correta e o porquê.
 6. Clique em **“Concluir tópico”** para atualizar o progresso.
 7. Use **Simulados** para misturar questões da área ou fazer o simulado geral.
+8. Use **Revisão** para responder de novo o que você errou ou marcou com “☆ Revisar depois”.
 
-O botão **“Refazer as que errei”** libera novamente apenas as questões erradas.
+Os simulados e treinos priorizam questões que você ainda não respondeu; depois entram as erradas/marcadas e, por último, as que você já acertou. Uma questão nunca se repete dentro da mesma prova.
 
 ---
 
@@ -99,32 +101,42 @@ New-NetFirewallRule -DisplayName "CESEC Estudos 8010" -Direction Inbound -Protoc
 
 ---
 
-## 5. Adicionar novas questões (sem duplicar)
+## 5. Banco de questões
 
-O banco já vem com **193 questões** (e o `data/exemplo_questoes.json` adiciona mais 2). Para incluir novas, edite ou crie um arquivo JSON no formato de `data/exemplo_questoes.json`:
+O conteúdo fica em `data/questions_bank.json` (1.181 questões, pelo menos 50 por disciplina). O arquivo é gerado a partir dos arquivos por disciplina em `data/bank/<disciplina>.json`.
 
-```json
-[
-  {
-    "subject_slug": "ef-portugues",
-    "topic_slug": "ef-portugues-13",
-    "prompt": "Pergunta aqui?",
-    "options": ["Alternativa A", "Alternativa B", "Alternativa C", "Alternativa D"],
-    "answer": 0,
-    "explanation": "Explicação curta do porquê.",
-    "source": "Meu banco"
-  }
-]
-```
-
-Depois rode:
+Para conferir e regerar o banco:
 
 ```powershell
-.\.venv\Scripts\python scripts\add_questions.py data\meu_arquivo.json
+# valida cada disciplina (duplicatas, encoding, tópicos e gabarito)
+.\.venv\Scripts\python scripts\validate_questions.py
+
+# junta as disciplinas, remove repetidas e confere o mínimo de 50
+.\.venv\Scripts\python scripts\merge_questions.py
+
+# testa banco, sorteio, simulados, treinos e revisão
+.\.venv\Scripts\python scripts\test_bank.py
+
+# testa as páginas e APIs com login
+.\.venv\Scripts\python scripts\test_web.py
+```
+
+Para incluir questões novas, edite o arquivo da disciplina em `data/bank/` (ou crie um JSON avulso no mesmo formato) e rode o merge. Formato de cada questão:
+
+```json
+{
+  "subject_slug": "ef-portugues",
+  "topic_slug": "ef-portugues-13",
+  "prompt": "Pergunta aqui?",
+  "options": ["Alternativa A", "Alternativa B", "Alternativa C", "Alternativa D"],
+  "answer": 0,
+  "explanation": "Explicação curta do porquê.",
+  "source": "Banco SESEC 2026"
+}
 ```
 
 - `answer` é o **índice** da alternativa correta: `0` = A, `1` = B, `2` = C, `3` = D.
-- O script ignora automaticamente questões repetidas.
+- O merge remove questões idênticas e muito parecidas.
 - Também existe a rota `POST /api/questions/import` (exige login), que recebe `{"questions": [...]}` e devolve quantas foram adicionadas/ignoradas.
 - Os slugs das disciplinas e tópicos estão em `app/curriculum.py` (ex.: `ef-matematica`, `em-biologia`).
 
@@ -166,18 +178,24 @@ cesec-estudos/
 ├── app/
 │   ├── main.py              # rotas e API
 │   ├── curriculum.py        # 253 tópicos do edital
-│   ├── questions_data.py    # banco inicial de questões
+│   ├── questions_data.py    # carrega data/questions_bank.json
 │   ├── models.py            # tabelas do banco
-│   ├── services.py          # progresso, estatísticas, vídeos
+│   ├── services.py          # progresso, sorteio, revisão, estatísticas
 │   ├── static/              # CSS e JavaScript
 │   └── templates/           # páginas HTML
 ├── scripts/
-│   ├── seed.py              # cria/atualiza banco
-│   ├── add_questions.py     # importa questões
+│   ├── seed.py              # cria/atualiza banco local
+│   ├── seed_production.py   # popula o Postgres de produção
+│   ├── add_questions.py     # importa questões avulsas
+│   ├── validate_questions.py# valida cada disciplina
+│   ├── merge_questions.py   # junta e remove duplicatas
+│   ├── test_bank.py         # testa banco e sorteio
+│   ├── test_web.py          # testa páginas e APIs
 │   └── fetch_videos.py      # busca e valida vídeos reais
 └── data/
-    ├── videos.json          # vídeos validados
-    └── exemplo_questoes.json
+    ├── questions_bank.json  # banco final usado pelo app
+    ├── bank/                # questões por disciplina
+    └── videos.json          # vídeos validados
 ```
 
 ---
@@ -196,7 +214,7 @@ Para começar absolutamente do zero, pare o servidor, apague `cesec.db` e rode `
 
 ## 9. Observações de segurança
 
-- Este é um app **local**: os dados ficam no seu computador, no arquivo `cesec.db`.
+- Localmente os dados ficam no arquivo `cesec.db`; no site publicado, no Postgres configurado em `DATABASE_URL`.
 - A chave de sessão fica em `.env` (não envie esse arquivo para ninguém).
 - Para uso fora de casa, não exponha esta porta diretamente na internet. Prefira um serviço como Tailscale ou Cloudflare Tunnel.
 - A conta de demonstração serve para testar. Para uso real, crie uma conta própria em **/registrar**.

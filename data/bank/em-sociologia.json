@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "A socialização que ocorre na primeira infância, em geral no interior da família, e na qual a criança aprende a linguagem e os valores básicos de seu grupo é chamada de:",
+    "options": [
+      "socialização secundária",
+      "socialização profissional",
+      "socialização primária",
+      "socialização política"
+    ],
+    "answer": 2,
+    "explanation": "A socialização primária acontece na infância e na família, formando as bases da identidade e da linguagem do indivíduo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "A escola, a igreja e o local de trabalho atuam como agentes de socialização secundária porque:",
+    "options": [
+      "introduzem o indivíduo em universos sociais específicos, como o escolar e o profissional",
+      "substituem integralmente os valores aprendidos no ambiente familiar",
+      "ocorrem somente antes do ingresso da criança na escola",
+      "dispensam regras e sanções na transmissão de condutas"
+    ],
+    "answer": 0,
+    "explanation": "A socialização secundária ocorre em instituições específicas e se soma à socialização primária, sem anulá-la.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "Para Émile Durkheim, os fatos sociais possuem como característica principal a coercitividade, o que significa que eles:",
+    "options": [
+      "dependem da vontade individual de cada pessoa",
+      "exercem pressão sobre os indivíduos e se impõem a eles",
+      "só existem em sociedades sem divisão do trabalho",
+      "são criados isoladamente por cada consciência particular"
+    ],
+    "answer": 1,
+    "explanation": "A coercitividade é a capacidade dos fatos sociais de se imporem aos indivíduos, independentemente de sua vontade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "Um comerciante calcula custos, compara preços e escolhe a estratégia que considera mais eficaz para ampliar seu lucro. Na tipologia de Max Weber, essa conduta é um exemplo de ação:",
+    "options": [
+      "tradicional, baseada em costumes herdados",
+      "afetiva, orientada por sentimentos",
+      "social desprovida de sentido",
+      "racional com relação a fins"
+    ],
+    "answer": 3,
+    "explanation": "A ação racional com relação a fins é planejada com base em cálculos sobre os meios mais adequados para atingir um objetivo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "Na análise de Karl Marx, a alienação do trabalhador na produção capitalista decorre principalmente do fato de que ele:",
+    "options": [
+      "não tem controle sobre o processo nem sobre o produto do seu trabalho",
+      "recebe salários superiores ao valor que produz",
+      "participa das decisões da empresa como proprietário",
+      "trabalha apenas por prazer e realização pessoal"
+    ],
+    "answer": 0,
+    "explanation": "Marx entende a alienação como a perda do controle do trabalhador sobre o processo produtivo e sobre aquilo que produz.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "São exemplos de instituições sociais, entendidas como padrões estáveis de normas e práticas que organizam a vida coletiva:",
+    "options": [
+      "apenas os órgãos do Poder Judiciário",
+      "somente as empresas privadas de grande porte",
+      "a família, a escola, a religião e o Estado",
+      "os costumes individuais sem relevância coletiva"
+    ],
+    "answer": 2,
+    "explanation": "Instituições sociais são padrões duradouros de organização da vida coletiva, como família, escola, religião e Estado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "Olhares de reprovação, comentários e a perda de prestígio diante do grupo são formas de:",
+    "options": [
+      "controle social exercido por leis escritas e tribunais",
+      "controle social informal, que age por meio de sanções difusas",
+      "sanção penal aplicada pelo Estado",
+      "punição prevista no Código Penal"
+    ],
+    "answer": 1,
+    "explanation": "O controle social informal se dá por meio de reações cotidianas do grupo, sem leis formais ou punições jurídicas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "Segundo a sociologia, um grupo primário caracteriza-se por:",
+    "options": [
+      "relações impessoais e estritamente contratuais",
+      "grande número de membros e contatos passageiros",
+      "vínculos mediados apenas por interesses econômicos",
+      "relações pessoais, afetivas e duradouras, como na família"
+    ],
+    "answer": 3,
+    "explanation": "Grupos primários, como a família e os amigos próximos, baseiam-se em laços afetivos, pessoais e duradouros.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "Em sociologia, chama-se papel social:",
+    "options": [
+      "o conjunto de expectativas e comportamentos esperados de quem ocupa determinado status",
+      "a posição econômica herdada exclusivamente da família",
+      "o documento que comprova a ocupação profissional",
+      "a função exercida apenas por autoridades do Estado"
+    ],
+    "answer": 0,
+    "explanation": "Papel social é o conjunto de condutas esperadas de uma pessoa em razão do status que ela ocupa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-01",
+    "prompt": "O fato de uma criança criada em ambiente isolado não desenvolver hábitos tipicamente humanos evidencia que:",
+    "options": [
+      "a cultura é transmitida por herança genética",
+      "o comportamento humano é determinado apenas pelos instintos",
+      "a socialização é indispensável para a formação do indivíduo como ser social",
+      "a vida em sociedade impede o desenvolvimento da linguagem"
+    ],
+    "answer": 2,
+    "explanation": "Sem convivência social e aprendizado, o ser humano não adquire linguagem, valores e hábitos culturais, o que mostra a importância da socialização.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "O índice de Gini, usado para medir a desigualdade de renda em um país, varia de 0 a 1. Quanto mais próximo de 1, o indicador revela que:",
+    "options": [
+      "a renda está distribuída de forma totalmente igualitária",
+      "há maior concentração de renda entre poucos",
+      "o país possui maior número de habitantes",
+      "a população tem escolaridade mais alta"
+    ],
+    "answer": 1,
+    "explanation": "Quanto mais próximo de 1, maior a concentração de renda; quanto mais perto de 0, mais igualitária é a distribuição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "A noção de racismo estrutural indica que o racismo:",
+    "options": [
+      "se resume a atos conscientes de indivíduos preconceituosos",
+      "desapareceu com a abolição da escravidão em 1888",
+      "ocorre apenas em países sem leis antirracistas",
+      "está enraizado em práticas e instituições que reproduzem desigualdades raciais"
+    ],
+    "answer": 3,
+    "explanation": "O racismo estrutural não se limita a atitudes individuais: ele está incorporado em instituições e práticas sociais que geram desigualdades.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "No Brasil, os indicadores de renda e de serviços públicos mostram historicamente que:",
+    "options": [
+      "as regiões Norte e Nordeste apresentam, em média, piores indicadores sociais que o Sudeste",
+      "todas as regiões apresentam exatamente o mesmo nível de desenvolvimento",
+      "o Sudeste concentra os piores índices de saneamento do país",
+      "a desigualdade regional foi totalmente eliminada nas últimas décadas"
+    ],
+    "answer": 0,
+    "explanation": "Os dados socioeconômicos revelam histórica desigualdade regional, com piores indicadores nas regiões Norte e Nordeste.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "O Índice de Desenvolvimento Humano (IDH) combina três dimensões. São elas:",
+    "options": [
+      "renda, população e área territorial",
+      "exportações, importações e câmbio",
+      "saúde (expectativa de vida), educação (escolaridade) e renda",
+      "clima, relevo e vegetação"
+    ],
+    "answer": 2,
+    "explanation": "O IDH reúne indicadores de saúde, educação e renda para avaliar o desenvolvimento humano de um país.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "A chamada divisão sexual do trabalho refere-se:",
+    "options": [
+      "à separação entre trabalhadores sindicalizados e não sindicalizados",
+      "à atribuição desigual de tarefas e funções a homens e mulheres, inclusive no trabalho doméstico",
+      "à proibição legal do trabalho feminino em todos os setores",
+      "à divisão de lucros entre sócios de uma empresa"
+    ],
+    "answer": 1,
+    "explanation": "A divisão sexual do trabalho distribui de forma desigual tarefas produtivas e reprodutivas entre homens e mulheres.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "Nas sociedades de castas, a posição social de uma pessoa é, em regra:",
+    "options": [
+      "definida por concurso público de mérito",
+      "obtida por eleição periódica",
+      "totalmente aberta à mobilidade individual",
+      "herdada e ligada ao nascimento, com forte endogamia"
+    ],
+    "answer": 3,
+    "explanation": "Nas castas, o status é herdado e praticamente imutável, com fortes restrições ao casamento entre grupos diferentes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "Um jovem de família pobre que conclui a universidade e passa a exercer profissão de alta renda ilustra:",
+    "options": [
+      "mobilidade social vertical ascendente",
+      "mobilidade social horizontal",
+      "imobilidade típica das castas",
+      "mobilidade geográfica sem mudança de classe"
+    ],
+    "answer": 0,
+    "explanation": "A mobilidade vertical ascendente ocorre quando o indivíduo sobe de estrato social, melhorando sua posição socioeconômica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "Programas de transferência de renda, como o Bolsa Família, têm como objetivo principal:",
+    "options": [
+      "aumentar a carga tributária sobre as famílias ricas",
+      "substituir a educação pública pela iniciativa privada",
+      "reduzir a pobreza por meio de auxílio financeiro condicionado a compromissos como frequência escolar",
+      "financiar apenas grandes empresas exportadoras"
+    ],
+    "answer": 2,
+    "explanation": "Esses programas transferem renda a famílias pobres e exigem contrapartidas, como matrícula e frequência escolar dos filhos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "A Constituição de 1988 assegura às comunidades quilombolas:",
+    "options": [
+      "a proibição de manterem suas manifestações culturais",
+      "o direito à titulação de suas terras e ao reconhecimento de sua identidade cultural",
+      "a obrigação de abandonar suas terras tradicionais",
+      "a perda da cidadania brasileira"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição reconhece o direito das comunidades quilombolas à propriedade de suas terras e à preservação de sua cultura.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-02",
+    "prompt": "A distinção sociológica entre preconceito e discriminação é que:",
+    "options": [
+      "ambos são exatamente a mesma coisa",
+      "discriminação é apenas um sentimento, e preconceito é uma ação",
+      "preconceito é sempre legal e discriminação sempre ilegal",
+      "preconceito é uma atitude ou juízo prévio, enquanto discriminação é a prática que trata alguém de forma desigual"
+    ],
+    "answer": 3,
+    "explanation": "O preconceito é uma opinião prévia e negativa; a discriminação é a ação concreta que prejudica ou exclui pessoas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "Em sentido antropológico amplo, cultura pode ser definida como:",
+    "options": [
+      "o conjunto de obras de arte eruditas de um país",
+      "o grau de instrução formal medido por diplomas",
+      "o conjunto de crenças, valores, costumes, conhecimentos e práticas de um povo",
+      "apenas os hábitos individuais de consumo"
+    ],
+    "answer": 2,
+    "explanation": "Na antropologia, cultura abrange tudo o que é aprendido e compartilhado por um grupo social, e não apenas a arte erudita.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "São exemplos de patrimônio cultural imaterial:",
+    "options": [
+      "a capoeira, o frevo e as festas juninas",
+      "igrejas barrocas e palácios históricos",
+      "esculturas de mármore e pinturas a óleo",
+      "sítios arqueológicos com fósseis"
+    ],
+    "answer": 0,
+    "explanation": "O patrimônio imaterial envolve práticas, saberes e celebrações, como a capoeira, o frevo e as festas juninas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "O conceito de indústria cultural, formulado por Adorno e Horkheimer, critica:",
+    "options": [
+      "a produção artesanal de bens culturais únicos",
+      "a produção padronizada de bens culturais voltada ao consumo de massa",
+      "a preservação de tradições populares locais",
+      "o ensino de artes nas escolas públicas"
+    ],
+    "answer": 1,
+    "explanation": "A indústria cultural designa a produção em série de bens culturais padronizados, orientada pelo consumo de massa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "Na obra de Durkheim, a solidariedade orgânica predomina em sociedades:",
+    "options": [
+      "sem qualquer forma de divisão do trabalho",
+      "organizadas apenas por laços de parentesco",
+      "em que todos executam as mesmas tarefas",
+      "com acentuada divisão do trabalho, em que os indivíduos dependem uns dos outros"
+    ],
+    "answer": 3,
+    "explanation": "A solidariedade orgânica surge da divisão do trabalho, que torna os indivíduos interdependentes nas sociedades modernas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "A organização científica do trabalho proposta por Frederick Taylor baseia-se em:",
+    "options": [
+      "separação entre planejamento e execução, com controle rígido dos tempos e movimentos",
+      "autonomia total do trabalhador para definir seu ritmo",
+      "eliminação de qualquer forma de supervisão",
+      "rodízio de funções sem padronização de tarefas"
+    ],
+    "answer": 0,
+    "explanation": "O taylorismo separa quem planeja de quem executa e controla rigidamente os tempos e movimentos para aumentar a produtividade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "Entre as características do modelo toyotista de produção, destaca-se:",
+    "options": [
+      "produção em grandes estoques para garantir estabilidade",
+      "linha de montagem rígida com trabalhador especializado em uma única tarefa",
+      "produção flexível, com estoques reduzidos e trabalho em equipe",
+      "proibição do uso de máquinas automatizadas"
+    ],
+    "answer": 2,
+    "explanation": "O toyotismo adota produção flexível e estoques reduzidos, com equipes polivalentes e controle de qualidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "O conceito de violência simbólica, em Pierre Bourdieu, refere-se a:",
+    "options": [
+      "agressões físicas cometidas por grupos armados",
+      "imposição de padrões e valores que faz os dominados aceitarem a dominação como natural",
+      "destruição de símbolos religiosos em protestos",
+      "punições previstas no Código Penal"
+    ],
+    "answer": 1,
+    "explanation": "A violência simbólica é a imposição de significados e valores que legitima a dominação, fazendo-a parecer natural aos dominados.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "A Lei Maria da Penha (Lei nº 11.340/2006) tem como objetivo:",
+    "options": [
+      "regular o divórcio entre casais sem filhos",
+      "punir apenas a violência praticada em locais públicos",
+      "substituir a atuação da polícia por juizados de pequenas causas",
+      "criar mecanismos de prevenção e punição à violência doméstica e familiar contra a mulher"
+    ],
+    "answer": 3,
+    "explanation": "A lei cria mecanismos de prevenção, assistência e punição para coibir a violência doméstica e familiar contra a mulher.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-03",
+    "prompt": "O relativismo cultural, proposta de análise antropológica, defende que:",
+    "options": [
+      "cada cultura deve ser compreendida segundo seus próprios valores, sem julgá-la a partir de outra",
+      "há uma única cultura superior às demais",
+      "todas as culturas devem ser avaliadas por padrões ocidentais",
+      "as diferenças culturais são irrelevantes para a pesquisa"
+    ],
+    "answer": 0,
+    "explanation": "O relativismo cultural evita julgar outras culturas por padrões externos e procura compreendê-las em seu próprio contexto.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "A globalização pode ser definida como:",
+    "options": [
+      "o fechamento das economias nacionais ao comércio exterior",
+      "a adoção de uma única moeda por todos os países",
+      "o processo de integração econômica, política, cultural e informacional entre países",
+      "a extinção das empresas transnacionais"
+    ],
+    "answer": 2,
+    "explanation": "A globalização intensifica as relações econômicas, políticas, culturais e informacionais entre diferentes países.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "As empresas transnacionais caracterizam-se por:",
+    "options": [
+      "atuarem apenas no país onde foram criadas",
+      "distribuírem etapas de produção e filiais em vários países",
+      "serem controladas exclusivamente por organizações sindicais",
+      "produzirem somente bens agrícolas para o mercado local"
+    ],
+    "answer": 1,
+    "explanation": "Transnacionais instalam filiais e organizam partes da produção em diferentes países, aproveitando mercados e custos locais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "A expressão \"compressão espaço-tempo\", associada à globalização, descreve:",
+    "options": [
+      "o aumento do tempo necessário para percorrer longas distâncias",
+      "a redução das diferenças econômicas entre os países",
+      "o fim das comunicações por satélite",
+      "a sensação de encurtamento das distâncias e aceleração do tempo social graças às tecnologias"
+    ],
+    "answer": 3,
+    "explanation": "As tecnologias de transporte e comunicação encurtam distâncias e aceleram o ritmo das relações sociais, produzindo a compressão espaço-tempo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "Na nova divisão internacional do trabalho, muitos países periféricos:",
+    "options": [
+      "fornecem produtos de baixo valor agregado e mão de obra barata às cadeias produtivas globais",
+      "concentram toda a pesquisa tecnológica mundial",
+      "não participam do comércio internacional",
+      "controlam as principais bolsas de valores do planeta"
+    ],
+    "answer": 0,
+    "explanation": "Na divisão internacional do trabalho, países periféricos costumam ocupar posições de menor valor agregado nas cadeias produtivas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "O contato entre culturas no mundo globalizado costuma produzir:",
+    "options": [
+      "o desaparecimento imediato de todas as tradições locais",
+      "a proibição de manifestações culturais estrangeiras",
+      "combinações e misturas culturais, chamadas de hibridismo",
+      "a uniformização total dos hábitos de todos os povos"
+    ],
+    "answer": 2,
+    "explanation": "O hibridismo cultural resulta da mistura e ressignificação de elementos de diferentes culturas em contato.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "O Mercado Comum do Sul (Mercosul) é um exemplo de:",
+    "options": [
+      "órgão do Poder Judiciário brasileiro",
+      "bloco econômico formado por países da América do Sul",
+      "aliança militar da América do Norte",
+      "organização voltada apenas ao controle de epidemias"
+    ],
+    "answer": 1,
+    "explanation": "O Mercosul é um bloco econômico de integração regional entre países da América do Sul.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "As políticas neoliberais aplicadas a partir dos anos 1980 defendem:",
+    "options": [
+      "a ampliação do monopólio estatal sobre todas as empresas",
+      "o fim do comércio internacional",
+      "o aumento das barreiras alfandegárias em todo o mundo",
+      "a redução da intervenção do Estado na economia e a valorização do mercado"
+    ],
+    "answer": 3,
+    "explanation": "O neoliberalismo propõe menos intervenção estatal, privatizações e maior liberdade para o mercado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "A exclusão digital agrava desigualdades sociais porque:",
+    "options": [
+      "parte da população não tem acesso a equipamentos, conexão e habilidades para usar as tecnologias",
+      "todos os cidadãos recebem internet gratuita de alta velocidade",
+      "as tecnologias são distribuídas igualmente entre ricos e pobres",
+      "o uso da internet não influencia a vida escolar e profissional"
+    ],
+    "answer": 0,
+    "explanation": "Sem acesso a dispositivos, conexão e letramento digital, parte da população fica privada de oportunidades educacionais e de trabalho.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-04",
+    "prompt": "Segundo o direito internacional, refugiado é a pessoa que:",
+    "options": [
+      "viaja a turismo para outro país por curta temporada",
+      "migra em busca de melhores salários em empresas estrangeiras",
+      "deixa seu país por fundado temor de perseguição, guerra ou grave violação de direitos humanos",
+      "é transferida por sua empresa para trabalhar no exterior"
+    ],
+    "answer": 2,
+    "explanation": "O refugiado foge de perseguição, conflitos ou graves violações de direitos humanos e necessita de proteção internacional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "Para T. H. Marshall, a cidadania é composta por três tipos de direitos. São eles:",
+    "options": [
+      "civis, militares e religiosos",
+      "civis, políticos e sociais",
+      "econômicos, ambientais e digitais",
+      "trabalhistas, fiscais e administrativos"
+    ],
+    "answer": 1,
+    "explanation": "Marshall divide a cidadania em direitos civis, políticos e sociais, conquistados historicamente.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "A Declaração Universal dos Direitos Humanos, adotada pela ONU em 1948, estabelece que:",
+    "options": [
+      "apenas cidadãos de países ricos possuem direitos",
+      "os direitos humanos valem somente em tempo de guerra",
+      "cada Estado pode escolher quais pessoas têm dignidade",
+      "todos os seres humanos nascem livres e iguais em dignidade e direitos"
+    ],
+    "answer": 3,
+    "explanation": "A Declaração afirma a igualdade e a dignidade de todos os seres humanos, independentemente de nacionalidade, origem ou condição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "No Brasil, o direito de voto às mulheres foi assegurado em âmbito nacional:",
+    "options": [
+      "pelo Código Eleitoral de 1932",
+      "pela Constituição de 1988",
+      "pela Proclamação da República, em 1889",
+      "pela Lei Áurea, em 1888"
+    ],
+    "answer": 0,
+    "explanation": "O Código Eleitoral de 1932 garantiu o voto feminino no Brasil, consolidado pela Constituição de 1934.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "O plebiscito é um instrumento de participação política em que:",
+    "options": [
+      "o povo elege seus representantes para o Legislativo",
+      "os juízes decidem sobre a constitucionalidade das leis",
+      "a população é consultada a votar sobre uma questão específica antes da decisão",
+      "o presidente governa por decretos sem consulta"
+    ],
+    "answer": 2,
+    "explanation": "No plebiscito, a população é consultada previamente sobre uma questão política ou institucional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "Os movimentos sociais são definidos como:",
+    "options": [
+      "grupos de empresas que buscam lucro no mercado",
+      "ações coletivas organizadas que reivindicam mudanças ou direitos na sociedade",
+      "partidos políticos registrados na Justiça Eleitoral",
+      "órgãos do Estado responsáveis pela arrecadação de impostos"
+    ],
+    "answer": 1,
+    "explanation": "Movimentos sociais são ações coletivas organizadas em torno de demandas e projetos de transformação ou defesa de direitos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "Os conselhos de políticas públicas e o orçamento participativo são exemplos de:",
+    "options": [
+      "privatização de serviços públicos",
+      "controle exercido apenas pelo Poder Judiciário",
+      "voto obrigatório para maiores de 70 anos",
+      "participação da sociedade na gestão e no controle das políticas públicas"
+    ],
+    "answer": 3,
+    "explanation": "Conselhos e orçamento participativo ampliam a participação social na gestão e na fiscalização das políticas públicas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "Os partidos políticos têm como função principal:",
+    "options": [
+      "organizar a participação política, agregar interesses e disputar eleições",
+      "julgar crimes cometidos por autoridades",
+      "administrar diretamente os hospitais públicos",
+      "fiscalizar as contas dos municípios, função exclusiva dos tribunais"
+    ],
+    "answer": 0,
+    "explanation": "Partidos agregam demandas sociais, organizam a disputa eleitoral e estruturam a representação política.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "Manifestações públicas e abaixo-assinados são formas de participação política:",
+    "options": [
+      "restritas aos membros do Congresso Nacional",
+      "consideradas ilegais em qualquer circunstância",
+      "não institucionais, que pressionam autoridades fora do voto",
+      "que substituem todas as eleições"
+    ],
+    "answer": 2,
+    "explanation": "Manifestações e abaixo-assinados são formas não institucionais de pressão política, complementares à participação eleitoral.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-05",
+    "prompt": "A Constituição de 1988, conhecida como \"Constituição Cidadã\", caracteriza-se por:",
+    "options": [
+      "restringir o voto aos proprietários de terras",
+      "ampliar direitos sociais e fundamentais, como saúde e educação",
+      "eliminar a separação dos poderes",
+      "proibir a criação de sindicatos"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição de 1988 ampliou direitos civis, políticos e sociais e ficou conhecida como Constituição Cidadã.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "No Brasil, as funções de legislar, administrar e julgar são exercidas, respectivamente, por:",
+    "options": [
+      "Judiciário, Legislativo e Executivo",
+      "Executivo, Judiciário e Legislativo",
+      "Legislativo, Judiciário e Executivo",
+      "Legislativo, Executivo e Judiciário"
+    ],
+    "answer": 3,
+    "explanation": "O Legislativo elabora as leis, o Executivo administra o Estado e o Judiciário julga os conflitos e aplica a lei.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "O federalismo brasileiro organiza o Estado em:",
+    "options": [
+      "União, estados, Distrito Federal e municípios, com autonomia relativa",
+      "um único governo central sem divisões",
+      "apenas estados, sem municípios",
+      "províncias subordinadas a um império"
+    ],
+    "answer": 0,
+    "explanation": "O Brasil é uma federação formada por União, estados, Distrito Federal e municípios, cada um com competências próprias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "As medidas provisórias, editadas pelo presidente da República:",
+    "options": [
+      "têm validade permanente sem apreciação do Congresso",
+      "só podem tratar de matéria penal",
+      "têm força de lei, mas precisam ser apreciadas pelo Congresso em prazo constitucional",
+      "são aprovadas exclusivamente pelo Supremo Tribunal Federal"
+    ],
+    "answer": 2,
+    "explanation": "A medida provisória tem força de lei imediata, mas depende de apreciação do Congresso dentro do prazo constitucional para se tornar definitiva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "O mandato de um senador da República é de:",
+    "options": [
+      "quatro anos, com uma reeleição",
+      "oito anos, renovando-se o Senado alternadamente em um e dois terços",
+      "dois anos, coincidindo com eleições municipais",
+      "dez anos, sem possibilidade de reeleição"
+    ],
+    "answer": 1,
+    "explanation": "O senador cumpre mandato de oito anos, e a renovação do Senado ocorre de forma alternada entre um e dois terços.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "Compete ao Supremo Tribunal Federal, entre outras funções:",
+    "options": [
+      "elaborar o orçamento anual da União",
+      "administrar diretamente os estados",
+      "criar leis de iniciativa popular",
+      "julgar a constitucionalidade de leis e atos normativos"
+    ],
+    "answer": 3,
+    "explanation": "O STF é o guardião da Constituição e exerce o controle de constitucionalidade das leis e atos normativos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "De acordo com a Constituição, a idade mínima para se candidatar à Presidência da República é:",
+    "options": [
+      "35 anos",
+      "18 anos",
+      "21 anos",
+      "30 anos"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição exige idade mínima de 35 anos para candidatura à Presidência da República.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "Nas eleições para a Câmara dos Deputados, o sistema eleitoral adotado no Brasil é o:",
+    "options": [
+      "majoritário de dois turnos",
+      "distrital puro, sem partidos",
+      "proporcional, em que as vagas são distribuídas conforme a votação dos partidos e coligações",
+      "sorteio entre os candidatos registrados"
+    ],
+    "answer": 2,
+    "explanation": "A Câmara dos Deputados é eleita pelo sistema proporcional, que distribui as vagas de acordo com a votação partidária.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "Dizer que o Estado brasileiro é laico significa que:",
+    "options": [
+      "o catolicismo é a religião oficial do país",
+      "não há religião oficial e o Estado deve garantir a liberdade religiosa",
+      "as religiões são proibidas em espaços privados",
+      "somente ministros religiosos podem ocupar cargos públicos"
+    ],
+    "answer": 1,
+    "explanation": "O Estado laico não adota religião oficial e deve assegurar a liberdade de crença e de culto a todos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-sociologia",
+    "topic_slug": "em-sociologia-06",
+    "prompt": "O impeachment do presidente da República pode ocorrer quando ele:",
+    "options": [
+      "perde popularidade nas pesquisas de opinião",
+      "discorda do Congresso em projetos de lei",
+      "é derrotado em uma eleição municipal",
+      "comete crime de responsabilidade, conforme processo previsto na Constituição"
+    ],
+    "answer": 3,
+    "explanation": "O impeachment é o processo que pode destituir o presidente por crime de responsabilidade, seguindo o rito constitucional.",
+    "source": "Banco SESEC 2026"
+  }
+]

@@ -25,3 +25,4 @@ Thumbs.db
 
 .vercel/
 _deploy.py
+.env*

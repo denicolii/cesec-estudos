@@ -1,0 +1,94 @@
+{
+  "subject_slug": "em-portugues",
+  "subject_name": "Língua Portuguesa",
+  "track_slug": "em",
+  "track_name": "Ensino Médio",
+  "area_name": "Linguagens e Códigos",
+  "level": "Ensino Médio",
+  "required_questions": 52,
+  "minimum_questions": 50,
+  "rules": [
+    "Escreva em português do Brasil com acentuação correta e UTF-8 limpo.",
+    "Cada questão deve ter enunciado próprio, 4 alternativas (A-D), apenas 1 correta e explicação curta.",
+    "Não repita a mesma pergunta nem varie apenas uma palavra; cada questão deve cobrar um fato/habilidade diferente.",
+    "Distribua o gabarito entre as posições 0, 1, 2 e 3 (A, B, C, D) de forma equilibrada.",
+    "As alternativas erradas devem ser plausíveis, mas claramente incorretas para quem domina o conteúdo.",
+    "Cubra TODOS os tópicos listados, com pelo menos 1 questão por tópico e prioridade para os tópicos com mais peso.",
+    "Use somente os topic_slug e subject_slug informados neste arquivo.",
+    "Não use imagens, tabelas externas ou links; o enunciado precisa ser autossuficiente.",
+    "Para cálculos, confira o resultado e escreva as alternativas com valores plausíveis.",
+    "A explicação deve dizer o porquê da alternativa correta em 1 ou 2 frases."
+  ],
+  "schema_example": {
+    "subject_slug": "slug-da-disciplina",
+    "topic_slug": "slug-do-topico",
+    "prompt": "Enunciado completo da questão?",
+    "options": [
+      "Alternativa A",
+      "Alternativa B",
+      "Alternativa C",
+      "Alternativa D"
+    ],
+    "answer": 0,
+    "explanation": "Comentário curto explicando o gabarito."
+  },
+  "topics": [
+    {
+      "slug": "em-portugues-01",
+      "name": "Interpretação de texto e elementos da comunicação"
+    },
+    {
+      "slug": "em-portugues-02",
+      "name": "Tipologias textuais e funções da linguagem"
+    },
+    {
+      "slug": "em-portugues-03",
+      "name": "Ortografia e fonética: separação silábica e acentuação"
+    },
+    {
+      "slug": "em-portugues-04",
+      "name": "Morfologia: estrutura e formação de palavras"
+    },
+    {
+      "slug": "em-portugues-05",
+      "name": "Classes gramaticais e flexão nominal"
+    },
+    {
+      "slug": "em-portugues-06",
+      "name": "Flexão verbal"
+    },
+    {
+      "slug": "em-portugues-07",
+      "name": "Sintaxe: termos da oração"
+    },
+    {
+      "slug": "em-portugues-08",
+      "name": "Colocação pronominal"
+    },
+    {
+      "slug": "em-portugues-09",
+      "name": "Concordância verbal e nominal"
+    },
+    {
+      "slug": "em-portugues-10",
+      "name": "Regência verbal e nominal, crase"
+    },
+    {
+      "slug": "em-portugues-11",
+      "name": "Classificação das orações"
+    },
+    {
+      "slug": "em-portugues-12",
+      "name": "Semântica: sinônimos, antônimos, homônimos e parônimos"
+    },
+    {
+      "slug": "em-portugues-13",
+      "name": "Figuras de linguagem, conotação e denotação"
+    },
+    {
+      "slug": "em-portugues-14",
+      "name": "Pontuação e redação dissertativa"
+    }
+  ],
+  "output_file": "cesec-estudos/data/bank/em-portugues.json"
+}

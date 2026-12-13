@@ -1,0 +1,730 @@
+[
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Complete corretamente: \"She is ___ honest person.\"",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "(nenhum artigo)"
+    ],
+    "answer": 0,
+    "explanation": "Usa-se \"an\" antes de som de vogal; em \"honest\" o \"h\" é mudo, então a palavra começa com som de vogal.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Complete corretamente: \"___ sun rises in the east.\"",
+    "options": [
+      "A",
+      "An",
+      "(nenhum artigo)",
+      "The"
+    ],
+    "answer": 3,
+    "explanation": "Usa-se \"the\" para um objeto único e específico, como o sol.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Em \"I bought a book and the book was expensive\", por que o artigo muda de \"a\" para \"the\"?",
+    "options": [
+      "Porque \"a\" é usado antes de plural e \"the\" antes de singular.",
+      "Porque \"a\" apresenta o livro pela primeira vez e \"the\" retoma algo já mencionado.",
+      "Porque \"the\" só pode ser usado com objetos caros.",
+      "Porque \"a\" e \"the\" são sinônimos e a troca é livre."
+    ],
+    "answer": 1,
+    "explanation": "\"A\" introduz um elemento novo no discurso; \"the\" retoma um elemento já conhecido pelo interlocutor.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Qual WH-question completa a pergunta: \"___ are you crying?\" (Por que você está chorando?)",
+    "options": [
+      "Who",
+      "Why",
+      "Where",
+      "When"
+    ],
+    "answer": 1,
+    "explanation": "\"Why\" é usado para perguntar o motivo ou a razão de algo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Complete a pergunta e a resposta: \"___ is your birthday?\" — \"It's in May.\"",
+    "options": [
+      "Where",
+      "When",
+      "Who",
+      "How"
+    ],
+    "answer": 1,
+    "explanation": "\"When\" pergunta sobre tempo; a resposta \"in May\" indica um período de tempo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Complete: \"___ students are there in the classroom?\"",
+    "options": [
+      "How much",
+      "How many",
+      "How long",
+      "How often"
+    ],
+    "answer": 1,
+    "explanation": "\"How many\" é usado com substantivos contáveis no plural, como \"students\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Complete: \"___ book is this?\" — \"It's mine.\"",
+    "options": [
+      "Whose",
+      "Who",
+      "Which",
+      "Whom"
+    ],
+    "answer": 0,
+    "explanation": "\"Whose\" pergunta a quem pertence algo, ou seja, sobre posse.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-01",
+    "prompt": "Qual pergunta está gramaticalmente correta?",
+    "options": [
+      "Where she does live?",
+      "Where does she live?",
+      "Where she lives?",
+      "Where do she live?"
+    ],
+    "answer": 1,
+    "explanation": "Com WH-question no simple present, usa-se \"does\" para she e o verbo principal fica na forma base: \"Where does she live?\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Ao encontrar alguém durante a noite, qual saudação é mais adequada?",
+    "options": [
+      "Good morning",
+      "Good afternoon",
+      "Good evening",
+      "Goodbye"
+    ],
+    "answer": 2,
+    "explanation": "\"Good evening\" é usada ao encontrar alguém à noite; \"Good night\" serve principalmente para despedidas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Qual é o passado simples do verbo \"buy\"?",
+    "options": [
+      "bought",
+      "buyed",
+      "boughten",
+      "buys"
+    ],
+    "answer": 0,
+    "explanation": "\"Buy\" é irregular: buy – bought – bought.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Qual é o particípio passado do verbo \"write\"?",
+    "options": [
+      "wrote",
+      "writed",
+      "writing",
+      "written"
+    ],
+    "answer": 3,
+    "explanation": "\"Write\" é irregular: write – wrote – written; \"written\" é o particípio passado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Complete: \"They ___ TV yesterday.\" (watch)",
+    "options": [
+      "watch",
+      "watching",
+      "watches",
+      "watched"
+    ],
+    "answer": 3,
+    "explanation": "\"Watch\" é verbo regular e recebe \"-ed\" no passado simples: watched.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Qual é a forma correta do verbo \"study\" no passado simples?",
+    "options": [
+      "studied",
+      "studyed",
+      "studies",
+      "studing"
+    ],
+    "answer": 0,
+    "explanation": "Quando o verbo termina em consoante + \"y\", troca-se o \"y\" por \"i\" e acrescenta-se \"-ed\": study – studied.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Qual destes verbos é irregular?",
+    "options": [
+      "travel",
+      "visit",
+      "teach",
+      "arrive"
+    ],
+    "answer": 2,
+    "explanation": "\"Teach\" é irregular (teach – taught – taught); \"travel\", \"visit\" e \"arrive\" são regulares.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Complete: \"She ___ the bus to work yesterday.\" (take)",
+    "options": [
+      "taked",
+      "taken",
+      "took",
+      "takes"
+    ],
+    "answer": 2,
+    "explanation": "\"Take\" é um verbo irregular e, no passado simples, assume a forma \"took\" (take – took – taken).",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-02",
+    "prompt": "Complete: \"She ___ a cake last Sunday.\" (make)",
+    "options": [
+      "maked",
+      "make",
+      "made",
+      "making"
+    ],
+    "answer": 2,
+    "explanation": "\"Make\" é irregular: make – made – made.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"___ you like coffee?\"",
+    "options": [
+      "Does",
+      "Are",
+      "Do",
+      "Is"
+    ],
+    "answer": 2,
+    "explanation": "Com o sujeito \"you\" no simple present, a pergunta usa o auxiliar \"do\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"She ___ not go to school yesterday.\"",
+    "options": [
+      "did",
+      "do",
+      "does",
+      "was"
+    ],
+    "answer": 0,
+    "explanation": "A negativa no passado simples usa \"did not\" + verbo na forma base, independentemente do sujeito.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"They ___ playing soccer now.\"",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": 2,
+    "explanation": "No present continuous, usa-se o verbo \"to be\" conjugado: they are playing.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"I ___ lived here since 2010.\"",
+    "options": [
+      "has",
+      "am",
+      "have",
+      "did"
+    ],
+    "answer": 2,
+    "explanation": "O present perfect é formado por have/has + particípio; com \"I\" usa-se \"have\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Qual tempo verbal aparece em \"He is studying English\"?",
+    "options": [
+      "Simple present",
+      "Simple past",
+      "Present perfect",
+      "Present continuous"
+    ],
+    "answer": 3,
+    "explanation": "A estrutura \"is + verbo com -ing\" indica o present continuous, ação em progresso.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"Look at those clouds! It ___ rain.\"",
+    "options": [
+      "goes to",
+      "is going to",
+      "going to",
+      "gone to"
+    ],
+    "answer": 1,
+    "explanation": "\"Be going to\" expressa previsão baseada em evidência visível, como as nuvens carregadas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"By the time we arrived at the cinema, the movie ___.\"",
+    "options": [
+      "starts",
+      "started",
+      "had started",
+      "has started"
+    ],
+    "answer": 2,
+    "explanation": "O past perfect (had + particípio) indica uma ação que ocorreu antes de outra ação no passado.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Qual frase está no present perfect?",
+    "options": [
+      "I have finished my homework.",
+      "I finished my homework yesterday.",
+      "I am finishing my homework now.",
+      "I will finish my homework."
+    ],
+    "answer": 0,
+    "explanation": "O present perfect tem a estrutura have/has + particípio, como em \"have finished\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-03",
+    "prompt": "Complete: \"She ___ to London last year.\"",
+    "options": [
+      "went",
+      "has gone",
+      "goes",
+      "go"
+    ],
+    "answer": 0,
+    "explanation": "\"Last year\" é um marcador de tempo definido no passado, que pede o simple past: went.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Qual é o comparativo de superioridade do adjetivo \"big\"?",
+    "options": [
+      "biger",
+      "bigger",
+      "more big",
+      "biggest"
+    ],
+    "answer": 1,
+    "explanation": "Adjetivos curtos de uma sílaba terminados em consoante-vogal-consoante dobram a consoante: big – bigger.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Qual é o superlativo do adjetivo \"bad\"?",
+    "options": [
+      "baddest",
+      "worst",
+      "worse",
+      "more bad"
+    ],
+    "answer": 1,
+    "explanation": "\"Bad\" tem formas irregulares: bad – worse – worst.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Complete: \"This book is ___ than that one.\" (interesting)",
+    "options": [
+      "more interesting",
+      "interestinger",
+      "most interesting",
+      "more interest"
+    ],
+    "answer": 0,
+    "explanation": "Adjetivos longos formam o comparativo com \"more\" + adjetivo: more interesting.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Qual frase usa o superlativo corretamente?",
+    "options": [
+      "She is taller than the class.",
+      "She is more tall girl in the class.",
+      "She is tallest than girl.",
+      "She is the tallest girl in the class."
+    ],
+    "answer": 3,
+    "explanation": "O superlativo de \"tall\" é \"the tallest\", usado para comparar um elemento com todo o grupo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Como se escreve o número 21 em inglês?",
+    "options": [
+      "twelve-one",
+      "twenty-one",
+      "twenty-first",
+      "two-one"
+    ],
+    "answer": 1,
+    "explanation": "O número 21 é formado por \"twenty\" + \"one\", com hífen: twenty-one.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Qual é o número ordinal correspondente a 3?",
+    "options": [
+      "threeth",
+      "thirty",
+      "thirth",
+      "third"
+    ],
+    "answer": 3,
+    "explanation": "O ordinal de \"three\" é \"third\"; \"thirty\" é o cardinal 30.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-04",
+    "prompt": "Complete: \"Mount Everest is ___ mountain in the world.\"",
+    "options": [
+      "higher",
+      "highest",
+      "more high",
+      "the highest"
+    ],
+    "answer": 3,
+    "explanation": "O superlativo de \"high\" é \"the highest\", pois se compara o Everest a todas as montanhas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Complete: \"The meeting is ___ Monday.\"",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+    ],
+    "answer": 3,
+    "explanation": "Usa-se \"on\" antes de dias da semana: on Monday.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Complete: \"She was born ___ 1990.\"",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": 0,
+    "explanation": "Usa-se \"in\" antes de anos e períodos longos: in 1990.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Complete: \"We usually have lunch ___ noon.\"",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": "Usa-se \"at\" para horas e momentos exatos: at noon.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Complete: \"The cat is hiding ___ the bed.\"",
+    "options": [
+      "under",
+      "on",
+      "at",
+      "of"
+    ],
+    "answer": 0,
+    "explanation": "\"Under\" significa embaixo de; é a preposição adequada para indicar que o gato está debaixo da cama.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Em \"the children's toys\", o \"'s\" indica:",
+    "options": [
+      "Caso genitivo (posse)",
+      "Plural regular",
+      "Verbo no passado",
+      "Artigo definido"
+    ],
+    "answer": 0,
+    "explanation": "O \"'s\" é o caso genitivo e indica posse: os brinquedos das crianças.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Qual expressão significa \"o carro do meu pai\"?",
+    "options": [
+      "the car of my father's",
+      "my father car's",
+      "the my father car",
+      "my father's car"
+    ],
+    "answer": 3,
+    "explanation": "O caso genitivo coloca o possuidor antes do objeto possuído: my father's car.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-05",
+    "prompt": "Complete: \"She is very good ___ math.\"",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "at"
+    ],
+    "answer": 3,
+    "explanation": "A expressão fixa em inglês é \"good at\" + área de conhecimento ou habilidade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-06",
+    "prompt": "Complete: \"I like pizza, and my brother ___ likes pizza.\"",
+    "options": [
+      "too",
+      "also",
+      "either",
+      "neither"
+    ],
+    "answer": 1,
+    "explanation": "\"Also\" é usado no meio da frase, antes do verbo, para acrescentar informação positiva.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-06",
+    "prompt": "Complete: \"I don't like fish.\" — \"I don't like it ___.\"",
+    "options": [
+      "too",
+      "either",
+      "also",
+      "neither"
+    ],
+    "answer": 1,
+    "explanation": "\"Either\" é usado no fim de frases negativas para expressar concordância.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-06",
+    "prompt": "Complete: \"She is tired.\" — \"So ___ I.\"",
+    "options": [
+      "do",
+      "have",
+      "can",
+      "am"
+    ],
+    "answer": 3,
+    "explanation": "Na estrutura \"So + auxiliar + sujeito\", o auxiliar repete o verbo da frase anterior: \"is\" → \"am\" com \"I\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-06",
+    "prompt": "Complete: \"He can't swim.\" — \"___ can I.\"",
+    "options": [
+      "Neither",
+      "So",
+      "Too",
+      "Either"
+    ],
+    "answer": 0,
+    "explanation": "\"Neither\" é usado para concordar com uma afirmação negativa, invertendo o auxiliar: Neither can I.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-06",
+    "prompt": "Qual palavra é um advérbio de frequência?",
+    "options": [
+      "always",
+      "here",
+      "very",
+      "fast"
+    ],
+    "answer": 0,
+    "explanation": "\"Always\" indica frequência (sempre); \"here\" indica lugar e \"very\" é intensificador.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-06",
+    "prompt": "Complete: \"She speaks English very ___.\"",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "well"
+    ],
+    "answer": 3,
+    "explanation": "O advérbio \"well\" modifica o verbo \"speaks\"; \"good\" é adjetivo e não pode ocupar essa posição.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "Leia o texto: \"Ana wakes up at 6 a.m. She has breakfast and goes to school by bus. Classes start at 7 a.m.\" Como Ana vai para a escola?",
+    "options": [
+      "By car",
+      "On foot",
+      "By bus",
+      "By bike"
+    ],
+    "answer": 2,
+    "explanation": "O texto afirma que Ana \"goes to school by bus\", ou seja, vai de ônibus.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "Leia o texto: \"Tomorrow will be cold and rainy in the morning, with clear skies in the afternoon.\" De acordo com a previsão, como será a manhã?",
+    "options": [
+      "Sunny and hot",
+      "Warm and dry",
+      "Cold and rainy",
+      "Snowy and windy"
+    ],
+    "answer": 2,
+    "explanation": "A previsão diz que a manhã será \"cold and rainy\", isto é, fria e chuvosa.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "O que significa a palavra \"library\" em inglês?",
+    "options": [
+      "Livraria",
+      "Papelaria",
+      "Biblioteca",
+      "Laboratório"
+    ],
+    "answer": 2,
+    "explanation": "\"Library\" significa biblioteca; \"livraria\" em inglês é \"bookstore\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "O que significa o advérbio \"actually\"?",
+    "options": [
+      "Atualmente",
+      "Rapidamente",
+      "Na verdade",
+      "Finalmente"
+    ],
+    "answer": 2,
+    "explanation": "\"Actually\" significa \"na verdade\"; é um falso cognato, pois não significa \"atualmente\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "Leia o e-mail: \"Dear Mr. Smith, I am writing to cancel my appointment scheduled for Friday. I apologize for the inconvenience. Best regards, Laura.\" Por que Laura escreve?",
+    "options": [
+      "Para confirmar um compromisso.",
+      "Para pedir uma entrevista de emprego.",
+      "Para agradecer a um professor.",
+      "Para cancelar um compromisso."
+    ],
+    "answer": 3,
+    "explanation": "O texto diz \"I am writing to cancel my appointment\", ou seja, ela escreve para cancelar um compromisso.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "No texto \"The event was cancelled due to the heavy rain\", a expressão \"due to\" significa:",
+    "options": [
+      "Apesar de",
+      "Por causa de",
+      "Antes de",
+      "Em vez de"
+    ],
+    "answer": 1,
+    "explanation": "\"Due to\" introduz a causa de algo, equivalendo a \"por causa de\".",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-ingles",
+    "topic_slug": "em-ingles-07",
+    "prompt": "O que significa a palavra \"neighborhood\"?",
+    "options": [
+      "Parentesco",
+      "Vizinhança/bairro",
+      "Notícia",
+      "Negócio"
+    ],
+    "answer": 1,
+    "explanation": "\"Neighborhood\" designa a vizinhança ou o bairro onde se vive.",
+    "source": "Banco SESEC 2026"
+  }
+]

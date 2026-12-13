@@ -1,0 +1,786 @@
+[
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-01",
+    "prompt": "A passagem do mito ao logos na Grécia antiga é geralmente descrita como a substituição de explicações baseadas em forças sobrenaturais por explicações que utilizam a razão e a argumentação. Essa mudança é associada ao surgimento de qual forma de saber?",
+    "options": [
+      "A religião",
+      "A poesia épica",
+      "A filosofia",
+      "A tragédia"
+    ],
+    "answer": 2,
+    "explanation": "O logos representa a explicação racional e argumentativa do mundo, marca do nascimento da filosofia grega em contraste com a narrativa mítica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-01",
+    "prompt": "Para Tales de Mileto, considerado por Aristóteles o primeiro filósofo, qual elemento era a arché, isto é, o princípio de todas as coisas?",
+    "options": [
+      "O fogo",
+      "A água",
+      "O ar",
+      "O átomo"
+    ],
+    "answer": 1,
+    "explanation": "Tales sustentou que a água era a arché, a substância originária de que todas as coisas derivam.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-01",
+    "prompt": "Uma narrativa mítica explica a origem do mundo e dos fenômenos naturais principalmente por meio de:",
+    "options": [
+      "Demonstrações geométricas rigorosas",
+      "Relações de causa e efeito verificáveis por experimentos",
+      "Ações de deuses e forças da natureza personificadas",
+      "Argumentos lógicos debatidos em assembleia"
+    ],
+    "answer": 2,
+    "explanation": "O mito recorre a personagens divinos e forças personificadas para explicar o mundo, sem exigir demonstração racional ou experimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-01",
+    "prompt": "Qual fator histórico costuma ser apontado como favorável ao nascimento da filosofia na Grécia antiga?",
+    "options": [
+      "A centralização de um império teocrático",
+      "A vida política nas pólis e o debate público",
+      "O isolamento das comunidades rurais",
+      "A proibição do comércio marítimo"
+    ],
+    "answer": 1,
+    "explanation": "A experiência da pólis, com assembleias e debates públicos, estimulou o exercício da argumentação e da crítica racional.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-01",
+    "prompt": "Sobre a relação entre mito e filosofia na Grécia antiga, é correto afirmar que:",
+    "options": [
+      "A filosofia eliminou o mito de imediato e por completo",
+      "Ambos conviveram, e a filosofia surgiu como forma nova de explicar o mundo, sem ruptura absoluta",
+      "O mito surgiu depois da filosofia, como reação a ela",
+      "A filosofia grega dependia de textos sagrados revelados"
+    ],
+    "answer": 1,
+    "explanation": "A passagem do mito ao logos foi gradual: a filosofia nasceu como nova forma de explicação, mas conviveu com narrativas míticas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-02",
+    "prompt": "A ordem cronológica usual dos períodos da história da filosofia é:",
+    "options": [
+      "Medieval, antiga, moderna, contemporânea",
+      "Antiga, moderna, medieval, contemporânea",
+      "Moderna, antiga, medieval, contemporânea",
+      "Antiga, medieval, moderna, contemporânea"
+    ],
+    "answer": 3,
+    "explanation": "A periodização habitual segue a sequência: filosofia antiga, medieval, moderna e contemporânea.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-02",
+    "prompt": "A filosofia medieval, marcada pelo diálogo entre fé e razão, teve em Santo Agostinho e São Tomás de Aquino dois de seus principais representantes. Em qual contexto institucional ela se desenvolveu?",
+    "options": [
+      "Nas academias laicas do Renascimento",
+      "Nas universidades e escolas ligadas à Igreja",
+      "Nas fábricas da Revolução Industrial",
+      "Nos parlamentos democráticos modernos"
+    ],
+    "answer": 1,
+    "explanation": "A filosofia medieval desenvolveu-se sobretudo nas escolas e universidades vinculadas à Igreja, com forte influência da teologia cristã.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-02",
+    "prompt": "René Descartes é considerado um marco inicial da filosofia moderna porque:",
+    "options": [
+      "Retomou a física de Aristóteles sem alterações",
+      "Negou a existência de Deus e da alma",
+      "Colocou o sujeito pensante no centro da investigação sobre o conhecimento",
+      "Abandonou a matemática em favor da retórica"
+    ],
+    "answer": 2,
+    "explanation": "Descartes inaugura a modernidade ao partir do sujeito pensante e de sua certeza interior como fundamento do conhecimento.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-02",
+    "prompt": "O lema Sapere aude, associado ao Iluminismo e retomado por Kant, significa:",
+    "options": [
+      "Ouse saber",
+      "Crê para compreender",
+      "Penso, logo existo",
+      "O homem é a medida de todas as coisas"
+    ],
+    "answer": 0,
+    "explanation": "Sapere aude significa ouse saber, convite a pensar por si mesmo e a sair da menoridade intelectual.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-02",
+    "prompt": "Qual filósofo do século XIX anunciou a morte de Deus e criticou os valores da metafísica ocidental?",
+    "options": [
+      "Hegel",
+      "Comte",
+      "Husserl",
+      "Nietzsche"
+    ],
+    "answer": 3,
+    "explanation": "Nietzsche diagnosticou a morte de Deus e propôs a transvaloração dos valores como crítica à tradição metafísica e moral ocidental.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-03",
+    "prompt": "Para o empirismo de John Locke, a mente humana ao nascer é como uma folha em branco. Isso significa que:",
+    "options": [
+      "As ideias já nascem impressas na razão",
+      "Todo conhecimento deriva da experiência sensível e da reflexão sobre ela",
+      "O conhecimento é revelado diretamente por Deus",
+      "A mente produz sozinha o mundo material"
+    ],
+    "answer": 1,
+    "explanation": "Para Locke, não há ideias inatas: a mente recebe impressões dos sentidos e, pela reflexão, forma suas ideias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-03",
+    "prompt": "O racionalismo moderno, representado por Descartes e Leibniz, defende que:",
+    "options": [
+      "A razão, por si mesma, é capaz de alcançar verdades seguras, com base em ideias inatas",
+      "Só há conhecimento pelo testemunho dos sentidos",
+      "A ciência deve renunciar a qualquer certeza",
+      "A verdade depende apenas da opinião da maioria"
+    ],
+    "answer": 0,
+    "explanation": "O racionalismo confia na razão e em ideias inatas como fundamento de um conhecimento seguro e demonstrativo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-03",
+    "prompt": "Para Kant, o conhecimento resulta da união entre:",
+    "options": [
+      "A fé e a revelação divina",
+      "A intuição mística e a tradição",
+      "A experiência sensível e as formas a priori do entendimento",
+      "O consenso entre os cientistas"
+    ],
+    "answer": 2,
+    "explanation": "Kant sustenta que o conhecimento exige tanto o material fornecido pelos sentidos quanto as formas a priori que organizam esse material.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-03",
+    "prompt": "A alegoria da caverna, de Platão, ilustra:",
+    "options": [
+      "A superioridade da arte sobre a filosofia",
+      "A impossibilidade de todo conhecimento",
+      "A origem divina das leis da cidade",
+      "A diferença entre as aparências e o conhecimento verdadeiro das ideias, alcançado por um esforço de educação"
+    ],
+    "answer": 3,
+    "explanation": "Na caverna, as sombras representam as aparências; a saída para a luz simboliza a educação que conduz ao conhecimento das ideias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-03",
+    "prompt": "A concepção de verdade como correspondência, ou adequação, afirma que uma proposição é verdadeira quando:",
+    "options": [
+      "É aceita pela maioria das pessoas",
+      "Corresponde aos fatos, isto é, ao modo como as coisas são na realidade",
+      "É útil para quem a utiliza",
+      "É coerente com o poder vigente"
+    ],
+    "answer": 1,
+    "explanation": "Na verdade como correspondência, a proposição verdadeira é aquela que se adequa à realidade que descreve.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-04",
+    "prompt": "O silogismo, forma de raciocínio estudada por Aristóteles, é composto por:",
+    "options": [
+      "Duas premissas e uma conclusão",
+      "Três premissas e duas conclusões",
+      "Uma premissa e uma conclusão",
+      "Quatro termos sem conclusão"
+    ],
+    "answer": 0,
+    "explanation": "O silogismo clássico articula duas premissas que, relacionadas, conduzem necessariamente a uma conclusão.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-04",
+    "prompt": "Em lógica, dizer que um argumento é válido significa que:",
+    "options": [
+      "Todas as premissas são verdadeiras",
+      "A conclusão é aceita por especialistas",
+      "O argumento convence a maioria das pessoas",
+      "A conclusão decorre necessariamente das premissas, independentemente de elas serem verdadeiras"
+    ],
+    "answer": 3,
+    "explanation": "A validade é uma propriedade formal: se as premissas forem verdadeiras, a conclusão não pode ser falsa, mesmo que as premissas sejam de fato falsas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-04",
+    "prompt": "O princípio da não contradição afirma que:",
+    "options": [
+      "Tudo o que existe tem uma causa",
+      "Todo efeito tem uma finalidade",
+      "Uma proposição não pode ser verdadeira e falsa ao mesmo tempo e sob o mesmo aspecto",
+      "O todo é maior que as partes"
+    ],
+    "answer": 2,
+    "explanation": "O princípio lógico da não contradição veda atribuir e negar o mesmo predicado ao mesmo sujeito, no mesmo sentido e tempo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-04",
+    "prompt": "A metafísica, segundo Aristóteles, investiga:",
+    "options": [
+      "As regras do raciocínio válido",
+      "A beleza e o gosto artístico",
+      "As normas morais da comunidade",
+      "O ser enquanto ser, suas causas e princípios primeiros"
+    ],
+    "answer": 3,
+    "explanation": "Aristóteles chama de filosofia primeira a investigação do ser enquanto ser e de suas causas mais fundamentais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-04",
+    "prompt": "Um debatedor responde a uma crítica atacando a pessoa que a fez, em vez de refutar o argumento apresentado. Essa falha de raciocínio é chamada de:",
+    "options": [
+      "Falácia ad hominem",
+      "Petição de princípio",
+      "Generalização apressada",
+      "Apelo à autoridade"
+    ],
+    "answer": 0,
+    "explanation": "O argumento ad hominem desqualifica quem fala em vez de examinar o conteúdo da tese, o que o torna inválido como refutação.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-05",
+    "prompt": "Para Francis Bacon, saber é poder. Essa ideia associa o conhecimento científico a:",
+    "options": [
+      "A recusa de qualquer aplicação prática",
+      "A submissão do cientista à tradição",
+      "A capacidade de conhecer para transformar e dominar a natureza",
+      "A separação entre ciência e técnica"
+    ],
+    "answer": 2,
+    "explanation": "Bacon valoriza o método experimental porque o conhecimento deve permitir a intervenção e o domínio sobre a natureza.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-05",
+    "prompt": "Galileu defendeu que o livro da natureza está escrito em linguagem matemática. Isso implica que:",
+    "options": [
+      "A natureza é incognoscível",
+      "Só a experiência mística revela a verdade",
+      "A ciência deve evitar a geometria",
+      "As leis da natureza podem ser descritas por meio de relações matemáticas"
+    ],
+    "answer": 3,
+    "explanation": "Para Galileu, a ciência natural deve formular e testar leis expressas matematicamente, e não se limitar a explicações qualitativas.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-05",
+    "prompt": "Para Karl Popper, o critério que distingue uma teoria científica de uma não científica é a:",
+    "options": [
+      "Possibilidade de a teoria ser refutada por observação ou experimento",
+      "Aceitação pela comunidade científica",
+      "Coerência interna da teoria",
+      "Utilidade prática imediata"
+    ],
+    "answer": 0,
+    "explanation": "Popper adota a falseabilidade como critério: uma teoria é científica quando pode ser testada e, em princípio, refutada.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-05",
+    "prompt": "Thomas Kuhn chamou de ciência normal o período em que:",
+    "options": [
+      "Ocorre uma revolução científica que troca o paradigma",
+      "Os cientistas resolvem problemas dentro de um paradigma aceito, sem questionar seus fundamentos",
+      "A ciência deixa de existir",
+      "Os cientistas abandonam toda teoria"
+    ],
+    "answer": 1,
+    "explanation": "Na ciência normal, a pesquisa se orienta por um paradigma estabelecido; as crises e revoluções surgem quando ele não resolve anomalias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-05",
+    "prompt": "Para Adorno e Horkheimer, a razão instrumental é problemática porque:",
+    "options": [
+      "Valoriza a reflexão sobre os fins últimos",
+      "Subordina a técnica à moral",
+      "Reduz a razão a um instrumento de cálculo e domínio, deixando de avaliar os fins éticos da ação",
+      "Recusa todo conhecimento científico"
+    ],
+    "answer": 2,
+    "explanation": "A razão instrumental calcula meios sem questionar os fins, podendo servir à dominação e à destruição, como criticam os frankfurtianos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-06",
+    "prompt": "A ética se distingue da moral porque:",
+    "options": [
+      "A ética reflete filosoficamente sobre as normas e os valores que a moral vive na prática",
+      "A moral é teórica e a ética é apenas costume",
+      "Ambas são sinônimos exatos",
+      "A ética se ocupa somente das leis do Estado"
+    ],
+    "answer": 0,
+    "explanation": "A moral é o conjunto de costumes e normas vividos; a ética é a reflexão crítica e filosófica sobre esses valores.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-06",
+    "prompt": "O imperativo categórico de Kant ordena que se aja:",
+    "options": [
+      "Buscando a maior felicidade para o maior número",
+      "Apenas segundo uma máxima que você possa querer que se torne lei universal",
+      "Conforme os costumes de sua sociedade",
+      "De acordo com o interesse pessoal"
+    ],
+    "answer": 1,
+    "explanation": "O imperativo categórico exige universalidade: a norma da ação deve poder ser querida como lei válida para todos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-06",
+    "prompt": "Para o utilitarismo de Bentham e Mill, a ação correta é aquela que:",
+    "options": [
+      "Obedece a um dever absoluto",
+      "Expressa a virtude do agente",
+      "Respeita a tradição",
+      "Produz a maior felicidade para o maior número de pessoas"
+    ],
+    "answer": 3,
+    "explanation": "O utilitarismo avalia a moralidade pelas consequências: a ação boa maximiza o bem-estar geral.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-06",
+    "prompt": "Na ética das virtudes de Aristóteles, a eudaimonia é:",
+    "options": [
+      "A felicidade e o florescimento alcançados pelo exercício das virtudes e da razão",
+      "O prazer imediato dos sentidos",
+      "A riqueza material acumulada",
+      "A obediência cega às leis"
+    ],
+    "answer": 0,
+    "explanation": "A eudaimonia é o bem supremo e a realização plena da vida humana, obtida pela prática habitual das virtudes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-06",
+    "prompt": "Para Sartre, a existência precede a essência. Essa afirmação significa que:",
+    "options": [
+      "A essência humana determina previamente cada destino",
+      "Deus decide o destino de cada pessoa",
+      "O ser humano primeiro existe e depois se define por suas escolhas, sendo responsável pelo que se torna",
+      "A liberdade é uma ilusão"
+    ],
+    "answer": 2,
+    "explanation": "No existencialismo sartreano, o homem não tem natureza fixa: existe primeiro e se constitui pelas escolhas, das quais é responsável.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-06",
+    "prompt": "Na distinção de Isaiah Berlin, a liberdade negativa refere-se a:",
+    "options": [
+      "A participação direta nas decisões políticas",
+      "A ausência de interferência ou coerção externa sobre o indivíduo",
+      "A obediência às leis divinas",
+      "O autodomínio racional das paixões"
+    ],
+    "answer": 1,
+    "explanation": "A liberdade negativa é a ausência de obstáculos ou coerções externas; a positiva diz respeito ao autogoverno e ao domínio de si.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-07",
+    "prompt": "Em antropologia, cultura é definida como:",
+    "options": [
+      "Um patrimônio genético herdado",
+      "O acúmulo de riqueza material",
+      "Apenas as obras de arte erudita",
+      "Um conjunto aprendido e compartilhado de símbolos, práticas, valores e modos de vida"
+    ],
+    "answer": 3,
+    "explanation": "Cultura é tudo o que é aprendido e compartilhado socialmente, incluindo linguagem, crenças, técnicas e costumes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-07",
+    "prompt": "Julgar a cultura alheia pelos padrões da própria cultura, considerando-a inferior, é uma atitude chamada de:",
+    "options": [
+      "Relativismo cultural",
+      "Alteridade",
+      "Etnocentrismo",
+      "Sincretismo"
+    ],
+    "answer": 2,
+    "explanation": "O etnocentrismo toma a própria cultura como medida de todas as outras, gerando preconceito e hierarquização indevida.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-07",
+    "prompt": "O relativismo cultural propõe que:",
+    "options": [
+      "Cada cultura deve ser compreendida a partir de seus próprios valores, sem hierarquia universal entre culturas",
+      "Existe uma cultura superior que deve civilizar as demais",
+      "A cultura é determinada pela biologia",
+      "Só a cultura ocidental produz conhecimento"
+    ],
+    "answer": 0,
+    "explanation": "O relativismo cultural recomenda compreender cada cultura em seus próprios termos, evitando julgamentos etnocêntricos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-07",
+    "prompt": "A etnografia, método central da antropologia, caracteriza-se por:",
+    "options": [
+      "Análise de documentos oficiais apenas",
+      "Experimentos de laboratório com voluntários",
+      "Entrevistas rápidas por telefone",
+      "Convivência prolongada com o grupo e observação participante, registrando suas práticas"
+    ],
+    "answer": 3,
+    "explanation": "A etnografia envolve imersão no cotidiano do grupo e observação participante, permitindo descrever suas práticas a partir de dentro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-07",
+    "prompt": "A antropologia contemporânea considera o conceito de raça:",
+    "options": [
+      "Uma divisão biológica rigorosa da humanidade",
+      "Uma construção social, sem validade como divisão biológica da espécie humana",
+      "Um critério definitivo de inteligência",
+      "Um conceito que explica todas as culturas"
+    ],
+    "answer": 1,
+    "explanation": "A genética humana não sustenta divisões raciais estanques; raça é entendida como construção social e histórica.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-08",
+    "prompt": "A estética, como campo da filosofia, ocupa-se de:",
+    "options": [
+      "A experiência sensível, a beleza e a arte",
+      "As leis do Estado",
+      "A estrutura da matéria",
+      "As regras da lógica formal"
+    ],
+    "answer": 0,
+    "explanation": "A estética investiga a experiência sensível, o juízo de gosto, o belo e as obras de arte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-08",
+    "prompt": "Para Platão, a arte é mimese, isto é:",
+    "options": [
+      "Criação original de verdades eternas",
+      "Expressão direta das ideias puras",
+      "Imitação da realidade sensível, que por sua vez é cópia do mundo das ideias",
+      "Negação de toda aparência"
+    ],
+    "answer": 2,
+    "explanation": "Platão considera a arte imitação de segundo grau: o artista copia o mundo sensível, que já é cópia imperfeita das ideias.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-08",
+    "prompt": "Na Poética, Aristóteles explica que a tragédia provoca catarse, que é:",
+    "options": [
+      "A imitação dos deuses",
+      "A purificação ou descarga das emoções de piedade e terror provocadas pela ação trágica",
+      "A comédia de costumes",
+      "A prova lógica da existência de Deus"
+    ],
+    "answer": 1,
+    "explanation": "A catarse é a purificação emocional produzida no espectador pela vivência da piedade e do terror na tragédia.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-08",
+    "prompt": "Para Kant, o juízo de gosto sobre o belo é:",
+    "options": [
+      "Puramente objetivo, baseado em medidas",
+      "Dependente do interesse econômico",
+      "Uma questão de gosto pessoal sem pretensão de validade",
+      "Subjetivo e desinteressado, mas que exige o assentimento universal"
+    ],
+    "answer": 3,
+    "explanation": "O juízo de gosto é subjetivo e desinteressado, mas, por se pretender universal, espera que todos concordem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-08",
+    "prompt": "Walter Benjamin, ao analisar a reprodutibilidade técnica da obra de arte, afirma que ela:",
+    "options": [
+      "Perde a aura, isto é, o aqui e agora único que caracterizava a obra original",
+      "Ganha necessariamente mais autenticidade",
+      "Torna-se impossível de ser reproduzida",
+      "Deixa de existir como arte"
+    ],
+    "answer": 0,
+    "explanation": "Para Benjamin, a reprodução técnica dissolve a aura, a singularidade e o valor ritual da obra de arte original.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-09",
+    "prompt": "A teoria do contrato social explica a origem do Estado como:",
+    "options": [
+      "Uma criação divina imposta aos homens",
+      "Uma imposição natural da família",
+      "Resultado de um pacto entre indivíduos para superar o estado de natureza",
+      "Um produto da luta de classes"
+    ],
+    "answer": 2,
+    "explanation": "O contratualismo entende o Estado como resultado de um acordo racional entre indivíduos que buscam segurança e ordem.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-09",
+    "prompt": "Para Hobbes, o estado de natureza é:",
+    "options": [
+      "Uma idade de ouro de harmonia",
+      "Uma guerra de todos contra todos, marcada pelo medo e pela competição",
+      "Um paraíso governado pela razão",
+      "Uma sociedade sem conflitos"
+    ],
+    "answer": 1,
+    "explanation": "Hobbes descreve o estado de natureza como guerra de todos contra todos, o que justifica o pacto em favor de um soberano forte.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-09",
+    "prompt": "Para Locke, os direitos naturais que o Estado deve proteger são:",
+    "options": [
+      "Fé, obediência e trabalho",
+      "Honra, glória e poder",
+      "Igualdade econômica e coletivismo",
+      "Vida, liberdade e propriedade"
+    ],
+    "answer": 3,
+    "explanation": "Locke defende que o governo existe para preservar os direitos naturais à vida, à liberdade e à propriedade.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-09",
+    "prompt": "Para Rousseau, a soberania pertence:",
+    "options": [
+      "Ao monarca absoluto",
+      "Aos nobres e proprietários",
+      "Ao povo, que a exerce por meio da vontade geral",
+      "Aos juízes e tribunais"
+    ],
+    "answer": 2,
+    "explanation": "Rousseau sustenta a soberania popular: o poder legítimo emana do povo e se expressa na vontade geral.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-09",
+    "prompt": "Para Marx, na sociedade capitalista, o Estado tende a:",
+    "options": [
+      "Reproduzir os interesses da classe dominante, ainda que se apresente como neutro",
+      "Eliminar todas as desigualdades sociais",
+      "Garantir a igualdade perfeita entre classes",
+      "Ser totalmente independente da economia"
+    ],
+    "answer": 0,
+    "explanation": "Marx compreende o Estado como instrumento de dominação de classe, embora ele se apresente como instância neutra acima dos interesses.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-10",
+    "prompt": "Na democracia direta, os cidadãos:",
+    "options": [
+      "Elegem representantes que decidem por eles",
+      "Participam pessoalmente das decisões, sem intermediários",
+      "Delegam todas as decisões aos técnicos",
+      "Só votam em plebiscitos consultivos"
+    ],
+    "answer": 1,
+    "explanation": "Na democracia direta, o povo decide diretamente as questões políticas, sem a mediação de representantes.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-10",
+    "prompt": "O totalitarismo, analisado por Hannah Arendt, distingue-se de outras ditaduras por:",
+    "options": [
+      "A realização periódica de eleições",
+      "A separação dos poderes",
+      "A liberdade de imprensa",
+      "A ideologia totalizante, o terror e a mobilização das massas"
+    ],
+    "answer": 3,
+    "explanation": "Arendt identifica no totalitarismo a combinação de ideologia totalizante, terror e mobilização das massas, além da eliminação da esfera pública.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-10",
+    "prompt": "Na classificação aristotélica das formas de governo, a oligarquia é o governo:",
+    "options": [
+      "De um só, em benefício de todos",
+      "De muitos, em benefício de todos",
+      "De poucos, em benefício próprio",
+      "De todos, em benefício dos ricos"
+    ],
+    "answer": 2,
+    "explanation": "Para Aristóteles, a oligarquia é o governo de poucos que governam em proveito próprio, e não do bem comum.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-10",
+    "prompt": "A separação dos poderes, proposta por Montesquieu, tem como objetivo:",
+    "options": [
+      "Evitar a concentração do poder, criando freios e contrapesos entre os poderes",
+      "Concentrar o poder no legislativo",
+      "Garantir a soberania do monarca",
+      "Subordinar a justiça ao executivo"
+    ],
+    "answer": 0,
+    "explanation": "Montesquieu defende a divisão dos poderes como mecanismo de freios e contrapesos que impede o despotismo.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-10",
+    "prompt": "Uma característica essencial de um regime democrático é:",
+    "options": [
+      "Censura prévia da imprensa",
+      "Eleições livres e competitivas, com respeito ao Estado de direito",
+      "Partido único",
+      "Prisão de opositores"
+    ],
+    "answer": 1,
+    "explanation": "A democracia pressupõe eleições livres e competitivas, pluralismo e submissão de governantes e cidadãos ao Estado de direito.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-11",
+    "prompt": "Em Casa-Grande & Senzala, Gilberto Freyre analisa a formação social brasileira a partir:",
+    "options": [
+      "Da industrialização tardia",
+      "Da imigração japonesa no século XX",
+      "Da urbanização das metrópoles",
+      "Da família patriarcal e das relações entre senhores e escravizados na formação social brasileira"
+    ],
+    "answer": 3,
+    "explanation": "Freyre parte da família patriarcal e da casa-grande para interpretar as relações sociais, raciais e culturais da formação brasileira.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-11",
+    "prompt": "O conceito de homem cordial, de Sérgio Buarque de Holanda, refere-se:",
+    "options": [
+      "À tendência de confundir as relações públicas e privadas, agindo por personalismo e afeto",
+      "À hospitalidade do povo brasileiro com estrangeiros",
+      "À cordialidade diplomática do Estado",
+      "À ausência de conflitos sociais"
+    ],
+    "answer": 0,
+    "explanation": "O homem cordial designa a dificuldade de separar o público do privado e a prevalência de laços afetivos e personalistas nas relações sociais.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-11",
+    "prompt": "Darcy Ribeiro, em O Povo Brasileiro, descreve a formação do povo brasileiro como:",
+    "options": [
+      "Formação pacífica a partir de uma única etnia",
+      "Produto exclusivo da imigração europeia",
+      "Resultado do encontro e da violência entre povos indígenas, africanos e europeus",
+      "Criação planejada pelo Estado"
+    ],
+    "answer": 2,
+    "explanation": "Darcy Ribeiro enfatiza o encontro violento e desigual entre indígenas, africanos e europeus na constituição do povo brasileiro.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-11",
+    "prompt": "Paulo Freire, em Pedagogia do Oprimido, propõe uma educação:",
+    "options": [
+      "Autoritária, centrada na memorização",
+      "Dialógica, que desenvolve a consciência crítica e supera a educação bancária",
+      "Técnica, voltada apenas ao mercado",
+      "Religiosa, baseada na catequese"
+    ],
+    "answer": 1,
+    "explanation": "Freire critica a educação bancária e propõe o diálogo como caminho para a conscientização e a libertação dos oprimidos.",
+    "source": "Banco SESEC 2026"
+  },
+  {
+    "subject_slug": "em-filosofia",
+    "topic_slug": "em-filosofia-11",
+    "prompt": "A Escola do Recife, movimento filosófico brasileiro do século XIX, teve como principal nome:",
+    "options": [
+      "Machado de Assis",
+      "Oswald de Andrade",
+      "Gilberto Freyre",
+      "Tobias Barreto"
+    ],
+    "answer": 3,
+    "explanation": "Tobias Barreto foi o principal representante da Escola do Recife, marcada pelo empenho em atualizar a filosofia brasileira.",
+    "source": "Banco SESEC 2026"
+  }
+]

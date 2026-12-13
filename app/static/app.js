@@ -30,6 +30,33 @@
     return div.innerHTML;
   }
 
+  function updateReviewButtons(questionId, marked) {
+    $$(`[data-review-toggle][data-question-id="${questionId}"]`).forEach((btn) => {
+      btn.dataset.marked = String(marked);
+      btn.classList.toggle("is-marked", marked);
+      const label = $("[data-review-label]", btn);
+      if (label) label.textContent = marked ? "★ Na revisão" : "☆ Revisar depois";
+    });
+  }
+
+  $$("[data-review-toggle]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const questionId = Number(btn.dataset.questionId);
+      if (!questionId) return;
+      const next = btn.dataset.marked !== "true";
+      btn.disabled = true;
+      try {
+        await postJSON("/api/review", { question_id: questionId, marked: next });
+        updateReviewButtons(questionId, next);
+        toast(next ? "Questão adicionada à revisão." : "Questão removida da revisão.", next ? "success" : "info");
+      } catch (err) {
+        toast(err.message, "error");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  });
+
   async function postJSON(url, body) {
     const res = await fetch(url, {
       method: "POST",
@@ -290,6 +317,7 @@
           const exp = $("[data-explanation]", feedback);
           if (exp) exp.textContent = data.explanation;
         }
+        if (data.reviewed) updateReviewButtons(qid, true);
         markQuestionsAnswered();
         if (data.correct) toast("Acertou! Explicação liberada.", "success");
       })
@@ -420,6 +448,9 @@
             }
             const exp = $("[data-explanation]", feedback);
             if (exp) exp.textContent = result.explanation;
+          }
+          if (result.chosen !== null && !result.is_correct) {
+            updateReviewButtons(result.id, true);
           }
         });
         showSimResult(data);
